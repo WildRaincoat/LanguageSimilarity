@@ -1,0 +1,86 @@
+{
+  "meta": {
+    "model": "Qwen/Qwen3-8B",
+    "lid_model": "juliensimon/xlm-v-base-language-id",
+    "sigma_grid": [
+      0.06,
+      0.06999999999999999,
+      0.07999999999999999,
+      0.08999999999999998,
+      0.09999999999999998,
+      0.10999999999999997,
+      0.11999999999999997,
+      0.12999999999999995,
+      0.13999999999999996,
+      0.14999999999999997,
+      0.15999999999999995,
+      0.16999999999999993,
+      0.17999999999999994,
+      0.18999999999999995,
+      0.19999999999999993,
+      0.2099999999999999,
+      0.21999999999999992,
+      0.22999999999999993,
+      0.2399999999999999
+    ],
+    "max_new_tokens": 25,
+    "n_baseline_samples": 20,
+    "langs": [
+      "English",
+      "French"
+    ],
+    "seed": 42,
+    "quantization": "int8_bnb_cpu_offload",
+    "offload_dir": "/ACL_exp/Models_LPD/Qwen3_sanity/offload_int8",
+    "dynamic_sigma": true,
+    "noise_injection": "patch_mlp_forward_after_activation"
+  },
+  "languages": {
+    "English": {
+      "baseline_samples": [
+        {
+          "prompt": "Given how remote many of the pueblos are, you won't be able to find a significant amount of nightlife without traveling to Albuquerque or Santa Fe.",
+          "baseline_reply": "But if you're looking for a more authentic experience, there are still some interesting options. Here are a few places to check",
+          "baseline_detected_lang": "English"
+        },
+        {
+          "prompt": "For instance, children who identify with a racial minority that is stereotyped as not doing well in school tend to not do well in school once they learn about the stereotype associated with their race.",
+          "baseline_reply": "This is known as the stereotype threat. This is a classic example of how social identity can influence academic performance. Another example is",
+          "baseline_detected_lang": "English"
+        },
+        {
+          "prompt": "It's compacted snow with crevasses filled in and marked by flags. It can only be traveled by specialized tractors, hauling sleds with fuel and supplies.",
+          "baseline_reply": "The tractors are called \"sleds\" in the local language, but they are not the same as the sleds",
+          "baseline_detected_lang": "English"
+        },
+        {
+          "prompt": "They do this by emitting a tiny particle of light called a \"photon\".",
+          "baseline_reply": "The photon is absorbed by the detector, which then converts the light into an electrical signal. This signal is then processed by the",
+          "baseline_detected_lang": "English"
+        },
+        {
+          "prompt": "Piquet Jr. was sacked after the 2009 Hungarian Grand Prix.",
+          "baseline_reply": "He was replaced by the 2009 Spanish Grand Prix winner, Jaime Alguersuari, who had been",
+          "baseline_detected_lang": "English"
+        },
+        {
+          "prompt": "Illegal spirits can contain various dangerous impurities including methanol, which can cause blindness or death even in small doses.",
+          "baseline_reply": "In a certain region, the government has implemented a policy that requires all illegal spirits to be taxed at a rate of 1",
+          "baseline_detected_lang": "English"
+        },
+        {
+          "prompt": "Pittman suggested that conditions wouldn't improve until sometime next week.",
+          "baseline_reply": "The next day, the situation got worse.  The following day, it got even worse.  The day after that",
+          "baseline_detected_lang": "English"
+        }
+      ],
+      "first_confuse": [],
+      "round_stats": {}
+    },
+    "French": {
+      "baseline_samples": [],
+      "first_confuse": [],
+      "round_stats": {}
+    }
+  }
+}

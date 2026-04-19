@@ -1,0 +1,67 @@
+
+# ===== Python =====
+__pycache__/
+*.pyc
+*.pyo
+*.tgz
+# ===== Data & Models =====
+data/
+datasets/
+*.pt
+*.pth
+*.ckpt
+*.bin
+
+# ===== Logs & Outputs =====
+logs/
+outputs/
+results/
+wandb/
+*.log
+
+# ===== OS =====
+.DS_Store
+
+# ===== Virtual env =====
+venv/
+.env/
+# ===== Experiment Outputs =====
+results*/
+noise_check_outputs/
+stanza_resources/
+
+# ===== External data =====
+grambank*/
+*.zip
+grambank_45lang_binary_features.csv
+grambank_45lang_pairwise_distance.csv
+
+# ===== Scratch / sanity =====
+SanityCheck/
+playground.py
+
+# ===== Precomputed embeddings (if any) =====
+# datasets
+glottolog-cldf/
+grambank/
+*.zip
+
+# outputs
+results/
+results-tatoeba/
+tmp/
+
+# cache
+*.npy
+*.npz
+
+# python
+__pycache__/
+*.pyc
+
+# system
+.DS_Store
+# ignore specific model outputs
+LS_Downstream/XLM-MASSIVE/massive_intent/
+LS_Downstream/XLM-NER/wikiann_ner/
+LS_Downstream/XLM-UD/

@@ -1,0 +1,1382 @@
+[
+  {
+    "task": "massive_intent",
+    "source": "bn-BD",
+    "target_lang_code": "mya_Mymr",
+    "target_lang_label": "Burmese",
+    "target_locale": "my-MM",
+    "setting": "zero-shot",
+    "accuracy": 0.7542030934767989,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "bn-BD",
+    "target_lang_code": "fin_Latn",
+    "target_lang_label": "Finnish",
+    "target_locale": "fi-FI",
+    "setting": "zero-shot",
+    "accuracy": 0.8251513113651647,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "bn-BD",
+    "target_lang_code": "hun_Latn",
+    "target_lang_label": "Hungarian",
+    "target_locale": "hu-HU",
+    "setting": "zero-shot",
+    "accuracy": 0.8174176193678547,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "bn-BD",
+    "target_lang_code": "ron_Latn",
+    "target_lang_label": "Romanian",
+    "target_locale": "ro-RO",
+    "setting": "zero-shot",
+    "accuracy": 0.8264963012777404,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "bn-BD",
+    "target_lang_code": "fra_Latn",
+    "target_lang_label": "French",
+    "target_locale": "fr-FR",
+    "setting": "zero-shot",
+    "accuracy": 0.8332212508406187,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "bn-BD",
+    "target_lang_code": "ita_Latn",
+    "target_lang_label": "Italian",
+    "target_locale": "it-IT",
+    "setting": "zero-shot",
+    "accuracy": 0.8093476798924009,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "bn-BD",
+    "target_lang_code": "por_Latn",
+    "target_lang_label": "Portuguese",
+    "target_locale": "pt-PT",
+    "setting": "zero-shot",
+    "accuracy": 0.8187626092804304,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "bn-BD",
+    "target_lang_code": "spa_Latn",
+    "target_lang_label": "Spanish",
+    "target_locale": "es-ES",
+    "setting": "zero-shot",
+    "accuracy": 0.8117014122394082,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "bn-BD",
+    "target_lang_code": "deu_Latn",
+    "target_lang_label": "German",
+    "target_locale": "de-DE",
+    "setting": "zero-shot",
+    "accuracy": 0.8190988567585743,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "bn-BD",
+    "target_lang_code": "dan_Latn",
+    "target_lang_label": "Danish",
+    "target_locale": "da-DK",
+    "setting": "zero-shot",
+    "accuracy": 0.8507061197041023,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "bn-BD",
+    "target_lang_code": "eng_Latn",
+    "target_lang_label": "English",
+    "target_locale": "en-US",
+    "setting": "zero-shot",
+    "accuracy": 0.8698722259583053,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "bn-BD",
+    "target_lang_code": "tur_Latn",
+    "target_lang_label": "Turkish",
+    "target_locale": "tr-TR",
+    "setting": "zero-shot",
+    "accuracy": 0.831876260928043,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "bn-BD",
+    "target_lang_code": "ind_Latn",
+    "target_lang_label": "Indonesian",
+    "target_locale": "id-ID",
+    "setting": "zero-shot",
+    "accuracy": 0.8507061197041023,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "bn-BD",
+    "target_lang_code": "zsm_Latn",
+    "target_lang_label": "Malay",
+    "target_locale": "ms-MY",
+    "setting": "zero-shot",
+    "accuracy": 0.7979152656355077,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "bn-BD",
+    "target_lang_code": "swh_Latn",
+    "target_lang_label": "Swahili",
+    "target_locale": "sw-KE",
+    "setting": "zero-shot",
+    "accuracy": 0.5712844653665098,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "bn-BD",
+    "target_lang_code": "lit_Latn",
+    "target_lang_label": "Lithuanian",
+    "target_locale": null,
+    "setting": "zero-shot",
+    "accuracy": null,
+    "status": "skipped_not_in_massive"
+  },
+  {
+    "task": "massive_intent",
+    "source": "bn-BD",
+    "target_lang_code": "pol_Latn",
+    "target_lang_label": "Polish",
+    "target_locale": "pl-PL",
+    "setting": "zero-shot",
+    "accuracy": 0.8453261600537996,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "bn-BD",
+    "target_lang_code": "mar_Deva",
+    "target_lang_label": "Marathi",
+    "target_locale": null,
+    "setting": "zero-shot",
+    "accuracy": null,
+    "status": "skipped_not_in_massive"
+  },
+  {
+    "task": "massive_intent",
+    "source": "bn-BD",
+    "target_lang_code": "mal_Mlym",
+    "target_lang_label": "Malayalam",
+    "target_locale": "ml-IN",
+    "setting": "zero-shot",
+    "accuracy": 0.8231338264963013,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "bn-BD",
+    "target_lang_code": "ben_Beng",
+    "target_lang_label": "Bengali",
+    "target_locale": "bn-BD",
+    "setting": "zero-shot",
+    "accuracy": 0.8607935440484197,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "bn-BD",
+    "target_lang_code": "zho_Hant",
+    "target_lang_label": "Chinese",
+    "target_locale": "zh-TW",
+    "setting": "zero-shot",
+    "accuracy": 0.7726967047747142,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "bn-BD",
+    "target_lang_code": "zho_Hans",
+    "target_lang_label": "Chinese",
+    "target_locale": "zh-CN",
+    "setting": "zero-shot",
+    "accuracy": 0.8103564223268326,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "bn-BD",
+    "target_lang_code": "vie_Latn",
+    "target_lang_label": "Vietnamese",
+    "target_locale": "vi-VN",
+    "setting": "zero-shot",
+    "accuracy": 0.8029589778076665,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "bn-BD",
+    "target_lang_code": "kaz_Cyrl",
+    "target_lang_label": "Kazakh",
+    "target_locale": null,
+    "setting": "zero-shot",
+    "accuracy": null,
+    "status": "skipped_not_in_massive"
+  },
+  {
+    "task": "massive_intent",
+    "source": "bn-BD",
+    "target_lang_code": "kir_Cyrl",
+    "target_lang_label": "Kyrgyz",
+    "target_locale": null,
+    "setting": "zero-shot",
+    "accuracy": null,
+    "status": "skipped_not_in_massive"
+  },
+  {
+    "task": "massive_intent",
+    "source": "bn-BD",
+    "target_lang_code": "bul_Cyrl",
+    "target_lang_label": "Bulgarian",
+    "target_locale": null,
+    "setting": "zero-shot",
+    "accuracy": null,
+    "status": "skipped_not_in_massive"
+  },
+  {
+    "task": "massive_intent",
+    "source": "bn-BD",
+    "target_lang_code": "rus_Cyrl",
+    "target_lang_label": "Russian",
+    "target_locale": "ru-RU",
+    "setting": "zero-shot",
+    "accuracy": 0.8375924680564896,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "bn-BD",
+    "target_lang_code": "bel_Cyrl",
+    "target_lang_label": "Belarusian",
+    "target_locale": null,
+    "setting": "zero-shot",
+    "accuracy": null,
+    "status": "skipped_not_in_massive"
+  },
+  {
+    "task": "massive_intent",
+    "source": "bn-BD",
+    "target_lang_code": "ukr_Cyrl",
+    "target_lang_label": "Ukrainian",
+    "target_locale": null,
+    "setting": "zero-shot",
+    "accuracy": null,
+    "status": "skipped_not_in_massive"
+  },
+  {
+    "task": "massive_intent",
+    "source": "bn-BD",
+    "target_lang_code": "ell_Grek",
+    "target_lang_label": "Greek",
+    "target_locale": "el-GR",
+    "setting": "zero-shot",
+    "accuracy": 0.8012777404169469,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "bn-BD",
+    "target_lang_code": "jpn_Jpan",
+    "target_lang_label": "Japanese",
+    "target_locale": "ja-JP",
+    "setting": "zero-shot",
+    "accuracy": 0.8483523873570948,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "bn-BD",
+    "target_lang_code": "kor_Hang",
+    "target_lang_label": "Korean",
+    "target_locale": "ko-KR",
+    "setting": "zero-shot",
+    "accuracy": 0.82817753866846,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "bn-BD",
+    "target_lang_code": "afr_Latn",
+    "target_lang_label": "Afrikaans",
+    "target_locale": "af-ZA",
+    "setting": "zero-shot",
+    "accuracy": 0.7501681237390719,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "bn-BD",
+    "target_lang_code": "arb_Arab",
+    "target_lang_label": "Arabic",
+    "target_locale": "ar-SA",
+    "setting": "zero-shot",
+    "accuracy": 0.6980497646267653,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "bn-BD",
+    "target_lang_code": "azj_Latn",
+    "target_lang_label": "Azerbaijani",
+    "target_locale": "az-AZ",
+    "setting": "zero-shot",
+    "accuracy": 0.7911903160726295,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "bn-BD",
+    "target_lang_code": "eus_Latn",
+    "target_lang_label": "Basque",
+    "target_locale": "eu-ES",
+    "setting": "zero-shot",
+    "accuracy": null,
+    "status": "skipped_load_failed"
+  },
+  {
+    "task": "massive_intent",
+    "source": "bn-BD",
+    "target_lang_code": "est_Latn",
+    "target_lang_label": "Estonian",
+    "target_locale": "et-EE",
+    "setting": "zero-shot",
+    "accuracy": null,
+    "status": "skipped_load_failed"
+  },
+  {
+    "task": "massive_intent",
+    "source": "bn-BD",
+    "target_lang_code": "hin_Deva",
+    "target_lang_label": "Hindi",
+    "target_locale": "hi-IN",
+    "setting": "zero-shot",
+    "accuracy": 0.8244788164088769,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "bn-BD",
+    "target_lang_code": "jav_Latn",
+    "target_lang_label": "Javanese",
+    "target_locale": "jv-ID",
+    "setting": "zero-shot",
+    "accuracy": 0.6075991930060525,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "bn-BD",
+    "target_lang_code": "lvs_Latn",
+    "target_lang_label": "Latvian",
+    "target_locale": "lv-LV",
+    "setting": "zero-shot",
+    "accuracy": 0.7895090786819099,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "bn-BD",
+    "target_lang_code": "khk_Cyrl",
+    "target_lang_label": "Mongolian",
+    "target_locale": "mn-MN",
+    "setting": "zero-shot",
+    "accuracy": 0.7710154673839946,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "bn-BD",
+    "target_lang_code": "pes_Arab",
+    "target_lang_label": "Persian",
+    "target_locale": "fa-IR",
+    "setting": "zero-shot",
+    "accuracy": 0.8402824478816409,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "bn-BD",
+    "target_lang_code": "swe_Latn",
+    "target_lang_label": "Swedish",
+    "target_locale": "sv-SE",
+    "setting": "zero-shot",
+    "accuracy": 0.8537323470073974,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "bn-BD",
+    "target_lang_code": "tha_Thai",
+    "target_lang_label": "Thai",
+    "target_locale": "th-TH",
+    "setting": "zero-shot",
+    "accuracy": 0.804640215198386,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "bn-BD",
+    "target_lang_code": "uzn_Latn",
+    "target_lang_label": "Uzbek",
+    "target_locale": "uz-UZ",
+    "setting": "zero-shot",
+    "accuracy": null,
+    "status": "skipped_load_failed"
+  },
+  {
+    "task": "massive_intent",
+    "source": "bn-BD",
+    "target_lang_code": "yor_Latn",
+    "target_lang_label": "Yoruba",
+    "target_locale": "yo-NG",
+    "setting": "zero-shot",
+    "accuracy": null,
+    "status": "skipped_load_failed"
+  },
+  {
+    "task": "massive_intent",
+    "source": "ml-IN",
+    "target_lang_code": "mya_Mymr",
+    "target_lang_label": "Burmese",
+    "target_locale": "my-MM",
+    "setting": "zero-shot",
+    "accuracy": 0.7501681237390719,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "ml-IN",
+    "target_lang_code": "fin_Latn",
+    "target_lang_label": "Finnish",
+    "target_locale": "fi-FI",
+    "setting": "zero-shot",
+    "accuracy": 0.8409549428379287,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "ml-IN",
+    "target_lang_code": "hun_Latn",
+    "target_lang_label": "Hungarian",
+    "target_locale": "hu-HU",
+    "setting": "zero-shot",
+    "accuracy": 0.8231338264963013,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "ml-IN",
+    "target_lang_code": "ron_Latn",
+    "target_lang_label": "Romanian",
+    "target_locale": "ro-RO",
+    "setting": "zero-shot",
+    "accuracy": 0.8362474781439139,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "ml-IN",
+    "target_lang_code": "fra_Latn",
+    "target_lang_label": "French",
+    "target_locale": "fr-FR",
+    "setting": "zero-shot",
+    "accuracy": 0.8433086751849361,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "ml-IN",
+    "target_lang_code": "ita_Latn",
+    "target_lang_label": "Italian",
+    "target_locale": "it-IT",
+    "setting": "zero-shot",
+    "accuracy": 0.8076664425016813,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "ml-IN",
+    "target_lang_code": "por_Latn",
+    "target_lang_label": "Portuguese",
+    "target_locale": "pt-PT",
+    "setting": "zero-shot",
+    "accuracy": 0.8285137861466039,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "ml-IN",
+    "target_lang_code": "spa_Latn",
+    "target_lang_label": "Spanish",
+    "target_locale": "es-ES",
+    "setting": "zero-shot",
+    "accuracy": 0.8258238063214526,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "ml-IN",
+    "target_lang_code": "deu_Latn",
+    "target_lang_label": "German",
+    "target_locale": "de-DE",
+    "setting": "zero-shot",
+    "accuracy": 0.8362474781439139,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "ml-IN",
+    "target_lang_code": "dan_Latn",
+    "target_lang_label": "Danish",
+    "target_locale": "da-DK",
+    "setting": "zero-shot",
+    "accuracy": 0.8520511096166778,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "ml-IN",
+    "target_lang_code": "eng_Latn",
+    "target_lang_label": "English",
+    "target_locale": "en-US",
+    "setting": "zero-shot",
+    "accuracy": 0.8698722259583053,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "ml-IN",
+    "target_lang_code": "tur_Latn",
+    "target_lang_label": "Turkish",
+    "target_locale": "tr-TR",
+    "setting": "zero-shot",
+    "accuracy": 0.8251513113651647,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "ml-IN",
+    "target_lang_code": "ind_Latn",
+    "target_lang_label": "Indonesian",
+    "target_locale": "id-ID",
+    "setting": "zero-shot",
+    "accuracy": 0.8490248823133827,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "ml-IN",
+    "target_lang_code": "zsm_Latn",
+    "target_lang_label": "Malay",
+    "target_locale": "ms-MY",
+    "setting": "zero-shot",
+    "accuracy": 0.8063214525891056,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "ml-IN",
+    "target_lang_code": "swh_Latn",
+    "target_lang_label": "Swahili",
+    "target_locale": "sw-KE",
+    "setting": "zero-shot",
+    "accuracy": 0.5672494956287828,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "ml-IN",
+    "target_lang_code": "lit_Latn",
+    "target_lang_label": "Lithuanian",
+    "target_locale": null,
+    "setting": "zero-shot",
+    "accuracy": null,
+    "status": "skipped_not_in_massive"
+  },
+  {
+    "task": "massive_intent",
+    "source": "ml-IN",
+    "target_lang_code": "pol_Latn",
+    "target_lang_label": "Polish",
+    "target_locale": "pl-PL",
+    "setting": "zero-shot",
+    "accuracy": 0.8463349024882313,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "ml-IN",
+    "target_lang_code": "mar_Deva",
+    "target_lang_label": "Marathi",
+    "target_locale": null,
+    "setting": "zero-shot",
+    "accuracy": null,
+    "status": "skipped_not_in_massive"
+  },
+  {
+    "task": "massive_intent",
+    "source": "ml-IN",
+    "target_lang_code": "mal_Mlym",
+    "target_lang_label": "Malayalam",
+    "target_locale": "ml-IN",
+    "setting": "zero-shot",
+    "accuracy": 0.8638197713517148,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "ml-IN",
+    "target_lang_code": "ben_Beng",
+    "target_lang_label": "Bengali",
+    "target_locale": "bn-BD",
+    "setting": "zero-shot",
+    "accuracy": 0.8140551445864156,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "ml-IN",
+    "target_lang_code": "zho_Hant",
+    "target_lang_label": "Chinese",
+    "target_locale": "zh-TW",
+    "setting": "zero-shot",
+    "accuracy": 0.7948890383322125,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "ml-IN",
+    "target_lang_code": "zho_Hans",
+    "target_lang_label": "Chinese",
+    "target_locale": "zh-CN",
+    "setting": "zero-shot",
+    "accuracy": 0.8305312710154674,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "ml-IN",
+    "target_lang_code": "vie_Latn",
+    "target_lang_label": "Vietnamese",
+    "target_locale": "vi-VN",
+    "setting": "zero-shot",
+    "accuracy": 0.8312037659717552,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "ml-IN",
+    "target_lang_code": "kaz_Cyrl",
+    "target_lang_label": "Kazakh",
+    "target_locale": null,
+    "setting": "zero-shot",
+    "accuracy": null,
+    "status": "skipped_not_in_massive"
+  },
+  {
+    "task": "massive_intent",
+    "source": "ml-IN",
+    "target_lang_code": "kir_Cyrl",
+    "target_lang_label": "Kyrgyz",
+    "target_locale": null,
+    "setting": "zero-shot",
+    "accuracy": null,
+    "status": "skipped_not_in_massive"
+  },
+  {
+    "task": "massive_intent",
+    "source": "ml-IN",
+    "target_lang_code": "bul_Cyrl",
+    "target_lang_label": "Bulgarian",
+    "target_locale": null,
+    "setting": "zero-shot",
+    "accuracy": null,
+    "status": "skipped_not_in_massive"
+  },
+  {
+    "task": "massive_intent",
+    "source": "ml-IN",
+    "target_lang_code": "rus_Cyrl",
+    "target_lang_label": "Russian",
+    "target_locale": "ru-RU",
+    "setting": "zero-shot",
+    "accuracy": 0.8483523873570948,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "ml-IN",
+    "target_lang_code": "bel_Cyrl",
+    "target_lang_label": "Belarusian",
+    "target_locale": null,
+    "setting": "zero-shot",
+    "accuracy": null,
+    "status": "skipped_not_in_massive"
+  },
+  {
+    "task": "massive_intent",
+    "source": "ml-IN",
+    "target_lang_code": "ukr_Cyrl",
+    "target_lang_label": "Ukrainian",
+    "target_locale": null,
+    "setting": "zero-shot",
+    "accuracy": null,
+    "status": "skipped_not_in_massive"
+  },
+  {
+    "task": "massive_intent",
+    "source": "ml-IN",
+    "target_lang_code": "ell_Grek",
+    "target_lang_label": "Greek",
+    "target_locale": "el-GR",
+    "setting": "zero-shot",
+    "accuracy": 0.8127101546738399,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "ml-IN",
+    "target_lang_code": "jpn_Jpan",
+    "target_lang_label": "Japanese",
+    "target_locale": "ja-JP",
+    "setting": "zero-shot",
+    "accuracy": 0.8523873570948218,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "ml-IN",
+    "target_lang_code": "kor_Hang",
+    "target_lang_label": "Korean",
+    "target_locale": "ko-KR",
+    "setting": "zero-shot",
+    "accuracy": 0.8392737054472091,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "ml-IN",
+    "target_lang_code": "afr_Latn",
+    "target_lang_label": "Afrikaans",
+    "target_locale": "af-ZA",
+    "setting": "zero-shot",
+    "accuracy": 0.7565568258238063,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "ml-IN",
+    "target_lang_code": "arb_Arab",
+    "target_lang_label": "Arabic",
+    "target_locale": "ar-SA",
+    "setting": "zero-shot",
+    "accuracy": 0.6923335574983187,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "ml-IN",
+    "target_lang_code": "azj_Latn",
+    "target_lang_label": "Azerbaijani",
+    "target_locale": "az-AZ",
+    "setting": "zero-shot",
+    "accuracy": 0.8016139878950908,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "ml-IN",
+    "target_lang_code": "eus_Latn",
+    "target_lang_label": "Basque",
+    "target_locale": "eu-ES",
+    "setting": "zero-shot",
+    "accuracy": null,
+    "status": "skipped_load_failed"
+  },
+  {
+    "task": "massive_intent",
+    "source": "ml-IN",
+    "target_lang_code": "est_Latn",
+    "target_lang_label": "Estonian",
+    "target_locale": "et-EE",
+    "setting": "zero-shot",
+    "accuracy": null,
+    "status": "skipped_load_failed"
+  },
+  {
+    "task": "massive_intent",
+    "source": "ml-IN",
+    "target_lang_code": "hin_Deva",
+    "target_lang_label": "Hindi",
+    "target_locale": "hi-IN",
+    "setting": "zero-shot",
+    "accuracy": 0.8372562205783457,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "ml-IN",
+    "target_lang_code": "jav_Latn",
+    "target_lang_label": "Javanese",
+    "target_locale": "jv-ID",
+    "setting": "zero-shot",
+    "accuracy": 0.6072629455279085,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "ml-IN",
+    "target_lang_code": "lvs_Latn",
+    "target_lang_label": "Latvian",
+    "target_locale": "lv-LV",
+    "setting": "zero-shot",
+    "accuracy": 0.800941492938803,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "ml-IN",
+    "target_lang_code": "khk_Cyrl",
+    "target_lang_label": "Mongolian",
+    "target_locale": "mn-MN",
+    "setting": "zero-shot",
+    "accuracy": 0.7854741089441829,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "ml-IN",
+    "target_lang_code": "pes_Arab",
+    "target_lang_label": "Persian",
+    "target_locale": "fa-IR",
+    "setting": "zero-shot",
+    "accuracy": 0.8486886348352387,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "ml-IN",
+    "target_lang_code": "swe_Latn",
+    "target_lang_label": "Swedish",
+    "target_locale": "sv-SE",
+    "setting": "zero-shot",
+    "accuracy": 0.8567585743106927,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "ml-IN",
+    "target_lang_code": "tha_Thai",
+    "target_lang_label": "Thai",
+    "target_locale": "th-TH",
+    "setting": "zero-shot",
+    "accuracy": 0.8174176193678547,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "ml-IN",
+    "target_lang_code": "uzn_Latn",
+    "target_lang_label": "Uzbek",
+    "target_locale": "uz-UZ",
+    "setting": "zero-shot",
+    "accuracy": null,
+    "status": "skipped_load_failed"
+  },
+  {
+    "task": "massive_intent",
+    "source": "ml-IN",
+    "target_lang_code": "yor_Latn",
+    "target_lang_label": "Yoruba",
+    "target_locale": "yo-NG",
+    "setting": "zero-shot",
+    "accuracy": null,
+    "status": "skipped_load_failed"
+  },
+  {
+    "task": "massive_intent",
+    "source": "my-MM",
+    "target_lang_code": "mya_Mymr",
+    "target_lang_label": "Burmese",
+    "target_locale": "my-MM",
+    "setting": "zero-shot",
+    "accuracy": 0.851714862138534,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "my-MM",
+    "target_lang_code": "fin_Latn",
+    "target_lang_label": "Finnish",
+    "target_locale": "fi-FI",
+    "setting": "zero-shot",
+    "accuracy": 0.7921990585070612,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "my-MM",
+    "target_lang_code": "hun_Latn",
+    "target_lang_label": "Hungarian",
+    "target_locale": "hu-HU",
+    "setting": "zero-shot",
+    "accuracy": 0.7767316745124412,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "my-MM",
+    "target_lang_code": "ron_Latn",
+    "target_lang_label": "Romanian",
+    "target_locale": "ro-RO",
+    "setting": "zero-shot",
+    "accuracy": 0.7740416946872899,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "my-MM",
+    "target_lang_code": "fra_Latn",
+    "target_lang_label": "French",
+    "target_locale": "fr-FR",
+    "setting": "zero-shot",
+    "accuracy": 0.8056489576328177,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "my-MM",
+    "target_lang_code": "ita_Latn",
+    "target_lang_label": "Italian",
+    "target_locale": "it-IT",
+    "setting": "zero-shot",
+    "accuracy": 0.7609280430396772,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "my-MM",
+    "target_lang_code": "por_Latn",
+    "target_lang_label": "Portuguese",
+    "target_locale": "pt-PT",
+    "setting": "zero-shot",
+    "accuracy": 0.7824478816408877,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "my-MM",
+    "target_lang_code": "spa_Latn",
+    "target_lang_label": "Spanish",
+    "target_locale": "es-ES",
+    "setting": "zero-shot",
+    "accuracy": 0.7817753866845999,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "my-MM",
+    "target_lang_code": "deu_Latn",
+    "target_lang_label": "German",
+    "target_locale": "de-DE",
+    "setting": "zero-shot",
+    "accuracy": 0.7794216543375925,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "my-MM",
+    "target_lang_code": "dan_Latn",
+    "target_lang_label": "Danish",
+    "target_locale": "da-DK",
+    "setting": "zero-shot",
+    "accuracy": 0.8053127101546739,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "my-MM",
+    "target_lang_code": "eng_Latn",
+    "target_lang_label": "English",
+    "target_locale": "en-US",
+    "setting": "zero-shot",
+    "accuracy": 0.8338937457969066,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "my-MM",
+    "target_lang_code": "tur_Latn",
+    "target_lang_label": "Turkish",
+    "target_locale": "tr-TR",
+    "setting": "zero-shot",
+    "accuracy": 0.7992602555480834,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "my-MM",
+    "target_lang_code": "ind_Latn",
+    "target_lang_label": "Indonesian",
+    "target_locale": "id-ID",
+    "setting": "zero-shot",
+    "accuracy": 0.8244788164088769,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "my-MM",
+    "target_lang_code": "zsm_Latn",
+    "target_lang_label": "Malay",
+    "target_locale": "ms-MY",
+    "setting": "zero-shot",
+    "accuracy": 0.7743779421654338,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "my-MM",
+    "target_lang_code": "swh_Latn",
+    "target_lang_label": "Swahili",
+    "target_locale": "sw-KE",
+    "setting": "zero-shot",
+    "accuracy": 0.5457296570275723,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "my-MM",
+    "target_lang_code": "lit_Latn",
+    "target_lang_label": "Lithuanian",
+    "target_locale": null,
+    "setting": "zero-shot",
+    "accuracy": null,
+    "status": "skipped_not_in_massive"
+  },
+  {
+    "task": "massive_intent",
+    "source": "my-MM",
+    "target_lang_code": "pol_Latn",
+    "target_lang_label": "Polish",
+    "target_locale": "pl-PL",
+    "setting": "zero-shot",
+    "accuracy": 0.8093476798924009,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "my-MM",
+    "target_lang_code": "mar_Deva",
+    "target_lang_label": "Marathi",
+    "target_locale": null,
+    "setting": "zero-shot",
+    "accuracy": null,
+    "status": "skipped_not_in_massive"
+  },
+  {
+    "task": "massive_intent",
+    "source": "my-MM",
+    "target_lang_code": "mal_Mlym",
+    "target_lang_label": "Malayalam",
+    "target_locale": "ml-IN",
+    "setting": "zero-shot",
+    "accuracy": 0.7804303967720242,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "my-MM",
+    "target_lang_code": "ben_Beng",
+    "target_lang_label": "Bengali",
+    "target_locale": "bn-BD",
+    "setting": "zero-shot",
+    "accuracy": 0.7521856086079355,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "my-MM",
+    "target_lang_code": "zho_Hant",
+    "target_lang_label": "Chinese",
+    "target_locale": "zh-TW",
+    "setting": "zero-shot",
+    "accuracy": 0.7673167451244116,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "my-MM",
+    "target_lang_code": "zho_Hans",
+    "target_lang_label": "Chinese",
+    "target_locale": "zh-CN",
+    "setting": "zero-shot",
+    "accuracy": 0.8016139878950908,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "my-MM",
+    "target_lang_code": "vie_Latn",
+    "target_lang_label": "Vietnamese",
+    "target_locale": "vi-VN",
+    "setting": "zero-shot",
+    "accuracy": 0.7834566240753195,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "my-MM",
+    "target_lang_code": "kaz_Cyrl",
+    "target_lang_label": "Kazakh",
+    "target_locale": null,
+    "setting": "zero-shot",
+    "accuracy": null,
+    "status": "skipped_not_in_massive"
+  },
+  {
+    "task": "massive_intent",
+    "source": "my-MM",
+    "target_lang_code": "kir_Cyrl",
+    "target_lang_label": "Kyrgyz",
+    "target_locale": null,
+    "setting": "zero-shot",
+    "accuracy": null,
+    "status": "skipped_not_in_massive"
+  },
+  {
+    "task": "massive_intent",
+    "source": "my-MM",
+    "target_lang_code": "bul_Cyrl",
+    "target_lang_label": "Bulgarian",
+    "target_locale": null,
+    "setting": "zero-shot",
+    "accuracy": null,
+    "status": "skipped_not_in_massive"
+  },
+  {
+    "task": "massive_intent",
+    "source": "my-MM",
+    "target_lang_code": "rus_Cyrl",
+    "target_lang_label": "Russian",
+    "target_locale": "ru-RU",
+    "setting": "zero-shot",
+    "accuracy": 0.8073301950235373,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "my-MM",
+    "target_lang_code": "bel_Cyrl",
+    "target_lang_label": "Belarusian",
+    "target_locale": null,
+    "setting": "zero-shot",
+    "accuracy": null,
+    "status": "skipped_not_in_massive"
+  },
+  {
+    "task": "massive_intent",
+    "source": "my-MM",
+    "target_lang_code": "ukr_Cyrl",
+    "target_lang_label": "Ukrainian",
+    "target_locale": null,
+    "setting": "zero-shot",
+    "accuracy": null,
+    "status": "skipped_not_in_massive"
+  },
+  {
+    "task": "massive_intent",
+    "source": "my-MM",
+    "target_lang_code": "ell_Grek",
+    "target_lang_label": "Greek",
+    "target_locale": "el-GR",
+    "setting": "zero-shot",
+    "accuracy": 0.7686617350369872,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "my-MM",
+    "target_lang_code": "jpn_Jpan",
+    "target_lang_label": "Japanese",
+    "target_locale": "ja-JP",
+    "setting": "zero-shot",
+    "accuracy": 0.8174176193678547,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "my-MM",
+    "target_lang_code": "kor_Hang",
+    "target_lang_label": "Korean",
+    "target_locale": "ko-KR",
+    "setting": "zero-shot",
+    "accuracy": 0.7824478816408877,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "my-MM",
+    "target_lang_code": "afr_Latn",
+    "target_lang_label": "Afrikaans",
+    "target_locale": "af-ZA",
+    "setting": "zero-shot",
+    "accuracy": 0.7138533960995292,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "my-MM",
+    "target_lang_code": "arb_Arab",
+    "target_lang_label": "Arabic",
+    "target_locale": "ar-SA",
+    "setting": "zero-shot",
+    "accuracy": 0.6590450571620713,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "my-MM",
+    "target_lang_code": "azj_Latn",
+    "target_lang_label": "Azerbaijani",
+    "target_locale": "az-AZ",
+    "setting": "zero-shot",
+    "accuracy": 0.7629455279085406,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "my-MM",
+    "target_lang_code": "eus_Latn",
+    "target_lang_label": "Basque",
+    "target_locale": "eu-ES",
+    "setting": "zero-shot",
+    "accuracy": null,
+    "status": "skipped_load_failed"
+  },
+  {
+    "task": "massive_intent",
+    "source": "my-MM",
+    "target_lang_code": "est_Latn",
+    "target_lang_label": "Estonian",
+    "target_locale": "et-EE",
+    "setting": "zero-shot",
+    "accuracy": null,
+    "status": "skipped_load_failed"
+  },
+  {
+    "task": "massive_intent",
+    "source": "my-MM",
+    "target_lang_code": "hin_Deva",
+    "target_lang_label": "Hindi",
+    "target_locale": "hi-IN",
+    "setting": "zero-shot",
+    "accuracy": 0.7992602555480834,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "my-MM",
+    "target_lang_code": "jav_Latn",
+    "target_lang_label": "Javanese",
+    "target_locale": "jv-ID",
+    "setting": "zero-shot",
+    "accuracy": 0.5615332885003362,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "my-MM",
+    "target_lang_code": "lvs_Latn",
+    "target_lang_label": "Latvian",
+    "target_locale": "lv-LV",
+    "setting": "zero-shot",
+    "accuracy": 0.7562205783456624,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "my-MM",
+    "target_lang_code": "khk_Cyrl",
+    "target_lang_label": "Mongolian",
+    "target_locale": "mn-MN",
+    "setting": "zero-shot",
+    "accuracy": 0.7441156691324815,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "my-MM",
+    "target_lang_code": "pes_Arab",
+    "target_lang_label": "Persian",
+    "target_locale": "fa-IR",
+    "setting": "zero-shot",
+    "accuracy": 0.8184263618022865,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "my-MM",
+    "target_lang_code": "swe_Latn",
+    "target_lang_label": "Swedish",
+    "target_locale": "sv-SE",
+    "setting": "zero-shot",
+    "accuracy": 0.8140551445864156,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "my-MM",
+    "target_lang_code": "tha_Thai",
+    "target_lang_label": "Thai",
+    "target_locale": "th-TH",
+    "setting": "zero-shot",
+    "accuracy": 0.7636180228648285,
+    "status": "ok"
+  },
+  {
+    "task": "massive_intent",
+    "source": "my-MM",
+    "target_lang_code": "uzn_Latn",
+    "target_lang_label": "Uzbek",
+    "target_locale": "uz-UZ",
+    "setting": "zero-shot",
+    "accuracy": null,
+    "status": "skipped_load_failed"
+  },
+  {
+    "task": "massive_intent",
+    "source": "my-MM",
+    "target_lang_code": "yor_Latn",
+    "target_lang_label": "Yoruba",
+    "target_locale": "yo-NG",
+    "setting": "zero-shot",
+    "accuracy": null,
+    "status": "skipped_load_failed"
+  }
+]

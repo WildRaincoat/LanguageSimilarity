@@ -1,0 +1,205 @@
+{
+  "model_name": "ai-forever/mGPT",
+  "flores_path": "/ACL_exp/data/flores/flores_all_dev",
+  "flores_split": "flores_all_dev",
+  "n_languages": 45,
+  "languages": [
+    "English",
+    "German",
+    "Danish",
+    "Swedish",
+    "Afrikaans",
+    "French",
+    "Italian",
+    "Spanish",
+    "Portuguese",
+    "Romanian",
+    "Russian",
+    "Ukrainian",
+    "Belarusian",
+    "Bulgarian",
+    "Polish",
+    "Greek",
+    "Lithuanian",
+    "Latvian",
+    "Hindi",
+    "Marathi",
+    "Bengali",
+    "Persian",
+    "Finnish",
+    "Hungarian",
+    "Estonian",
+    "Turkish",
+    "Azerbaijani",
+    "Uzbek",
+    "Kazakh",
+    "Kyrgyz",
+    "Arabic",
+    "Indonesian",
+    "Malay",
+    "Javanese",
+    "Malayalam",
+    "Chinese",
+    "Burmese",
+    "Japanese",
+    "Korean",
+    "Thai",
+    "Mongolian",
+    "Vietnamese",
+    "Swahili",
+    "Yoruba",
+    "Basque"
+  ],
+  "lang_used_codes": {
+    "English": [
+      "eng_Latn"
+    ],
+    "German": [
+      "deu_Latn"
+    ],
+    "Danish": [
+      "dan_Latn"
+    ],
+    "Swedish": [
+      "swe_Latn"
+    ],
+    "Afrikaans": [
+      "afr_Latn"
+    ],
+    "French": [
+      "fra_Latn"
+    ],
+    "Italian": [
+      "ita_Latn"
+    ],
+    "Spanish": [
+      "spa_Latn"
+    ],
+    "Portuguese": [
+      "por_Latn"
+    ],
+    "Romanian": [
+      "ron_Latn"
+    ],
+    "Russian": [
+      "rus_Cyrl"
+    ],
+    "Ukrainian": [
+      "ukr_Cyrl"
+    ],
+    "Belarusian": [
+      "bel_Cyrl"
+    ],
+    "Bulgarian": [
+      "bul_Cyrl"
+    ],
+    "Polish": [
+      "pol_Latn"
+    ],
+    "Greek": [
+      "ell_Grek"
+    ],
+    "Lithuanian": [
+      "lit_Latn"
+    ],
+    "Latvian": [
+      "lvs_Latn"
+    ],
+    "Hindi": [
+      "hin_Deva"
+    ],
+    "Marathi": [
+      "mar_Deva"
+    ],
+    "Bengali": [
+      "ben_Beng"
+    ],
+    "Persian": [
+      "pes_Arab"
+    ],
+    "Finnish": [
+      "fin_Latn"
+    ],
+    "Hungarian": [
+      "hun_Latn"
+    ],
+    "Estonian": [
+      "est_Latn"
+    ],
+    "Turkish": [
+      "tur_Latn"
+    ],
+    "Azerbaijani": [
+      "azj_Latn"
+    ],
+    "Uzbek": [
+      "uzn_Latn"
+    ],
+    "Kazakh": [
+      "kaz_Cyrl"
+    ],
+    "Kyrgyz": [
+      "kir_Cyrl"
+    ],
+    "Arabic": [
+      "arb_Arab"
+    ],
+    "Indonesian": [
+      "ind_Latn"
+    ],
+    "Malay": [
+      "zsm_Latn"
+    ],
+    "Javanese": [
+      "jav_Latn"
+    ],
+    "Malayalam": [
+      "mal_Mlym"
+    ],
+    "Chinese": [
+      "zho_Hans",
+      "zho_Hant"
+    ],
+    "Burmese": [
+      "mya_Mymr"
+    ],
+    "Japanese": [
+      "jpn_Jpan"
+    ],
+    "Korean": [
+      "kor_Hang"
+    ],
+    "Thai": [
+      "tha_Thai"
+    ],
+    "Mongolian": [
+      "khk_Cyrl"
+    ],
+    "Vietnamese": [
+      "vie_Latn"
+    ],
+    "Swahili": [
+      "swh_Latn"
+    ],
+    "Yoruba": [
+      "yor_Latn"
+    ],
+    "Basque": [
+      "eus_Latn"
+    ]
+  },
+  "top_k": 2000,
+  "merge_chinese": true,
+  "exclude_special_tokens": true,
+  "exclude_whitespace_only": true,
+  "outputs": {
+    "directional_json": "token_overlap_directional.json",
+    "directional_csv": "token_overlap_directional.csv",
+    "min_csv": "token_overlap_min.csv",
+    "max_csv": "token_overlap_max.csv",
+    "sum_csv": "token_overlap_sum.csv",
+    "avg_csv": "token_overlap_avg.csv",
+    "jaccard_csv": "token_overlap_jaccard.csv",
+    "topk_tokens_json": "topk_tokens_per_language.json"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "meta": {
+    "model": "google/mt5-large",
+    "flores_dir": "/ACL_exp/data/flores",
+    "flores_split": "flores_all_dev",
+    "langs": [
+      "Turkish",
+      "German",
+      "Italian",
+      "English",
+      "French",
+      "Danish",
+      "Chinese",
+      "Russian",
+      "Korean"
+    ],
+    "n_prompts_per_lang": 20,
+    "max_new_tokens": 25,
+    "sigma_clean": 0.0,
+    "n_repeat": 10,
+    "sigma_mults": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "ud_backend": "stanza_multi_lang_pipelines",
+    "stanza_dir": "/ACL_exp/stanza_resources",
+    "escape_noise_json": "/ACL_exp/Structure/escape_noise_mt5.json",
+    "fallback_escape_noise": 0.2,
+    "save_noisy_outputs": true,
+    "save_per_trial_metrics": false,
+    "seed": 42,
+    "notes": {
+      "sigma_noisy_policy": "sigma_noisy = mult * escape_noise[language]",
+      "metrics": [
+        "dep_overlap_labeled",
+        "dep_overlap_uas"
+      ],
+      "parser_policy": "parse outputs with prompt-language parser",
+      "noise_injection": "decoder-only FFN activation noise for mT5"
+    }
+  },
+  "per_language_escape": {
+    "Turkish": 3.29,
+    "German": 3.875,
+    "Italian": 2.665,
+    "English": 3.89,
+    "French": 3.9,
+    "Danish": 1.85,
+    "Chinese": 5.695,
+    "Russian": 3.45,
+    "Korean": 4.86
+  },
+  "summary": {
+    "1.0x": {
+      "Turkish": {
+        "n_prompts": 20,
+        "escape_noise": 3.29,
+        "sigma_noisy": 3.29,
+        "dep_overlap_labeled_mean": 0.18928847500538679,
+        "dep_overlap_labeled_std": 0.09138441228493495,
+        "dep_overlap_uas_mean": 0.24157709569841926,
+        "dep_overlap_uas_std": 0.11957995641404302
+      },
+      "German": {
+        "n_prompts": 20,
+        "escape_noise": 3.875,
+        "sigma_noisy": 3.875,
+        "dep_overlap_labeled_mean": 0.22225322428850305,
+        "dep_overlap_labeled_std": 0.13391036569637882,
+        "dep_overlap_uas_mean": 0.2618400930439415,
+        "dep_overlap_uas_std": 0.1369766707053005
+      },
+      "Italian": {
+        "n_prompts": 20,
+        "escape_noise": 2.665,
+        "sigma_noisy": 2.665,
+        "dep_overlap_labeled_mean": 0.24463202989820637,
+        "dep_overlap_labeled_std": 0.08215725553208553,
+        "dep_overlap_uas_mean": 0.2665875899384414,
+        "dep_overlap_uas_std": 0.09028556627003893
+      }
+    }
+  }
+}

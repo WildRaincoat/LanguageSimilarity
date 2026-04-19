@@ -1,0 +1,281 @@
+{
+  "meta": {
+    "model": "ai-forever/mGPT",
+    "flores_dir": "/ACL_exp/data/flores",
+    "flores_split": "flores_all_dev",
+    "langs": [
+      "English"
+    ],
+    "n_prompts_per_lang": 100,
+    "max_new_tokens": 25,
+    "sigma_clean": 0.0,
+    "n_repeat": 10,
+    "sigma_mults": [
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      1.0
+    ],
+    "ud_backend": "stanza_multi_lang_pipelines",
+    "stanza_dir": "/ACL_exp/stanza_resources",
+    "escape_noise_json": "/ACL_exp/Structure/escape_noise_mgpt.json",
+    "seed": 42,
+    "content_upos": [
+      "NOUN",
+      "VERB",
+      "ADJ",
+      "ADV",
+      "PROPN"
+    ],
+    "save_noisy_outputs": false,
+    "save_per_trial_detail": false,
+    "notes": {
+      "task": "English only; fine-grained content edits (NOUN/VERB/ADJ/ADV/PROPN)",
+      "sigma_policy": "sigma_noisy = mult * escape_noise[language]",
+      "edit_script": "Levenshtein shortest edit script over token strings",
+      "substitution_counting": "count both removed (from clean) and inserted (to noisy)",
+      "ratio_definition": "ratio_UPOS = delta_UPOS / total_content_edits (content-only denominator)"
+    }
+  },
+  "per_language_escape": {
+    "English": 0.18979999999999989
+  },
+  "summary": {
+    "0.1x": {
+      "English": {
+        "n_prompts": 100,
+        "escape_noise": 0.18979999999999989,
+        "sigma_noisy": 0.01897999999999999,
+        "total_content_edits_mean": 7.023999999999998,
+        "total_content_edits_std": 4.630380545916286,
+        "ratio_by_upos_mean": {
+          "NOUN": 0.2738386548332987,
+          "VERB": 0.11203460217543033,
+          "ADJ": 0.10541018138724018,
+          "ADV": 0.037764001019620214,
+          "PROPN": 0.09695256058441043
+        },
+        "ratio_by_upos_std": {
+          "NOUN": 0.19335504110086607,
+          "VERB": 0.09930756585405062,
+          "ADJ": 0.08352566975603518,
+          "ADV": 0.048238627129465035,
+          "PROPN": 0.13396598495448778
+        }
+      }
+    },
+    "0.2x": {
+      "English": {
+        "n_prompts": 100,
+        "escape_noise": 0.18979999999999989,
+        "sigma_noisy": 0.03795999999999998,
+        "total_content_edits_mean": 10.356000000000002,
+        "total_content_edits_std": 4.777872329813763,
+        "ratio_by_upos_mean": {
+          "NOUN": 0.3401631395491633,
+          "VERB": 0.15853634671571976,
+          "ADJ": 0.13934358625726137,
+          "ADV": 0.05645119258861419,
+          "PROPN": 0.1375057348892414
+        },
+        "ratio_by_upos_std": {
+          "NOUN": 0.18868271889604152,
+          "VERB": 0.11243360529909707,
+          "ADJ": 0.09091242251808773,
+          "ADV": 0.06672725386848756,
+          "PROPN": 0.1712965299979994
+        }
+      }
+    },
+    "0.3x": {
+      "English": {
+        "n_prompts": 100,
+        "escape_noise": 0.18979999999999989,
+        "sigma_noisy": 0.05693999999999996,
+        "total_content_edits_mean": 12.663999999999998,
+        "total_content_edits_std": 4.118191836231042,
+        "ratio_by_upos_mean": {
+          "NOUN": 0.3899829915706554,
+          "VERB": 0.17391675713911586,
+          "ADJ": 0.15658525060759076,
+          "ADV": 0.05964009802274273,
+          "PROPN": 0.13887490265989524
+        },
+        "ratio_by_upos_std": {
+          "NOUN": 0.16388100258637517,
+          "VERB": 0.1002060728183495,
+          "ADJ": 0.0821222925564854,
+          "ADV": 0.058895035593142124,
+          "PROPN": 0.15681936816693318
+        }
+      }
+    },
+    "0.4x": {
+      "English": {
+        "n_prompts": 100,
+        "escape_noise": 0.18979999999999989,
+        "sigma_noisy": 0.07591999999999996,
+        "total_content_edits_mean": 14.222999999999999,
+        "total_content_edits_std": 3.688735691263336,
+        "ratio_by_upos_mean": {
+          "NOUN": 0.38975963629130467,
+          "VERB": 0.18071371799496172,
+          "ADJ": 0.16576663895100427,
+          "ADV": 0.0649606482658993,
+          "PROPN": 0.14779935849682987
+        },
+        "ratio_by_upos_std": {
+          "NOUN": 0.1567127354699995,
+          "VERB": 0.09929962357563868,
+          "ADJ": 0.08157575684282974,
+          "ADV": 0.05968457777523433,
+          "PROPN": 0.16431707358383246
+        }
+      }
+    },
+    "0.5x": {
+      "English": {
+        "n_prompts": 100,
+        "escape_noise": 0.18979999999999989,
+        "sigma_noisy": 0.09489999999999994,
+        "total_content_edits_mean": 15.154000000000002,
+        "total_content_edits_std": 3.258294645976634,
+        "ratio_by_upos_mean": {
+          "NOUN": 0.4000412677650917,
+          "VERB": 0.19295527594434847,
+          "ADJ": 0.17326190157616125,
+          "ADV": 0.06566693023298623,
+          "PROPN": 0.1410746244814124
+        },
+        "ratio_by_upos_std": {
+          "NOUN": 0.1398858677118954,
+          "VERB": 0.10386274852057018,
+          "ADJ": 0.08721677640477674,
+          "ADV": 0.056943611878802744,
+          "PROPN": 0.15519766667687387
+        }
+      }
+    },
+    "0.6x": {
+      "English": {
+        "n_prompts": 100,
+        "escape_noise": 0.18979999999999989,
+        "sigma_noisy": 0.11387999999999993,
+        "total_content_edits_mean": 15.965000000000002,
+        "total_content_edits_std": 3.262341950194675,
+        "ratio_by_upos_mean": {
+          "NOUN": 0.41016997059669963,
+          "VERB": 0.19384828004614543,
+          "ADJ": 0.17977847009610837,
+          "ADV": 0.06403993425118576,
+          "PROPN": 0.1381633450098607
+        },
+        "ratio_by_upos_std": {
+          "NOUN": 0.1422885684287822,
+          "VERB": 0.1052521604105862,
+          "ADJ": 0.07511628444961024,
+          "ADV": 0.05908736962012851,
+          "PROPN": 0.15410582590098645
+        }
+      }
+    },
+    "0.7x": {
+      "English": {
+        "n_prompts": 100,
+        "escape_noise": 0.18979999999999989,
+        "sigma_noisy": 0.13285999999999992,
+        "total_content_edits_mean": 16.554999999999996,
+        "total_content_edits_std": 2.685270005046047,
+        "ratio_by_upos_mean": {
+          "NOUN": 0.42749820881248296,
+          "VERB": 0.17202825395305102,
+          "ADJ": 0.19144336845572682,
+          "ADV": 0.06537843841467107,
+          "PROPN": 0.1366517303640682
+        },
+        "ratio_by_upos_std": {
+          "NOUN": 0.13772277619247195,
+          "VERB": 0.09006367328178794,
+          "ADJ": 0.07946644562845609,
+          "ADV": 0.05485277410116311,
+          "PROPN": 0.14707018465474345
+        }
+      }
+    },
+    "0.8x": {
+      "English": {
+        "n_prompts": 100,
+        "escape_noise": 0.18979999999999989,
+        "sigma_noisy": 0.15183999999999992,
+        "total_content_edits_mean": 16.504,
+        "total_content_edits_std": 2.073543826399625,
+        "ratio_by_upos_mean": {
+          "NOUN": 0.4293864511945555,
+          "VERB": 0.16424646279839275,
+          "ADJ": 0.21447872887436215,
+          "ADV": 0.062462179687843296,
+          "PROPN": 0.12942617744484616
+        },
+        "ratio_by_upos_std": {
+          "NOUN": 0.13338703734049812,
+          "VERB": 0.09152582591704753,
+          "ADJ": 0.08362726717647598,
+          "ADV": 0.05683319816184535,
+          "PROPN": 0.1360867228761434
+        }
+      }
+    },
+    "0.9x": {
+      "English": {
+        "n_prompts": 100,
+        "escape_noise": 0.18979999999999989,
+        "sigma_noisy": 0.1708199999999999,
+        "total_content_edits_mean": 15.060000000000002,
+        "total_content_edits_std": 1.9521782705480561,
+        "ratio_by_upos_mean": {
+          "NOUN": 0.4286616986311961,
+          "VERB": 0.16351530496546046,
+          "ADJ": 0.2006318156567989,
+          "ADV": 0.06241715923249811,
+          "PROPN": 0.14477402151404634
+        },
+        "ratio_by_upos_std": {
+          "NOUN": 0.13798239033298038,
+          "VERB": 0.09609086110133894,
+          "ADJ": 0.08359279230301116,
+          "ADV": 0.06025048805825967,
+          "PROPN": 0.1426699752594461
+        }
+      }
+    },
+    "1.0x": {
+      "English": {
+        "n_prompts": 100,
+        "escape_noise": 0.18979999999999989,
+        "sigma_noisy": 0.18979999999999989,
+        "total_content_edits_mean": 13.767999999999999,
+        "total_content_edits_std": 1.8908135815040044,
+        "ratio_by_upos_mean": {
+          "NOUN": 0.4553432545266912,
+          "VERB": 0.16699056412713534,
+          "ADJ": 0.16306215591683856,
+          "ADV": 0.05482762816388977,
+          "PROPN": 0.15977639726544524
+        },
+        "ratio_by_upos_std": {
+          "NOUN": 0.15034440871018495,
+          "VERB": 0.10253790485926273,
+          "ADJ": 0.09142926275010627,
+          "ADV": 0.06267169393354259,
+          "PROPN": 0.14542915865124068
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,232 @@
+{
+  "flores_path": "/ACL_exp/data/flores/flores_all_dev",
+  "flores_split": "flores_all_dev",
+  "n_languages": 45,
+  "languages": [
+    "English",
+    "German",
+    "Danish",
+    "Swedish",
+    "Afrikaans",
+    "French",
+    "Italian",
+    "Spanish",
+    "Portuguese",
+    "Romanian",
+    "Russian",
+    "Ukrainian",
+    "Belarusian",
+    "Bulgarian",
+    "Polish",
+    "Greek",
+    "Lithuanian",
+    "Latvian",
+    "Hindi",
+    "Marathi",
+    "Bengali",
+    "Persian",
+    "Finnish",
+    "Hungarian",
+    "Estonian",
+    "Turkish",
+    "Azerbaijani",
+    "Uzbek",
+    "Kazakh",
+    "Kyrgyz",
+    "Arabic",
+    "Indonesian",
+    "Malay",
+    "Javanese",
+    "Malayalam",
+    "Chinese",
+    "Burmese",
+    "Japanese",
+    "Korean",
+    "Thai",
+    "Mongolian",
+    "Vietnamese",
+    "Swahili",
+    "Yoruba",
+    "Basque"
+  ],
+  "lang_used_codes": {
+    "English": [
+      "eng_Latn"
+    ],
+    "German": [
+      "deu_Latn"
+    ],
+    "Danish": [
+      "dan_Latn"
+    ],
+    "Swedish": [
+      "swe_Latn"
+    ],
+    "Afrikaans": [
+      "afr_Latn"
+    ],
+    "French": [
+      "fra_Latn"
+    ],
+    "Italian": [
+      "ita_Latn"
+    ],
+    "Spanish": [
+      "spa_Latn"
+    ],
+    "Portuguese": [
+      "por_Latn"
+    ],
+    "Romanian": [
+      "ron_Latn"
+    ],
+    "Russian": [
+      "rus_Cyrl"
+    ],
+    "Ukrainian": [
+      "ukr_Cyrl"
+    ],
+    "Belarusian": [
+      "bel_Cyrl"
+    ],
+    "Bulgarian": [
+      "bul_Cyrl"
+    ],
+    "Polish": [
+      "pol_Latn"
+    ],
+    "Greek": [
+      "ell_Grek"
+    ],
+    "Lithuanian": [
+      "lit_Latn"
+    ],
+    "Latvian": [
+      "lvs_Latn"
+    ],
+    "Hindi": [
+      "hin_Deva"
+    ],
+    "Marathi": [
+      "mar_Deva"
+    ],
+    "Bengali": [
+      "ben_Beng"
+    ],
+    "Persian": [
+      "pes_Arab"
+    ],
+    "Finnish": [
+      "fin_Latn"
+    ],
+    "Hungarian": [
+      "hun_Latn"
+    ],
+    "Estonian": [
+      "est_Latn"
+    ],
+    "Turkish": [
+      "tur_Latn"
+    ],
+    "Azerbaijani": [
+      "azj_Latn"
+    ],
+    "Uzbek": [
+      "uzn_Latn"
+    ],
+    "Kazakh": [
+      "kaz_Cyrl"
+    ],
+    "Kyrgyz": [
+      "kir_Cyrl"
+    ],
+    "Arabic": [
+      "arb_Arab"
+    ],
+    "Indonesian": [
+      "ind_Latn"
+    ],
+    "Malay": [
+      "zsm_Latn"
+    ],
+    "Javanese": [
+      "jav_Latn"
+    ],
+    "Malayalam": [
+      "mal_Mlym"
+    ],
+    "Chinese": [
+      "zho_Hans",
+      "zho_Hant"
+    ],
+    "Burmese": [
+      "mya_Mymr"
+    ],
+    "Japanese": [
+      "jpn_Jpan"
+    ],
+    "Korean": [
+      "kor_Hang"
+    ],
+    "Thai": [
+      "tha_Thai"
+    ],
+    "Mongolian": [
+      "khk_Cyrl"
+    ],
+    "Vietnamese": [
+      "vie_Latn"
+    ],
+    "Swahili": [
+      "swh_Latn"
+    ],
+    "Yoruba": [
+      "yor_Latn"
+    ],
+    "Basque": [
+      "eus_Latn"
+    ]
+  },
+  "merge_chinese": true,
+  "include_space": false,
+  "include_digit": true,
+  "unicode_buckets": [
+    "Latin",
+    "Cyrillic",
+    "Greek",
+    "Arabic",
+    "Hebrew",
+    "Devanagari",
+    "Bengali",
+    "Gurmukhi",
+    "Gujarati",
+    "Oriya",
+    "Tamil",
+    "Telugu",
+    "Kannada",
+    "Malayalam",
+    "Thai",
+    "Lao",
+    "Myanmar",
+    "Khmer",
+    "Georgian",
+    "Armenian",
+    "Ethiopic",
+    "Hangul",
+    "Hiragana",
+    "Katakana",
+    "CJK",
+    "Bopomofo",
+    "Kana_Ext",
+    "Fullwidth_Halfwidth",
+    "Punctuation",
+    "Digit",
+    "Space",
+    "CombiningMark",
+    "Symbol",
+    "OtherLetter",
+    "Other"
+  ],
+  "abls_matrix_csv": null,
+  "comparison_with_abls": {}
+}

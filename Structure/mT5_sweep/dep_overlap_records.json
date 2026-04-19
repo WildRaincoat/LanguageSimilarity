@@ -1,0 +1,1828 @@
+{
+  "meta": {
+    "model": "google/mt5-large",
+    "flores_dir": "/ACL_exp/data/flores",
+    "flores_split": "flores_all_dev",
+    "langs": [
+      "Turkish",
+      "German",
+      "Italian",
+      "English",
+      "French",
+      "Danish",
+      "Chinese",
+      "Russian",
+      "Korean"
+    ],
+    "n_prompts_per_lang": 20,
+    "max_new_tokens": 25,
+    "sigma_clean": 0.0,
+    "n_repeat": 10,
+    "sigma_mults": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "ud_backend": "stanza_multi_lang_pipelines",
+    "stanza_dir": "/ACL_exp/stanza_resources",
+    "escape_noise_json": "/ACL_exp/Structure/escape_noise_mt5.json",
+    "fallback_escape_noise": 0.2,
+    "save_noisy_outputs": true,
+    "save_per_trial_metrics": false,
+    "seed": 42,
+    "notes": {
+      "sigma_noisy_policy": "sigma_noisy = mult * escape_noise[language]",
+      "metrics": [
+        "dep_overlap_labeled",
+        "dep_overlap_uas"
+      ],
+      "parser_policy": "parse outputs with prompt-language parser",
+      "noise_injection": "decoder-only FFN activation noise for mT5"
+    }
+  },
+  "per_language_escape": {
+    "Turkish": 3.29,
+    "German": 3.875,
+    "Italian": 2.665,
+    "English": 3.89,
+    "French": 3.9,
+    "Danish": 1.85,
+    "Chinese": 5.695,
+    "Russian": 3.45,
+    "Korean": 4.86
+  },
+  "records": {
+    "1.0x": {
+      "Turkish": [
+        {
+          "prompt": "Pueblo'ların çoğunun ne kadar ücra oldukları düşünülürse Albuquerque ya da Santa Fe'ye seyahat etmeden önemli kayda değer bir hayatı bulamayacaksınız.",
+          "mult": 1.0,
+          "escape_noise": 3.29,
+          "sigma_noisy": 3.29,
+          "clean_output": "<extra_id_0>inde. <extra_id_1>inde.. Tüm Pueblo'lar - Dünyanın Tüm Şehirleri",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.10000000000000002,
+            "dep_overlap_uas_mean_over_trials": 0.12000000000000002,
+            "dep_overlap_labeled_std_over_trials": 0.09999999999999999,
+            "dep_overlap_uas_std_over_trials": 0.10770329614269007
+          },
+          "noisy_outputs": [
+            "<extra_id_0>leri içinde şöyle birini çıkaracak. Ayrıca tüm Pueblo'lar içinde",
+            "<extra_id_0>y",
+            "<extra_id_0>inde olacaktır. Tüm Pueblo'ların, tüm Pueblo'ların da tüm",
+            "<extra_id_0> Pueblo'ların çok daha yerinde ve ucuz. Pueblolar. <extra_id_14> Pueblo",
+            "<extra_id_0>ınızda. <extra_id_1> : Pueblo'ların çoğu Pueblo. - - - -",
+            "<extra_id_0> tüm Pueblo'lar. - Dünya'da.com - Dünya / Tüm",
+            "<extra_id_0>yacak. Pueblo'lar, Pueblo'lar, Pueblo'lar, Pueblo",
+            "<extra_id_0> veee.. Tüm Pueblolar - Tüm Pueblo'lar ve Pueblo",
+            "<extra_id_0>iniz alacaktır. <extra_id_1> Pueblo'lar - Pueblo Pueblos - Tüm",
+            "<extra_id_0> - Pueblo - Pueblo - Pueblo'nun her yönü görülen bir"
+          ]
+        },
+        {
+          "prompt": "Örneğin, okulda iyi performans göstermediği şeklinde klişeleşmiş ırksal bir azınlık ile özdeşleşen çocuklar, ırklarıyla ilgili klişeyi öğrendiklerinde okulda başarılı olmama eğilimindedir.",
+          "mult": 1.0,
+          "escape_noise": 3.29,
+          "sigma_noisy": 3.29,
+          "clean_output": "<extra_id_0>idir. <extra_id_1>in klişe olarak kabul edilen ırksal klişe. <extra_id_2>in klişe",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.1769230769230769,
+            "dep_overlap_uas_mean_over_trials": 0.23076923076923078,
+            "dep_overlap_labeled_std_over_trials": 0.06923076923076923,
+            "dep_overlap_uas_std_over_trials": 0.08426500884694864
+          },
+          "noisy_outputs": [
+            "<extra_id_0>ona ırksal azınlık olarak da kabul edilir. <extra_id_11>z. Ayrıca, <extra_id_6>",
+            "<extra_id_0>ü olarak, ırkıyla özdeşleşen çocuklar. <extra_id_11>, ırk değil, ırk",
+            "<extra_id_0>.com.com/ r. .. . <extra_id_4> ırksal azınlık olarak",
+            "<extra_id_0> ırksal bir klişesiyle özdeşleşen çocuklar... . . <extra_id_4> çocuklar",
+            "<extra_id_0>k çocuklara ırksal klişe eklenmektedir. <extra_id_6>l <extra_id_7> ırksal klişedir.",
+            "<extra_id_0>sası ırksal klişeler. Ayrıca, ırksal klişeler: Özellikle ırk",
+            "<extra_id_0>k veya klişeleşmiş ırkları öğrenen çocuklar, ırkları ile özdeşleşmişlerdir",
+            "<extra_id_0>in. . . . . . <extra_id_7>. . . <extra_id_8>ma . .",
+            "<extra_id_0>taşı. . - Okulda başarısız olan çocuklar, özellikle ırk <extra_id_7>liğine eğil",
+            "<extra_id_0> olmak eğilindedir. Okulda başarılı olmak ırksal klişe <extra_id_3>i <extra_id_14> bir sınıf"
+          ]
+        },
+        {
+          "prompt": "Doldurulup bayraklarla işaretlenmiş ve çatlaklara sıkıştırılmış kardan oluşur. Bölgeye yalnızca özel traktörler, yakıt ve erzak ile dolu kızaklar çekilerek gidilebilir.",
+          "mult": 1.0,
+          "escape_noise": 3.29,
+          "sigma_noisy": 3.29,
+          "clean_output": "<extra_id_0>idir. <extra_id_1> yalnızca araçla ve yalnızca araçla girilebilir. <extra_id_2> y",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.14999999999999997,
+            "dep_overlap_uas_mean_over_trials": 0.1571428571428571,
+            "dep_overlap_labeled_std_over_trials": 0.12142857142857143,
+            "dep_overlap_uas_std_over_trials": 0.12289036095775181
+          },
+          "noisy_outputs": [
+            "<extra_id_0>zdir. <extra_id_1>ten işaretlenmiştir. - Doldurulup <extra_id_2>na ittir <extra_id_17>ce <extra_id_18>lar",
+            "<extra_id_0>mektedir. . . . . <extra_id_55>",
+            "<extra_id_0>mindedir. <extra_id_1>ler arası çok uzun sürer. Bölgeye yalnızca özel araçsız",
+            "<extra_id_0> yerinde araç bulundurunması gerekmez. <extra_id_18> - - - <extra_id_5>ograf - -",
+            "<extra_id_0>otluk - - - - - - - - - <extra_id_41>r <extra_id_42>",
+            "<extra_id_0>larla gidilebilir. Bölgeye yalnızca otomobillerle gidilebilir. <extra_id_15>.",
+            "<extra_id_0>rarlar. <extra_id_1>e.  <extra_id_34> -",
+            "<extra_id_0>idir. <extra_id_1>yaklara devam edilebilir <extra_id_2>.  <extra_id_3>. - - - -",
+            "<extra_id_0> karla geçiş gerekmez. - Özel araç ile yalnızca özel araçlarla denize",
+            "<extra_id_0>saldır. <extra_id_1>lar. Bölge yalnızca yağışçı ve askerlik bölgesidir."
+          ]
+        },
+        {
+          "prompt": "Bunu \"foton\" adı verilen çok küçük ışık partiküllerini emerek yaparlar.",
+          "mult": 1.0,
+          "escape_noise": 3.29,
+          "sigma_noisy": 3.29,
+          "clean_output": "<extra_id_0>er. <extra_id_1>er. <extra_id_2>er. Bunu foton adı verilen çok küçük ışık partikül",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.20714285714285713,
+            "dep_overlap_uas_mean_over_trials": 0.2571428571428571,
+            "dep_overlap_labeled_std_over_trials": 0.11271238455756787,
+            "dep_overlap_uas_std_over_trials": 0.14708043058552855
+          },
+          "noisy_outputs": [
+            "<extra_id_0>lar... - - - - - - - - - -",
+            "<extra_id_0>r. - Vikipedi - Vikipedi - Tümünü Göster - Türkçe <extra_id_3> -",
+            "<extra_id_0>eri ısıtırlar. .  <extra_id_9>. . . . . . .",
+            "<extra_id_0>r. <extra_id_1> - Fotoğraflar <extra_id_2>ri Fotoğraflar - Fotoğraf <extra_id_2>if <extra_id_7>. <extra_id_8> ancak",
+            "<extra_id_0> ışık alır. - Fotoğraflar - - - -- Fotoğraflar -",
+            "<extra_id_0>lar. <extra_id_1>. Bu ışık sadece bir ışıktır. - Bilim ve Teknik -",
+            "<extra_id_0>  <extra_id_1>yi ışıklarını emerek yaparlar.  <extra_id_15>vaz - - - -",
+            "<extra_id_0>.  <extra_id_1>n - yeşil-  <extra_id_3>n - yeşil- yeşil -",
+            "<extra_id_0>u okur. Daha önceki Yıl <extra_id_1> ışık alır. Daha sonraki Yıl ışık",
+            "<extra_id_0>. <extra_id_1>oylar. Daha çok - Daha Daha Daha Daha - Daha"
+          ]
+        },
+        {
+          "prompt": "Piquet Jr. 2009 Macaristan Grand Prix'sinden sonra görevden alındı.",
+          "mult": 1.0,
+          "escape_noise": 3.29,
+          "sigma_noisy": 3.29,
+          "clean_output": "<extra_id_0> yerine sadece o zaman görevlendirildi. Nelson Piquet Jr. ve Nelson Piquet Jr.",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.12666666666666668,
+            "dep_overlap_uas_mean_over_trials": 0.17333333333333334,
+            "dep_overlap_labeled_std_over_trials": 0.06960204339273701,
+            "dep_overlap_uas_std_over_trials": 0.09977753031397177
+          },
+          "noisy_outputs": [
+            "<extra_id_0>as'a - Sergio Perez - Sergio Perez Nelson - Fernando Alonso - Sergio",
+            "<extra_id_0> olarak kabul edildi. - - - - - - - -",
+            "<extra_id_0>ıldı. <extra_id_1> Martin Sauber'ın oğlu - Fernando'nun oğlu - Sergio Sergio",
+            "<extra_id_0> 6. - Nelson Pérez Jr. - - - - - - - -",
+            "<extra_id_0> Fernando Alonso'nun olarak olarak devam etti. Fernando Alonso. .",
+            "<extra_id_0>n olarak kabul edildi. Dennis Ericsson ve Nelson Piquet Jr.'un arasında görev",
+            "<extra_id_0>) - McLaren - - - -  <extra_id_14> - - - -",
+            "<extra_id_0> oldu. Sergio Perez, Sergio Perez, Sergio Perez ve Sergio Perez <extra_id_1>eix <extra_id_2>hi Sergio Perez",
+            "<extra_id_0> attı. - Nelson Piquet Jr. Nelson Piquet Jr.'nin yerine getirilmemesi Leon'",
+            "<extra_id_0>nınaları - - - - - - - - - -"
+          ]
+        },
+        {
+          "prompt": "Kaçak içkiler, metanol dahil olmak üzere çeşitli tehlikeli yabancı maddeleri içerebilir ve küçük dozlarda bile körlüğe veya ölüme neden olabilir.",
+          "mult": 1.0,
+          "escape_noise": 3.29,
+          "sigma_noisy": 3.29,
+          "clean_output": "<extra_id_0>ebilir. <extra_id_1> yabancı maddeler içerebilir <extra_id_2>ebilir.  <extra_id_3>ebilir.  <extra_id_4>ebilir.  <extra_id_5>",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.05714285714285714,
+            "dep_overlap_uas_mean_over_trials": 0.06428571428571428,
+            "dep_overlap_labeled_std_over_trials": 0.06226998490772391,
+            "dep_overlap_uas_std_over_trials": 0.06738557951469001
+          },
+          "noisy_outputs": [
+            "<extra_id_0>yitir.com'a teşekkür ederiz.  <extra_id_5>  <extra_id_13>t: Sağlık Haberleri -",
+            "<extra_id_0>giz yabancı maddeler - Sağlık haberleri .com",
+            "<extra_id_0> içerebilir. <extra_id_1>: Sağlık haberleri - Sağlık haberleri - Sağlık Haberleri -",
+            "<extra_id_0>abilir. Pekiyi ? - Sağlık Haberleri  <extra_id_1>n  <extra_id_2> madde -  <extra_id_7>",
+            "<extra_id_0> e t  <extra_id_1>eridir. <extra_id_2>  <extra_id_3> t t t t t t",
+            "<extra_id_0>memizden neler neler oluyor.  <extra_id_4>  <extra_id_10> maddeler içeren alkollü içkilerde",
+            "<extra_id_0>. - Sağlık - Bilim -  <extra_id_1> maddeler nelere göre değişiriyor mu",
+            "<extra_id_0> metanol. <extra_id_1>unaltı maddelerini taciz etmek için neler yapıyor <extra_id_3> türkiye sağlık",
+            "<extra_id_0>ölümcül yabancı maddeler. - Sağlık Haberleri - Sağlık - Dünya",
+            "<extra_id_0> alkol, alkol ve alkollü içkilerin zararları.  <extra_id_15>z. . ."
+          ]
+        },
+        {
+          "prompt": "Pittman, koşulların önümüzdeki hafta bir ara düzeleceğini telkin etti.",
+          "mult": 1.0,
+          "escape_noise": 3.29,
+          "sigma_noisy": 3.29,
+          "clean_output": "<extra_id_0>inde olacağını söyledi.  <extra_id_1> - Dünya Haberleri - Radikal Pittman, koşuların ön",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.18,
+            "dep_overlap_uas_mean_over_trials": 0.23333333333333334,
+            "dep_overlap_labeled_std_over_trials": 0.0669991708074726,
+            "dep_overlap_uas_std_over_trials": 0.09545214042184236
+          },
+          "noisy_outputs": [
+            "<extra_id_0>, - Dünya - Dünya - Dünya - Dünya - Dünya -",
+            "<extra_id_0>, o temsilci, o basınla devam etti.  <extra_id_4>,  <extra_id_4>...",
+            "<extra_id_0>lendi. - Daha fazla",
+            "<extra_id_0>inde devam etti. .. . .  <extra_id_18> haberleri...  <extra_id_7> - Dünya",
+            "<extra_id_0>... 'Bugün'te 'Bugün' e devam eden haberleri var <extra_id_17>Dİ",
+            "<extra_id_0> -  <extra_id_1> - Sabah - Sabah - Pittman’ın - Sabah -",
+            "<extra_id_0>ayı attı. - Daha önceki Haberler... Daha önceki Konular...  <extra_id_7>tik <extra_id_8>",
+            "<extra_id_0>leşti. .. - Sabah Haberleri Haberler » SAĞLIK » Sabah » Aydın Haberleri Sabah",
+            "<extra_id_0> olarak... . .  <extra_id_17>...  <extra_id_4>sa... - Dünya  <extra_id_5> devam",
+            "<extra_id_0>le verdi. - CNN Türkçe - CNN Türkçe - Sabah - CNN"
+          ]
+        },
+        {
+          "prompt": "Uyuşturucu koklayan köpekler herhangi bir zamanda önceden haber vermeden kullanılabileceğinden buna sıra beklemek de dahildir.",
+          "mult": 1.0,
+          "escape_noise": 3.29,
+          "sigma_noisy": 3.29,
+          "clean_output": "<extra_id_0>. <extra_id_1>.. - Kadın ve Çocuk Sağlığı Merkezi - Kadın ve Çocuk Sağlığı Merkezi",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.16875,
+            "dep_overlap_uas_mean_over_trials": 0.19375,
+            "dep_overlap_labeled_std_over_trials": 0.10843344733060921,
+            "dep_overlap_uas_std_over_trials": 0.10986497394529342
+          },
+          "noisy_outputs": [
+            "<extra_id_0>tatlar - istanbul.com.net istanbul escort istanbul istanbul escort istanbul istanbul escort",
+            "<extra_id_0>dir. - - - - - - - - - - <extra_id_7> <extra_id_50>",
+            "<extra_id_0>. .. . . . .  <extra_id_18>",
+            "<extra_id_0> sadece o erkekler olarak kullanabilirler. <extra_id_15>a saygı duymaz.",
+            "<extra_id_0>mek etmektedir. - İzmir haberleri - istanbul.net",
+            "<extra_id_0> erkek a erkek a  <extra_id_1>eleri var. - Kadın Portal",
+            "<extra_id_0>e burada bulunabilir. Ayrıcalığı <extra_id_17>dir.",
+            "<extra_id_0> sadece o zamanda.. <extra_id_7>un..  <extra_id_8>. . .",
+            "<extra_id_0> - Genel - Genel Genel Konu - Genel - Genel - Genel",
+            "<extra_id_0>idir. - - - - - - - - - - -"
+          ]
+        },
+        {
+          "prompt": "İstasyon, daha önce bir jiroskopun uzay istasyonu görevinde kaybolmasına rağmen uzay yürüyüşünün sonuna kadar durumunu sürdürdü.",
+          "mult": 1.0,
+          "escape_noise": 3.29,
+          "sigma_noisy": 3.29,
+          "clean_output": "<extra_id_0> istasyonu görevini sürdürdü. Uzay istasyonu görevi <extra_id_1>ini sürdürdü. <extra_id_2> istasyonu görevini",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.24,
+            "dep_overlap_uas_mean_over_trials": 0.38,
+            "dep_overlap_labeled_std_over_trials": 0.09043106644167023,
+            "dep_overlap_uas_std_over_trials": 0.12310790208412925
+          },
+          "noisy_outputs": [
+            "<extra_id_0>nın görevi devam ediyor. Uzay <extra_id_4>landılar uydusu... <extra_id_5>l...",
+            "<extra_id_0> geliyor. Uzay istasyonu görevinde devam eden bir arıza. <extra_id_1> devam ediyor. <extra_id_9>.",
+            "<extra_id_0>... Uzay istasyonu görevleri devam ediyor... Uzay istasyonu görevi <extra_id_1> olarak <extra_id_2>",
+            "<extra_id_0>drıldı.. Dünya'dan uzay istasyonu görevi devam ediyor <extra_id_15> - Dünya Haberleri",
+            "<extra_id_0>lemi görevi devam etti. Daha önceki Haber Uzay İstasyonu Görevesinde Kazalar",
+            "<extra_id_0>erek Uzay İstasyonu'nun görevinde başarısız bir şekilde görevlendirdiği belirtildi. <extra_id_18>,...",
+            "<extra_id_0> olarak devam etti. Dünya, - Haber Merkezi | ESA - Dünya Haberleri <extra_id_14>m",
+            "<extra_id_0>er.. Uzay'ın tüm haberleri...  <extra_id_15>...  <extra_id_16>...  <extra_id_17> t",
+            "<extra_id_0>lik uyduyu.com. uyduyu.com.tr.com.tr/aa <extra_id_1>yi",
+            "<extra_id_0>lilere bildirilmişti. Etiketler: Dünya - Dünya - Dünya Uzay İstasyonu'nun"
+          ]
+        },
+        {
+          "prompt": "Çığ olayları bir anormallik değildir; dik yamaçlar yalnızca çok yavaş tutunabilirler ve fazla miktarlar çığ olarak düşer.",
+          "mult": 1.0,
+          "escape_noise": 3.29,
+          "sigma_noisy": 3.29,
+          "clean_output": "<extra_id_0>.  <extra_id_1>.  <extra_id_2>.  <extra_id_3>.  <extra_id_4>. çığ olayı çığ o",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.14615384615384616,
+            "dep_overlap_uas_mean_over_trials": 0.15384615384615388,
+            "dep_overlap_labeled_std_over_trials": 0.12616322666812865,
+            "dep_overlap_uas_std_over_trials": 0.13323467750529827
+          },
+          "noisy_outputs": [
+            "<extra_id_0>. - - - - - - - - - - -",
+            "<extra_id_0> çığ olayları çığ olayları bir anormallik değildir <extra_id_1>en çığ olayları",
+            "<extra_id_0>oktur.  <extra_id_1> çığ olayları bir anormallik değildir. .  <extra_id_14>.",
+            "<extra_id_0> çığ olayları bir anormallik değildir <extra_id_1>ıştır.  <extra_id_11>. . .  <extra_id_12>",
+            "<extra_id_0>nin olamaz. - <extra_id_1> çığ olayı olarak düşer.  <extra_id_9>.",
+            "<extra_id_0> sadece bir çığ olayı değildir.  <extra_id_13> olarak düşer.  <extra_id_41>",
+            "<extra_id_0> çığ olarak düşer.  <extra_id_1> çığ çığ çığ olayı",
+            "<extra_id_0>nge çığ olarak düşer.  <extra_id_1>: - - - ^ -",
+            "<extra_id_0>meç olası çığ olayları. .  <extra_id_6> altı",
+            "<extra_id_0> çığ olayı anormaldir. <extra_id_1>en çığ olayı bir anormallik"
+          ]
+        },
+        {
+          "prompt": "Küçük çocuklu ailelerin daha fazla hazırlık yapması gerekebilir fakat bebeklerle ve okul öncesi çocuklarla bile gününüzü kolayca açık havada geçirebilirsiniz.",
+          "mult": 1.0,
+          "escape_noise": 3.29,
+          "sigma_noisy": 3.29,
+          "clean_output": "<extra_id_0> günü geçirebilirsiniz.  <extra_id_1> günü nerede geçirebilirsiniz? Küçük çocuklu aileler ve okul öncesi",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.13333333333333333,
+            "dep_overlap_uas_mean_over_trials": 0.22000000000000003,
+            "dep_overlap_labeled_std_over_trials": 0.09428090415820634,
+            "dep_overlap_uas_std_over_trials": 0.13678856352455462
+          },
+          "noisy_outputs": [
+            "<extra_id_0>er.lar. - Çocukla.com Küçük çocuklu ailelerle gününüzü",
+            "<extra_id_0> Bahçekız Çocuk Parkı - Bahçe Çocuk Parkı Bahçede Çocuk Parkı",
+            "<extra_id_0> çocuklarla günün için yeterli imkanlar. Küçük çocuklu ailelerin özellikle de ...",
+            "<extra_id_0>alternatiflerinde gününüzü bahçede açık havada geçirebilirsiniz.  <extra_id_13>lar",
+            "<extra_id_0>ak.com.tr.n Çocuklarla bahçede eğlence. <extra_id_18>lar <extra_id_39> o",
+            "<extra_id_0>en Çocuk Parkı - Çocuk Parkı nerede? -",
+            "<extra_id_0> bahçelerde geçirebilirsiniz. Çocuklarla bahçede ne kadar keyif yapıyoruz? Çocuklarla bahçe",
+            "<extra_id_0>k.  <extra_id_1>re. Küçük çocuklu ailelerin...",
+            "<extra_id_0> Çocuk bahçe bahçe bahçe bahçe bahçe bahçe bahçe bahçe",
+            "<extra_id_0>. Özellikle çocuklar için bahçede sıcak bir ortam yaratabilirsiniz. - Çocuklar için"
+          ]
+        },
+        {
+          "prompt": "Kapanışta, Türk dans grubu Anadolu Ateşi \"Truva\" adlı gösteriyi icra etti.",
+          "mult": 1.0,
+          "escape_noise": 3.29,
+          "sigma_noisy": 3.29,
+          "clean_output": "<extra_id_0> grubu Anadolu Ateşi \"Truva\" adlı gösteriyi icra etti. <extra_id_15> grubu Anadolu",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.30666666666666664,
+            "dep_overlap_uas_mean_over_trials": 0.43999999999999995,
+            "dep_overlap_labeled_std_over_trials": 0.12719189352225943,
+            "dep_overlap_uas_std_over_trials": 0.1638427430325934
+          },
+          "noisy_outputs": [
+            "<extra_id_0>u Anadolu Ateşi'nin gösterilerini yaptı.. Kapanışta,  <extra_id_3>lendi. <extra_id_56>",
+            "<extra_id_0>li\" Anadolu Ateti icra etti. <extra_id_7>u. <extra_id_9> konserleri izledi. Anadolu Ate",
+            "<extra_id_0> ve Türkçe dans gösterilerini icra etti.  <extra_id_1> yabancı dilde Türkçe dans gösterileri yaptı.",
+            "<extra_id_0>t Anadolu Ate, Anadolu Ate, Anadolu Ate ve Anadolu Ate, Anadolu A",
+            "<extra_id_0>nadı.org - Anadolu Ateşi) Anadolu Ateşi <extra_id_15> oldu <extra_id_17>ti. <extra_id_18>inde",
+            "<extra_id_0> kalın dansi Anadolu Ateşi Anadolu Ateşi Anadolu Ateşi... <extra_id_15>lendi",
+            "<extra_id_0> istek ve isteklerle dans etmeye başladı. Anadolu Ateşi <extra_id_14>oğretim",
+            "<extra_id_0>, Anadolu Ate ve Anadolu Ate\"nin gösterilerini izledik. Gösteri <extra_id_17>re <extra_id_4> gösteri",
+            "<extra_id_0>.com.tr/aa <extra_id_15>le Anadolu Atekası, <extra_id_16>lar, Anadolu Atekası <extra_id_17>",
+            "<extra_id_0>i Anadolu Ate ise \"Karnaval\" adlı gösterisinde yer aldı. <extra_id_15>ladık <extra_id_2>.."
+          ]
+        },
+        {
+          "prompt": "Doktorlar, haşhaş tohumu özlerinden üretilen morfin ve banotu tohumlarından elde edilen skopolamin de dahil olmak üzere birçok sakinleştirici hakkında bilgiye sahipti.",
+          "mult": 1.0,
+          "escape_noise": 3.29,
+          "sigma_noisy": 3.29,
+          "clean_output": "<extra_id_0> elde edilen skopolamin.  <extra_id_1> elde edilen skopolamin.  <extra_id_2> elde",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.3666666666666667,
+            "dep_overlap_uas_mean_over_trials": 0.4833333333333333,
+            "dep_overlap_labeled_std_over_trials": 0.1589898669028243,
+            "dep_overlap_uas_std_over_trials": 0.20344259359556172
+          },
+          "noisy_outputs": [
+            "<extra_id_0>in. - Sağlık - Sağlık - SAĞLIK <extra_id_14>idir. . .  <extra_id_15>",
+            "<extra_id_0> doktorlar, skopolamin, banotu tohumu, banotu, banotu, banotu... <extra_id_18>...",
+            "<extra_id_0> - Bilimsel Bilimsel haberleri takip ediliyor...  <extra_id_17>.",
+            "<extra_id_0>n elde edilen skopolamin. skopolamin olarak elde edilir? <extra_id_1>...",
+            "<extra_id_0>i.. - - <extra_id_1>teyi - - - - - -",
+            "<extra_id_0>i. <extra_id_1>a <extra_id_2> elde edilen skopolamin <extra_id_2>a.  <extra_id_3>ın - Sağlık Haberleri",
+            "<extra_id_0> ve skopolamin elde edilen skopolamin <extra_id_1> skopolamin elde etmek için",
+            "<extra_id_0>. <extra_id_1>haş tohumu özlerinden elde edilen morfin ve banotu özlerinden elde edilen morf",
+            "<extra_id_0> Haber <extra_id_1>:  <extra_id_2>.  <extra_id_3> - - Sağlık - Haberler - Sağlık -",
+            "<extra_id_0> elde edilen skopolamin. - Kaynak: Shutterstock <extra_id_3>  <extra_id_9> -  <extra_id_11>lci"
+          ]
+        },
+        {
+          "prompt": "Bu göçebe taşkınlıklarının ve yürüyüşlerinin her biri yaklaşık 17 gün sürer.",
+          "mult": 1.0,
+          "escape_noise": 3.29,
+          "sigma_noisy": 3.29,
+          "clean_output": "<extra_id_0> sürer <extra_id_1>. Bu seferler üç ay sürer <extra_id_2> sürer <extra_id_3> sürer <extra_id_4> sürer <extra_id_5> süre",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.041176470588235294,
+            "dep_overlap_uas_mean_over_trials": 0.07647058823529412,
+            "dep_overlap_labeled_std_over_trials": 0.05911691541835818,
+            "dep_overlap_uas_std_over_trials": 0.06984907110022305
+          },
+          "noisy_outputs": [
+            "<extra_id_0>ıcıklerdir. - - Dünyanın haberleri - Dünyanın haberleri haberler",
+            "<extra_id_0> - - - - - - - - - - - -",
+            "<extra_id_0>yi. oyrıdır. Bu olayda çok sayıları artar.  <extra_id_7>idir.",
+            "<extra_id_0>er. Bu yürüyüşler devam edecektir.  <extra_id_4> devam edilir. <extra_id_8> ve -",
+            "<extra_id_0>yüzük etkinlikleridir <extra_id_2> burada devam ederler <extra_id_3>ler. Bu ayda ortalama",
+            "<extra_id_0>iri. Tüm ülkelerde yığınaklar vardır <extra_id_13>lar. Tüm ülkelerde devam eder <extra_id_4>",
+            "<extra_id_0>kınıkları devam eder. Bu haftalık olarak devam eder. . <extra_id_5>ular.",
+            "<extra_id_0>tır.  <extra_id_1>llarıdır.  <extra_id_2>imi devam eder. Tüm ülkelerde dahil edilir.",
+            "<extra_id_0>r.  <extra_id_1> olarak geçer. Dünyanın her yönü olarak kabul edilir",
+            "<extra_id_0>ge devam eder. İlk önceki tarihi sabaha devam eder. Sonra devam eder."
+          ]
+        },
+        {
+          "prompt": "İndus Vadisi Uygarlığı, günümüzdeki Pakistan'ın çoğunu ve Kuzeybatı Hindistan ile Kuzeydoğu Afganistan'daki bazı bölgeleri kapsayan, Kuzeybatı Hindistan'da bulunan bir alt-kıtasal Bronz Çağı uygarlığıydı.",
+          "mult": 1.0,
+          "escape_noise": 3.29,
+          "sigma_noisy": 3.29,
+          "clean_output": "<extra_id_0>ti. <extra_id_1>ti. <extra_id_2>ti. İndus Vadisi Uygarlığı <extra_id_3>ti. İndus Vadisi Uygarlığı <extra_id_4>",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.1875,
+            "dep_overlap_uas_mean_over_trials": 0.225,
+            "dep_overlap_labeled_std_over_trials": 0.1152443057161611,
+            "dep_overlap_uas_std_over_trials": 0.1125
+          },
+          "noisy_outputs": [
+            "<extra_id_0>ları vardı. İndus Vadisi Uygarlığı  <extra_id_1>e İndus Vadisi Uygarlığı <extra_id_2>inde İndus Vadisi",
+            "<extra_id_0>a Kaynak: Wikipedia, Wikipedia, Vikipedi <extra_id_14>ğ. <extra_id_16>. Kaynak. - -  <extra_id_17>",
+            "<extra_id_0>... İndus Vadisi Uygarlığı İndus Vadisi Uygarlığı Kuzeybatı Hindistan <extra_id_13> Bölgesi, İndus",
+            "<extra_id_0> Uygarlıkları. İndus Vadisi Uygarlığı İndus Vadisi Uygarlığı  <extra_id_1>na Uygarlığı tarihi",
+            "<extra_id_0> bölgelerinden biriydi. .. <extra_id_1>llik İndus Vadisi Uygarlığı İndus Vadisi Uygarlığı",
+            "<extra_id_0>, İndus Vadisi Uygarlığı <extra_id_1>id. İndus Vadisi Uygarlığı Kuzeybatı Hindistan'ta İ",
+            "<extra_id_0>. <extra_id_1> tarihi İndus Vadisi Uygarlığı - Vikipedi İndus Vadisi Uygarlığı <extra_id_2>k Uygarlığı",
+            "<extra_id_0> tarihi ile İndus Vadisi Uygarlığı'na giren ülkeleri vardı.  <extra_id_15> kıtasal",
+            "<extra_id_0>.  <extra_id_1>.  <extra_id_2>. İndus Vadisi Uygarlığı İndus Vadisi Uygarlığı <extra_id_4>i İndus Vad",
+            "<extra_id_0>. <extra_id_1> a.  <extra_id_2> çok altın altın altın Çağı uygarlığıdır. Doğu Hindi"
+          ]
+        },
+        {
+          "prompt": "Birinin geçmişini anlamanız o kişinin kültürünü anladığınız anlamına gelmese de kişinin kuruluşun geçmişindeki nerede yer aldığı konusunda en azından biraz fikir edinmeye yardımcı olur.",
+          "mult": 1.0,
+          "escape_noise": 3.29,
+          "sigma_noisy": 3.29,
+          "clean_output": "<extra_id_0>inde yer aldığı konusunda size yardımcı olur <extra_id_1>inde yer aldığı konusunda size yardımcı olur.",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.18,
+            "dep_overlap_uas_mean_over_trials": 0.24000000000000005,
+            "dep_overlap_labeled_std_over_trials": 0.09910712498212337,
+            "dep_overlap_uas_std_over_trials": 0.13399834161494517
+          },
+          "noisy_outputs": [
+            "<extra_id_0> geçmişinizden. <extra_id_1>. geçmiş  <extra_id_2>kşi <extra_id_3> geçmiş <extra_id_4>iktir. Peki",
+            "<extra_id_0> olarak bu geçmişte olmalıdır. . <extra_id_7> <extra_id_3>ya..  <extra_id_9> ..",
+            "<extra_id_0>esinde yer aldığı konusundaki fikir sahibi olur.  <extra_id_3>geçmişi.com <extra_id_14> tarih. -",
+            "<extra_id_0>a yardımcı olur. <extra_id_1>enin.  <extra_id_2>..  <extra_id_7>ar... . <extra_id_8>",
+            "<extra_id_0>er.  <extra_id_1>z geçmişine bakmak gerekli bir şeydir.  <extra_id_2>u  <extra_id_3> -",
+            "<extra_id_0> birinin geçmişini anlamak. <extra_id_1>. . <extra_id_2> olarak.. geçmiş tarihi. <extra_id_2>",
+            "<extra_id_0>ler. <extra_id_1>inin. <extra_id_2>: geçmişte geçmişe geçmişe geçmişe.",
+            "<extra_id_0> olarak anlamanız. - - - - - - - - <extra_id_17>",
+            "<extra_id_0> olacaktır. <extra_id_1>sa.net <extra_id_2> nerededir? - - <extra_id_4> o o",
+            "<extra_id_0> geçmiş okur. <extra_id_1> geçmiş. geçmiş  <extra_id_2> geçmiş.  <extra_id_13>m"
+          ]
+        },
+        {
+          "prompt": "Protonlar pozitif elektrik yüküne sahipken nötronların yükü yoktur. Elektronlar negatif elektrik yüküne sahiptir.",
+          "mult": 1.0,
+          "escape_noise": 3.29,
+          "sigma_noisy": 3.29,
+          "clean_output": "<extra_id_0> yükü vardır.  <extra_id_1> yükü vardır. Elektrik yükünü nötronlar alır. <extra_id_2>",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.3411764705882353,
+            "dep_overlap_uas_mean_over_trials": 0.3588235294117647,
+            "dep_overlap_labeled_std_over_trials": 0.18564392750658237,
+            "dep_overlap_uas_std_over_trials": 0.16936682410456433
+          },
+          "noisy_outputs": [
+            "<extra_id_0> sadece nötronların yükü var. Özellikle nötronların yükü var.",
+            "<extra_id_0> veya nötronların yükü vardır. Elektrikte nötronlar yükü vardır. Nö",
+            "<extra_id_0>. Elektrikte nötronlar ve nötronların yükü vardır. Elektrik yükü",
+            "<extra_id_0>ir yükü vardır. <extra_id_1>n yükü yoktur. Elektrik akımı yoktur. Elektrik yük",
+            "<extra_id_0>ş bu nötronların yükü yoktur. Nötronların yükü yoktur. Elektrik yük",
+            "<extra_id_0>töre yükü vardır. Elektrikte nötronların yükü vardır. Elektrikte nöt",
+            "<extra_id_0>onlar negatif elektrik yüküne sahiptir.  <extra_id_4>onlar negatif elektrik yüküne sahiptir.  <extra_id_5>m",
+            "<extra_id_0>sidir. <extra_id_1>im yükü yoktur. Elektrik yükü varken nötronların y",
+            "<extra_id_0>lar nötronların yükü yoktur.  <extra_id_4> Nötronlar negatif elektrik yüküdür. <extra_id_5>",
+            "<extra_id_0>. Elektrikte yükü yoktur. Elektrikte yükü yoktur. Elektrikte y"
+          ]
+        },
+        {
+          "prompt": "Yeni Zelanda polisi, Kara Güzellik çok alçaktan uçtuğundan Bay Reid'in ne kadar hızlı gittiğini görmek için hız radar silahlarını kullanmada sorun yaşadı ve polisin Bay Reid'i ölçmeyi başardığı tek zaman onun hızının 160 km/saate düştüğü zamandı.",
+          "mult": 1.0,
+          "escape_noise": 3.29,
+          "sigma_noisy": 3.29,
+          "clean_output": "<extra_id_0> Güzellik'te.. - Dünyadan haberler - Dünyadan Haberler - Dünya",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.29999999999999993,
+            "dep_overlap_uas_mean_over_trials": 0.37272727272727274,
+            "dep_overlap_labeled_std_over_trials": 0.14686813110366828,
+            "dep_overlap_uas_std_over_trials": 0.20103040352269072
+          },
+          "noisy_outputs": [
+            "<extra_id_0>yay - Güzellik - haberler.com.. Sonra",
+            "<extra_id_0>  <extra_id_1>.. - Dünya Haberleri - Dünya Haberleri - Dünya Haberleri <extra_id_39>.",
+            "<extra_id_0> çok iyiydi. - Dünya - Dünya - Dünya - Dünya - Yeni",
+            "<extra_id_0>uydu.com - Dünya haberleri - Dünya Haberleri - Yeni Zelanda Haberleri <extra_id_1>  <extra_id_11>",
+            "<extra_id_0>anız yok. - - - - - - - - - -",
+            "<extra_id_0>l <extra_id_1> olarak olarak devam etti. Yeni Zelanda, Yeni Zelanda, Yeni Zelanda <extra_id_13>",
+            "<extra_id_0>, - Dünya - Dünya - Dünya Bugün  <extra_id_15>z <extra_id_16>. Sonra o",
+            "<extra_id_0>yere çok hızlı uçtuğunu gördü. Yeni <extra_id_15>lik <extra_id_3> çok hızlıydı. -",
+            "<extra_id_0>ı kullanabildi. - Dünyanın Dünyası - Yeniselanda - Yeni - Yeni",
+            "<extra_id_0>lere yüklü bir sorundu. - Dünya - Dünya - Dünya Haberleri -"
+          ]
+        },
+        {
+          "prompt": "Kuzey Afrika'daki İtalyanlar için işler başından beri iyi gitmedi. 10 Haziran 1940'ta İtalya'nın savaş ilanından bir hafta sonra İngiliz 11. Süvari Birliği, Libya'daki Capuzzo Kalesi'ni ele geçirdi.",
+          "mult": 1.0,
+          "escape_noise": 3.29,
+          "sigma_noisy": 3.29,
+          "clean_output": "<extra_id_0> İtalyanlar için işler iyi gitmedi. <extra_id_1> İtalyanlar için işler iyi gitmedi <extra_id_2>",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.07647058823529411,
+            "dep_overlap_uas_mean_over_trials": 0.08235294117647059,
+            "dep_overlap_labeled_std_over_trials": 0.09860620361317772,
+            "dep_overlap_uas_std_over_trials": 0.09913117380207483
+          },
+          "noisy_outputs": [
+            "<extra_id_0>inden İtalyan'a geçti.  <extra_id_39>... .",
+            "<extra_id_0>kun İtalyanlar için işler iyi gitmedi. İtalyanlar için işler iyi <extra_id_1>k bir başarı",
+            "<extra_id_0>'den İtalya'a ait. İtalyan basınında haberler var",
+            "<extra_id_0> İtalyanlara yardımcı olmak için...  <extra_id_1>, İtalyanler...  <extra_id_16>n...",
+            "<extra_id_0>sa, İtalyanlar ve İtalyanleri aşağıda bıraktı.  <extra_id_1>. <extra_id_15>ti",
+            "<extra_id_0> İtalyan İtalyanlar, Libya'de İtalyanlar ve Libya'da İtalyan",
+            "<extra_id_0>iğini ele geçirdi. Libya'da İtalyanlar İtalyanlara karşı darbe aldı  <extra_id_13>",
+            "<extra_id_0>. İtalyanlar içinde İtalyanlar için de İtalyanlarla birlikte savaşmaya başladılar.",
+            "<extra_id_0>vit. İtalyanlar için işler iyi gitmedi. İtalyanlar için işler iyiydi  <extra_id_9>",
+            "<extra_id_0> Libya'ya geldi. İtalyanlar, İtalyanlar ve İngilizler, Libya'da"
+          ]
+        },
+        {
+          "prompt": "Bu vekiller, Pakistan Anayasası'nın 247. Maddesine göre yönetimsel ve hukuki hizmetler sunma sorumluluğuna sahip.",
+          "mult": 1.0,
+          "escape_noise": 3.29,
+          "sigma_noisy": 3.29,
+          "clean_output": "<extra_id_0> vekilleri de dahil olmak üzere tüm vekiller görevlendiriliyor. Vekillerin görevleri",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.30000000000000004,
+            "dep_overlap_uas_mean_over_trials": 0.36923076923076925,
+            "dep_overlap_labeled_std_over_trials": 0.14370416686361082,
+            "dep_overlap_uas_std_over_trials": 0.18461538461538463
+          },
+          "noisy_outputs": [
+            "<extra_id_0>VİP'ye dahil edilecektir. - - Başbakanlık -Pakistan'da vekiller",
+            "<extra_id_0>le olarak görevlendirilmek. Bu vekiller, Pakistan Anayasası'nın 247. Maddesine göre ve",
+            "<extra_id_0>de..  <extra_id_1> vekilleri, tüm ülkelerin geneli vekilleri... ve",
+            "<extra_id_0>, neler yapacağını? - Tüm vekiller görevde.r <extra_id_1>. vekillerin görevi",
+            "<extra_id_0>ru. Tüm yazılar Tüm vekillerden oluşur. Tüm vekiller Pakistan Başbakanı Muhammed",
+            "<extra_id_0>ar.. Vekiller, Pakistan Anayasa'nın 247. Maddesine göre seçiliyor. Vekiller, tüm",
+            "<extra_id_0> tüm ülkelerde görev yapan vekillere ait.  <extra_id_3>ya devam edecekler. Ve",
+            "<extra_id_0>unları takip eden vekiller ve vekillerin görevleri devam etmeleri sağlanması. Vekillerin görevleri",
+            "<extra_id_0> sözü yerine devam ediyor. 'de devam ediyor. Vekiller arasında olan ve",
+            "<extra_id_0>de. 'Pakistan Anayasa'sının 247. Maddesine göre görevlendirilen vekiller var mı? 247."
+          ]
+        }
+      ],
+      "German": [
+        {
+          "prompt": "Arias wurde positiv auf einen milden Fall des Virus getestet, sagte der Präsidentschaftsminister.",
+          "mult": 1.0,
+          "escape_noise": 3.875,
+          "sigma_noisy": 3.875,
+          "clean_output": "<extra_id_0>. <extra_id_1>. <extra_id_2>.  <extra_id_3>.  <extra_id_4>.  <extra_id_5>.  <extra_id_6>.  <extra_id_7>.  <extra_id_8>.",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.09473684210526315,
+            "dep_overlap_uas_mean_over_trials": 0.1,
+            "dep_overlap_labeled_std_over_trials": 0.09355994123490093,
+            "dep_overlap_uas_std_over_trials": 0.08947368421052632
+          },
+          "noisy_outputs": [
+            "<extra_id_0>s.  <extra_id_1> - t.de Präsident - Thema: -  <extra_id_15>- -",
+            "<extra_id_0> Sofort nachfrage erhalten <extra_id_1>-Aria Arias hatte auch keine Symptome. <extra_id_2>.",
+            "<extra_id_0> negative Tests. <extra_id_1> Bericht zeigen -  <extra_id_3>  <extra_id_9> - Auch schon keine",
+            "<extra_id_0> berichtete <extra_id_1> Auch sagte Präsident des Präsidenten - von Arias - Bericht",
+            "<extra_id_0> - Sputnik Deutschland. Aktuell - Aktuell - Sputnik NEWS - Weitere Informationen erhalten",
+            "<extra_id_0> sagte: Der Präsident des Präsidenten Fernando Arias hatte sich bereits krank ...",
+            "<extra_id_0> sagte sagt bestätigt Berichten  <extra_id_10> auch in der Republik Paraguay.  <extra_id_11>",
+            "<extra_id_0> einer Präsidenten- und Präsidenten-Minister. <extra_id_15> einen Präsident - sagte.",
+            "<extra_id_0> sich. Auch hat Corona <extra_id_1>falls. <extra_id_2>bis.de  <extra_id_2> Arias - - Präsidenten",
+            "<extra_id_0>e - Eine Infektionen in den USA - Paraguay"
+          ]
+        },
+        {
+          "prompt": "Zum Zeitpunkt der Auszeichnung haben Atlantas Schulen die Testergebnisse erheblich verbessert.",
+          "mult": 1.0,
+          "escape_noise": 3.875,
+          "sigma_noisy": 3.875,
+          "clean_output": "<extra_id_0> Schule <extra_id_1> Schule Atlanta Schule Atlanta Schule Atlanta Schule Atlanta Schule Atlanta Atlanta Atlanta Atlanta Atlanta Atlanta Atlanta",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.1590909090909091,
+            "dep_overlap_uas_mean_over_trials": 0.23636363636363633,
+            "dep_overlap_labeled_std_over_trials": 0.11544022817454815,
+            "dep_overlap_uas_std_over_trials": 0.13142574813455418
+          },
+          "noisy_outputs": [
+            "<extra_id_0>orstat die Atlanta-Schule Atlanta-Schule.de/Atlanta-Schools-news-news.html Atlantas",
+            "<extra_id_0>lin Schule - Schule - Atlanta - Atlanta - Schulen - Schule  <extra_id_14>",
+            "<extra_id_0> Atlanta, Atlanta, Georgia, Georgia. Atlantas Schulen -n <extra_id_7>ern würde  <extra_id_9>en",
+            "<extra_id_0> auch die Schule Atlantas.  <extra_id_1>Schulen  <extra_id_5> auch die Atlanta Schule. . Atlanta",
+            "<extra_id_0>en besseren. Auch sagt die ganz Atlanta bessern? Auch bessererlich.",
+            "<extra_id_0> -  <extra_id_1>t ihre Schule in Atlantas Schulen - Schule Atlanta - Schule",
+            "<extra_id_0>",
+            "<extra_id_0> Atlantas Schulen. Die Schule in Atlanta, Georgia <extra_id_1>e - n - n -",
+            "<extra_id_0> entschäften. Atlanta Schule - Schule in der Stadt Atlanta - Schulen -",
+            "<extra_id_0> lernen - tz <extra_id_13> - nächstes schulsystem - - -"
+          ]
+        },
+        {
+          "prompt": "Weltweit gibt es fast 200 Lauftouren-Organisationen. Die meisten arbeiten unabhängig.",
+          "mult": 1.0,
+          "escape_noise": 3.875,
+          "sigma_noisy": 3.875,
+          "clean_output": "<extra_id_0> auch gemeinsam.  <extra_id_1> arbeiten unabhängig.  <extra_id_2> arbeiten unabhängig <extra_id_3> arbeiten unabhängig",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.1625,
+            "dep_overlap_uas_mean_over_trials": 0.1625,
+            "dep_overlap_labeled_std_over_trials": 0.1159202311936963,
+            "dep_overlap_uas_std_over_trials": 0.1159202311936963
+          },
+          "noisy_outputs": [
+            "<extra_id_0>en. Auch geht es schon. Die Initiative reicht sich auch.",
+            "<extra_id_0>",
+            "<extra_id_0> über einen. Eine",
+            "<extra_id_0>- und auch unabhängig. Auch ohne eigene eigene Webseite. Eine eigene Organisation",
+            "<extra_id_0> - triathlon.de/ - wandern - -  <extra_id_13> gehen. -",
+            "<extra_id_0> auches t  <extra_id_14>u rn  <extra_id_2> unabhängig. Auch unabhängige Organisation",
+            "<extra_id_0>: Ihr Tipps für einen empfehlenswerte erhalten.  <extra_id_13>en auch ohne.",
+            "<extra_id_0> ... - Ihre - Ihre - - - <extra_id_18>  <extra_id_7>t  <extra_id_16>",
+            "<extra_id_0>ieren. <extra_id_1> - Deutsche laufen - österreichische - Touren-News -  <extra_id_16>",
+            "<extra_id_0>eskönnen.de. n - - - auch - laufen  <extra_id_16>."
+          ]
+        },
+        {
+          "prompt": "Auch Ameisenvölker marschieren und nisten in verschiedenen Phasen.",
+          "mult": 1.0,
+          "escape_noise": 3.875,
+          "sigma_noisy": 3.875,
+          "clean_output": "<extra_id_0>en. <extra_id_1>en.de - Ameisenvölker marschieren Auch Ameisenvölker marschieren",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.26,
+            "dep_overlap_uas_mean_over_trials": 0.26999999999999996,
+            "dep_overlap_labeled_std_over_trials": 0.14966629547095764,
+            "dep_overlap_uas_std_over_trials": 0.1676305461424021
+          },
+          "noisy_outputs": [
+            "<extra_id_0>en. Auch Ameisenvölker marschieren und marschieren. Auch Ameisen <extra_id_14>s auch",
+            "<extra_id_0> i. Die Ameisenvölker marschieren und nisten",
+            "<extra_id_0> auch Ameisenvölker marschieren in verschiedenen Zeitlichen. <extra_id_15>en.",
+            "<extra_id_0>uer auch auch einige weitere Völker auch marschieren. <extra_id_17>el <extra_id_15>- Auch",
+            "<extra_id_0>uen - - - Auch Ameisenvölker marschieren. <extra_id_15> - Auch!",
+            "<extra_id_0>ten. Auch Ameisenvölker marschieren und nisten - Auch Ameisenvölkern",
+            "<extra_id_0>enen auch Auch Ameisenvölkervölker marschieren Auch Ameisenvölker marschieren",
+            "<extra_id_0>schon einiges ihre Freunde werden. Auch Ameisenvölker nisten. Auch <extra_id_13>umher",
+            "<extra_id_0> auch Ameisenvölker marschieren. Auch Ameisenvölker marschieren. <extra_id_16>o <extra_id_41>.",
+            "<extra_id_0> gehen nisten <extra_id_1>en. Auch Ameisenvölker marschieren auch Ameisenvölker"
+          ]
+        },
+        {
+          "prompt": "San Francisco hat eine umfassende touristische Infrastruktur mit zahlreichen Hotels, Restaurants und erstklassigen Kongresseinrichtungen aufgebaut.",
+          "mult": 1.0,
+          "escape_noise": 3.875,
+          "sigma_noisy": 3.875,
+          "clean_output": "<extra_id_0> auch einen riesigen Kongresszentrum. <extra_id_1> San Francisco - Aktuelles <extra_id_2> - Aktuelles",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.31666666666666665,
+            "dep_overlap_uas_mean_over_trials": 0.3388888888888889,
+            "dep_overlap_labeled_std_over_trials": 0.09312808119022338,
+            "dep_overlap_uas_std_over_trials": 0.11235415786753712
+          },
+          "noisy_outputs": [
+            "<extra_id_0> - - - - - - - - - - - -",
+            "<extra_id_0> Region. - San Francisco - San Francisco - San Francisco <extra_id_7>ly <extra_id_8>- - San Francisco -",
+            "<extra_id_0> Ihr Besuch in San Francisco - San Francisco - Eine Welt der Kongresse - - -",
+            "<extra_id_0> und Gastronomie. Auch in San Francisco liegtu. Auch in San Francisco <extra_id_6>est. <extra_id_56>park.",
+            "<extra_id_0> einen Tag imgrößten der San Francisco <extra_id_1>, San Francisco - Eine wichtige städtische",
+            "<extra_id_0> reichen sehr gut in der Zeit kennen. <extra_id_3>  <extra_id_4>t - Auch auch einen",
+            "<extra_id_0>? San Francisco ist eine Stadt der Moderne. <extra_id_15> - - Eine Übersichts -  <extra_id_16>",
+            "<extra_id_0>u - San Francisco - s.a. <extra_id_1>reise - - San Francisco <extra_id_15>: San Francisco",
+            "<extra_id_0> - a - a - a - a - - - <extra_id_17>g",
+            "<extra_id_0>... San Francisco ist... <extra_id_1>ä <extra_id_34> mit San Francisco"
+          ]
+        },
+        {
+          "prompt": "Sie sollten Ihre Vielflieger-Airline in einem Bündnis gründlich aussuchen.",
+          "mult": 1.0,
+          "escape_noise": 3.875,
+          "sigma_noisy": 3.875,
+          "clean_output": "<extra_id_0>flieger-Airline-Bündnis-Aussuchen <extra_id_1>flieger-Airline-Bündnis-Aus",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.1875,
+            "dep_overlap_uas_mean_over_trials": 0.23125,
+            "dep_overlap_labeled_std_over_trials": 0.11180339887498948,
+            "dep_overlap_uas_std_over_trials": 0.14265890263141662
+          },
+          "noisy_outputs": [
+            "<extra_id_0>losess buchen - Günstige Fluggesellschaften günstig kaufen -  <extra_id_11>.",
+            "<extra_id_0> auch einige Gründe. <extra_id_1>: Eine  <extra_id_16>e Ihre  <extra_id_17> fliegen.  <extra_id_7>",
+            "<extra_id_0>igent. einfache wählen. ?  <extra_id_17>nlich fliegen <extra_id_18>- <extra_id_10>-Air <extra_id_5>-",
+            "<extra_id_0>s einer gute Wahl sein.  <extra_id_17> einige .  <extra_id_1>n",
+            "<extra_id_0>",
+            "<extra_id_0>. Sie auch auch sehr gründlich einen Anbieter finden.  <extra_id_7>o. s",
+            "<extra_id_0>. - - - - - Eine - - keine - -",
+            "<extra_id_0>er gehts. . auch <extra_id_1>  <extra_id_2> Sie auch schon",
+            "<extra_id_0>ernden. . Ihre . . . :",
+            "<extra_id_0> etwas fliegen. . <extra_id_1>. ..  <extra_id_2>  <extra_id_3>.  <extra_id_14>. ."
+          ]
+        },
+        {
+          "prompt": "Zu Beginn des Krieges bewegten sie sich meist an der Meeresoberfläche, aber als sich das Radar weiterentwickelte und immer genauer wurde, waren die U-Boote zum Abtauchen gezwungen, um nicht gesehen zu werden.",
+          "mult": 1.0,
+          "escape_noise": 3.875,
+          "sigma_noisy": 3.875,
+          "clean_output": "<extra_id_0>. Auch die Radaranlagen waren sehr genau. Auch die Radaranlagen waren sehr",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.1214285714285714,
+            "dep_overlap_uas_mean_over_trials": 0.17142857142857143,
+            "dep_overlap_labeled_std_over_trials": 0.11088696211614303,
+            "dep_overlap_uas_std_over_trials": 0.13627702877384937
+          },
+          "noisy_outputs": [
+            "<extra_id_0>s-amerikanischen U-Boote-Achs. Auch hatten sie schon schon gesehen",
+            "<extra_id_0>e der U-Boote waren. auch etwashalbem",
+            "<extra_id_0>e die größte U-Boote. Die U-Boote hatten auch einen Radar <extra_id_4>",
+            "<extra_id_0> -a) - auch bei der Nachrichtentext . Auch hatten die U-Boote?",
+            "<extra_id_0>nge. Auch die U-Boote hatten ein Radar. <extra_id_1>t. .  <extra_id_2>s",
+            "<extra_id_0> hatten. - - - - - -  <extra_id_11> sehen.",
+            "<extra_id_0> u aucht.:  <extra_id_1> Panzer - u -  <extra_id_16> - u-",
+            "<extra_id_0>",
+            "<extra_id_0>. Die U-Boote waren auch ohne auch waren sie schon schon gesehen <extra_id_18>",
+            "<extra_id_0>a -U-Boote - Flugzeugexxer.de - News & lifestyle <extra_id_7>. <extra_id_5>"
+          ]
+        },
+        {
+          "prompt": "Einige der Gesteine, die auf der Erde sehr selten sind, werden zwischen 11.000 und 22.500 US-Dollar pro Unze verkauft, was etwa zehnmal so hoch ist wie die Preis von Gold.",
+          "mult": 1.0,
+          "escape_noise": 3.875,
+          "sigma_noisy": 3.875,
+          "clean_output": "<extra_id_0> etwa 4.000 US-Dollar pro Unze. <extra_id_1> etwa 4.000 US-Dollar pro Unze.",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.185,
+            "dep_overlap_uas_mean_over_trials": 0.19,
+            "dep_overlap_labeled_std_over_trials": 0.1285496013218244,
+            "dep_overlap_uas_std_over_trials": 0.12806248474865697
+          },
+          "noisy_outputs": [
+            "<extra_id_0> sehr seltenen sehr selten Gesteine. <extra_id_3>.  <extra_id_4>s <extra_id_5>alieren <extra_id_6>enk",
+            "<extra_id_0>. <extra_id_1> und etwa 20.000 US-Dollar pro Unze.  <extra_id_2> - - - -",
+            "<extra_id_0> Erde, sehr selten.  <extra_id_1> sehr seltens <extra_id_15>ne.  <extra_id_9>ävce -",
+            "<extra_id_0>e sagte etwas. <extra_id_1>un: <extra_id_2>  <extra_id_3> auch sehr hoch. Weiteres <extra_id_17>",
+            "<extra_id_0> auch  <extra_id_1>.  <extra_id_2> bekannt. neue g / g / -  <extra_id_4>",
+            "<extra_id_0>erbisch.de. Weitere Gesteine erhalten <extra_id_3> -  <extra_id_4>: Weitere Gesteine gefunden",
+            "<extra_id_0>DER auch sehen:  <extra_id_1> - , - alias - - - -",
+            "<extra_id_0>er.  <extra_id_2>hm. - Weitere Termine: Weitere Termine  <extra_id_17> - -",
+            "<extra_id_0>aucht. Auch sehr - - - - - - - -",
+            "<extra_id_0>TAG. Eine neue - - - - - - - - -"
+          ]
+        },
+        {
+          "prompt": "Nun zu Japan. Japan war eine Inselstaat, genau wie Großbritannien.",
+          "mult": 1.0,
+          "escape_noise": 3.875,
+          "sigma_noisy": 3.875,
+          "clean_output": "<extra_id_0>. Japan hatte einen sehr reichen kulturellen Austausch. Japan hatte einen sehr",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.12857142857142856,
+            "dep_overlap_uas_mean_over_trials": 0.18571428571428567,
+            "dep_overlap_labeled_std_over_trials": 0.06226998490772391,
+            "dep_overlap_uas_std_over_trials": 0.12037356818823369
+          },
+          "noisy_outputs": [
+            "<extra_id_0>a. Auch waren die entdeckt. <extra_id_1>eignet. Japan - - - -",
+            "<extra_id_0> die einen einen einen Inselstaat. Japan war auch ein einer der Inseln Japan. einen",
+            "<extra_id_0>e auch auch. Noche - keine - - <extra_id_13>.. .. <extra_id_54>",
+            "<extra_id_0> Japan. Japan warte auch auch sehr viel",
+            "<extra_id_0>. Japan - Nippon. Japan war ein kleine kleine Insel. Japan war eine kleine Insel. <extra_id_17>",
+            "<extra_id_0> Japan <extra_id_1>nis. Nippones waren reichlichend einer Insel. Japan waren keine Inseln",
+            "<extra_id_0>küste.. . . . Japan .. .  <extra_id_17>a .  <extra_id_5>.",
+            "<extra_id_0> / - - - - - - - Japan war ein <extra_id_16>  <extra_id_9> Japan.",
+            "<extra_id_0>er. Japan - - Japan - - - - Japan - Japan - -",
+            "<extra_id_0> Eine Inselstaat. Eine Inselstaate zwischen Japan und Japan"
+          ]
+        },
+        {
+          "prompt": "Ein wichtiger Industriezweig für die Venezolaner ist das Erdöl. Obwohl nur ein Prozent der Beschäftigten in der Erdölindustrie tätig ist, ist das Land hier ein Nettoexporteur.",
+          "mult": 1.0,
+          "escape_noise": 3.875,
+          "sigma_noisy": 3.875,
+          "clean_output": "<extra_id_0> auch die Erdölindustrie.  <extra_id_1> wichtigsten Industriezweig für die Venezolaner ist das Erdöl",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.21875,
+            "dep_overlap_uas_mean_over_trials": 0.29375,
+            "dep_overlap_labeled_std_over_trials": 0.09375,
+            "dep_overlap_uas_std_over_trials": 0.11197795541980574
+          },
+          "noisy_outputs": [
+            "<extra_id_0> acht. Eine -  <extra_id_1>- / - s - -  <extra_id_15>d",
+            "<extra_id_0> zu nehmen.  <extra_id_1>m. nn wichtigerer Industriezweig Venezuelanisch <extra_id_14>y",
+            "<extra_id_0>. <extra_id_1>.de Mehr lesen... ( ) <extra_id_1> , . .  <extra_id_17>öl . .",
+            "<extra_id_0> auf einen wichtigen Exporteurn. - Venezuelanischer Exporteur  <extra_id_13>e",
+            "<extra_id_0>t. Weitere Artikel Venezuelan süß  <extra_id_13>entlichten - Venezuelas - Venezuela -",
+            "<extra_id_0>inggesagt ist das Erdöl. <extra_id_1>weist acht Veröffentlicht: 01.11.2017 <extra_id_3>1 ° :",
+            "<extra_id_0> die auch für die wichtige Aufgabe. venezuela. Venezuela <extra_id_11>  <extra_id_16>  <extra_id_17>. .",
+            "<extra_id_0>Wirtschaftsmagazin.de/ - - Venezuela - <extra_id_13> an",
+            "<extra_id_0>zehn Prozent. . <extra_id_1>/exporteur. <extra_id_18>s.",
+            "<extra_id_0>. Auch Venezuela besitzt auch in der Erdölproduktion.  <extra_id_15>.de <extra_id_16> dazu: Venezuela"
+          ]
+        },
+        {
+          "prompt": "Ecuador verlangt, dass kubanische Staatsbürger ein Einladungsschreiben erhalten, bevor sie über internationale Flughäfen oder Grenzübergangsstellen nach Ecuador einreisen.",
+          "mult": 1.0,
+          "escape_noise": 3.875,
+          "sigma_noisy": 3.875,
+          "clean_output": "<extra_id_0> Ecuador einreisen <extra_id_1> Ecuador - Ecuador - Ecuador - Ecuador - Ecuador",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.60625,
+            "dep_overlap_uas_mean_over_trials": 0.6125,
+            "dep_overlap_labeled_std_over_trials": 0.1957557470420728,
+            "dep_overlap_uas_std_over_trials": 0.19921721813136534
+          },
+          "noisy_outputs": [
+            "<extra_id_0>länder entschädigt Ecuador - Ecuador - Ecuador - Ecuador <extra_id_1> Ecuador Ecuador",
+            "<extra_id_0>riert. Ecuador fordert Ecuador Ecuador Ecuador Ecuador Ecuador Ecuador Ecuador Ecuador",
+            "<extra_id_0>at Ecuador - DER - Ecuador -  <extra_id_14>r - Ecuador - Ecuador",
+            "<extra_id_0> einen Bericht veröffentlicht. Ecuador fordert Ecuador - Ecuadorin.info  <extra_id_11>",
+            "<extra_id_0>s Ecuador Ecuador Ecuador Ecuador Ecuador Ecuador Ecuador Ecuador Ecuador Ecuador Ecuador",
+            "<extra_id_0>nerales - - - Ecuador Ecuador - Ecuador - Ecuador  <extra_id_13> Ecuador",
+            "<extra_id_0> Ecuador Ecuador - Ecuador - - - - Ecuador - Ecuador -",
+            "<extra_id_0> Ecuador - Ecuadoran noticias - Ecuador - Ecuador - Ecuadoran noticias",
+            "<extra_id_0>tsd.com Ecuador - Ecuador.",
+            "<extra_id_0> Ecuador | Von ORF-Schau <extra_id_1>m. - Ecuador -  <extra_id_2> Ecuadore"
+          ]
+        },
+        {
+          "prompt": "Bobek, in der kroatischen Hauptstadt Zagreb geboren, wurde schnell bekannt, während er für Partizan Belgrade spielte.",
+          "mult": 1.0,
+          "escape_noise": 3.875,
+          "sigma_noisy": 3.875,
+          "clean_output": "<extra_id_0> Bobek Bobek Bobek Bobek Bobek Bobek Bobek Bobek Bobek Bobek Bobek Bobek",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.5857142857142856,
+            "dep_overlap_uas_mean_over_trials": 0.6571428571428573,
+            "dep_overlap_labeled_std_over_trials": 0.2610809554642438,
+            "dep_overlap_uas_std_over_trials": 0.26496052844273443
+          },
+          "noisy_outputs": [
+            "<extra_id_0> Bobek spielte. Kroatien Bobek Bobek Bobek Bobek Bobek Bobek <extra_id_13> Bobek",
+            "<extra_id_0> Bobek Bobek <extra_id_1> Bobek Bobek <extra_id_2>t. Bobek Bobek, Bobek Bobek Bobek Bob",
+            "<extra_id_0> Bobek <extra_id_1>on Bobek spielt. Bobek Bobek Bobek Bobek Bobek Bobek Bobek Bob",
+            "<extra_id_0> Bobek Bobek, geboren in Zagreb, am Freitagnachmittagstag. Bobek, Bobek",
+            "<extra_id_0> Bobek <extra_id_3> Bobek - Bobek <extra_id_4>en seine spielend auch geboren. Bobek Bob",
+            "<extra_id_0> Bobek - Bobek Bobek Bobek, Bobek Bobek, Bobek, <extra_id_6>t Bobek",
+            "<extra_id_0> . Bobek Bobek, . Bobek, geboren Bobek, Bobek, <extra_id_7> Bobek,",
+            "<extra_id_0>e Bobek Bobek Bobek Bobek, Bobek geboren, geboren. Bobek Bobek Bobek",
+            "<extra_id_0>nlich. Bobek Bobek Bobek Bobek Bobek Bobek, Bobek Bobek <extra_id_13>tar <extra_id_14>.",
+            "<extra_id_0>ke Bobek Bobek Bobek Bobek, Bobek Bobek <extra_id_1> Bobek Bobek Bobek -"
+          ]
+        },
+        {
+          "prompt": "Die US-Botschaft in Nairobi, Kenia, hat eine Warnung herausgegeben, dass „Extremisten aus Somalia“ planen, Selbstmordattentate in Kenia und Äthiopien zu verüben.",
+          "mult": 1.0,
+          "escape_noise": 3.875,
+          "sigma_noisy": 3.875,
+          "clean_output": "<extra_id_0> planen, dass ihre Ziele gefährdet werden. Eine weitere Warnung aus dem Küsten",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.15333333333333335,
+            "dep_overlap_uas_mean_over_trials": 0.17333333333333334,
+            "dep_overlap_labeled_std_over_trials": 0.07333333333333333,
+            "dep_overlap_uas_std_over_trials": 0.09521904571390466
+          },
+          "noisy_outputs": [
+            "<extra_id_0>st, „Extremisten aus Somalia“ planen, planen, dass in <extra_id_7> Somalia“",
+            "<extra_id_0> - Auch - entschieden - berichtete. <extra_id_3>pten sagte <extra_id_14>i",
+            "<extra_id_0>s. Die Botschaft in Nairobi . <extra_id_7>e europäischer . <extra_id_7>ms. Diöz",
+            "<extra_id_0> und dass bereit, Somalia zu einem Angriff auf einen Somalia-ischertenns-",
+            "<extra_id_0>. In einer Bericht aus Nairobi, Kenia und Äthiopien, Äthiopien und Äthiopien",
+            "<extra_id_0> dass es Somalia sagte sagte <extra_id_1>t sagte Somalia - Kenia, K",
+            "<extra_id_0>en und auch in Afghanistan. Veröffentlicht am: 11 Mai, 2019 - Veröffentlicht in: Themat",
+            "<extra_id_0>nen sagt, die US-Botschaft in Nairobi, Kenia, hatte keine Botschaft in Na",
+            "<extra_id_0> der Somalia. <extra_id_1>, Somalia. Eine weitere Bericht veröffentlichte, sagte.",
+            "<extra_id_0>e r e n a a e e e n t n"
+          ]
+        },
+        {
+          "prompt": "Sie stehen auf der Liste des UNESCO-Welterbes.",
+          "mult": 1.0,
+          "escape_noise": 3.875,
+          "sigma_noisy": 3.875,
+          "clean_output": "<extra_id_0>. Auch die anderen Teile der Stadt liegen auf der Liste des UNESCO-Welterbes.  <extra_id_1>",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.155,
+            "dep_overlap_uas_mean_over_trials": 0.195,
+            "dep_overlap_labeled_std_over_trials": 0.09069178573608526,
+            "dep_overlap_uas_std_over_trials": 0.0986154146165801
+          },
+          "noisy_outputs": [
+            "<extra_id_0>e - - - natürlich - -  <extra_id_3>a -  <extra_id_4>te <extra_id_5>",
+            "<extra_id_0>. Auch in iin. : , -  <extra_id_1> - auch, -",
+            "<extra_id_0>. auchts einers. in der Schweiz.  <extra_id_4>e  <extra_id_20>e seine Stadt. <extra_id_18>",
+            "<extra_id_0> so das auch bleiben. <extra_id_1>tiges Thema <extra_id_15>q.-  <extra_id_4>ierte - auch sagt",
+            "<extra_id_0>e.",
+            "<extra_id_0>mus - - - - - - - - - - -",
+            "<extra_id_0>istisch.. Auch hier waren auch die ersten Tempel und Tempel und Tempel.  <extra_id_7>",
+            "<extra_id_0>, beispielsweise, auch einfach, und einfach <extra_id_3>. <extra_id_4>ie . <extra_id_7>.  <extra_id_8>l",
+            "<extra_id_0>usku und auch ihre alten genae. <extra_id_1> auch ihre Freunde. - <extra_id_16>",
+            "<extra_id_0>ungtchen - und - - - r- -"
+          ]
+        },
+        {
+          "prompt": "In vielen Teilen der Welt ist Winken eine freundliche Geste, die ein „Hallo“ signalisiert.",
+          "mult": 1.0,
+          "escape_noise": 3.875,
+          "sigma_noisy": 3.875,
+          "clean_output": "<extra_id_0>. Winken - Winken - Winken - Winken - Winken <extra_id_1>igen Teilen der",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.24666666666666667,
+            "dep_overlap_uas_mean_over_trials": 0.31999999999999995,
+            "dep_overlap_labeled_std_over_trials": 0.10770329614269007,
+            "dep_overlap_uas_std_over_trials": 0.17587874611030557
+          },
+          "noisy_outputs": [
+            "<extra_id_0> Winken - Winken - Winken <extra_id_17>t? r  <extra_id_18>  <extra_id_6> ist <extra_id_13>. Winken",
+            "<extra_id_0> Winken winkt „Hallo Winken« <extra_id_13> winkt. Eine gute Nachricht <extra_id_14> Winken",
+            "<extra_id_0>ts <extra_id_1>t Winken - Winken - Winken - <extra_id_3>s Winken - Winken",
+            "<extra_id_0>, wenn Sie Ihre Freunde oder Angehöriger kennen. Wennes sagte „Hallo",
+            "<extra_id_0>deren. Wenn Winken lernen Winken lernen Winken ist „Hallo“ ? „Hallo",
+            "<extra_id_0>a. <extra_id_1>l, auch schon seit zeigen. Eine von <extra_id_2>en. Auch wenn Sie",
+            "<extra_id_0> Winken. <extra_id_1> einer anderen <extra_id_2>n. Auch ist Winken? <extra_id_16> „Hallo“ oder „Hallo",
+            "<extra_id_0> Winken. Winken ist eine freundliche Geste, die „Hallo, wie Sie gefallen sind? Wenn",
+            "<extra_id_0>u einen „Hallo“ oder „Hallo“ sagen. Winken. „Hallo“ „Hallo“ „ <extra_id_20>",
+            "<extra_id_0>. Eine Zeichen für Winken sind „Hallo“ oder „Hallo“ zu <extra_id_1>ieren“. . Wenn"
+          ]
+        },
+        {
+          "prompt": "Oberflächenspannung entsteht, weil sich die Wassermoleküle an der Wasseroberfläche stärker gegenseitig anziehen, als dass sie von den darüber befindlichen Luftmolekülen angezogen werden.",
+          "mult": 1.0,
+          "escape_noise": 3.875,
+          "sigma_noisy": 3.875,
+          "clean_output": "<extra_id_0>. <extra_id_1>. Die gleiche Eigenschaft tritt auf, wenn die Wassermassen stark gegenseitig angezogen werden",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.14705882352941177,
+            "dep_overlap_uas_mean_over_trials": 0.1647058823529412,
+            "dep_overlap_labeled_std_over_trials": 0.08422247684280208,
+            "dep_overlap_uas_std_over_trials": 0.08645257915705334
+          },
+          "noisy_outputs": [
+            "<extra_id_0>. <extra_id_1>rge - - auch schon - - wissen.de -  <extra_id_1>",
+            "<extra_id_0>  <extra_id_1>al dass einer Reihe von Wassermolekülen. entsteht <extra_id_9>. Die wasser",
+            "<extra_id_0>m auch. Einer entsteht die Spannung zwischen einem Wasser. Eine neue Spannung",
+            "<extra_id_0>nstiger löst sich die hohe Wasserdichten. ANLAGEN <extra_id_13>t. entsteht der Effekt von",
+            "<extra_id_0>den. - - - .. <extra_id_1>t.e. <extra_id_2>n i - i",
+            "<extra_id_0>. . - <extra_id_1> Wasser - - - - - - - -",
+            "<extra_id_0> - wasser , wasser , wasser ,  <extra_id_7> - <extra_id_7> - -",
+            "<extra_id_0>l. Wasser. entsteht auch einen starkestrahlung. wasser  <extra_id_9>s. .",
+            "<extra_id_0>. Die einent bleibende Wasserschichten sich auch. Eine ähnliches spannung ent",
+            "<extra_id_0>enden bringen. Dieser zeigen Sie auch schon? ? - <extra_id_3>ses <extra_id_15> -"
+          ]
+        },
+        {
+          "prompt": "Hesperonychus elizabethae ist eine Art aus der Familie der Dromaeosauridae und ein naher Verwandter des Velociraptors.",
+          "mult": 1.0,
+          "escape_noise": 3.875,
+          "sigma_noisy": 3.875,
+          "clean_output": "<extra_id_0>. Hesperonychus elizabethae lebt in Edinburgh, England, und ist eine Art der D",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.175,
+            "dep_overlap_uas_mean_over_trials": 0.26875,
+            "dep_overlap_labeled_std_over_trials": 0.0960143218483576,
+            "dep_overlap_uas_std_over_trials": 0.0840851502942107
+          },
+          "noisy_outputs": [
+            "<extra_id_0>ing <extra_id_1>en. Hesperonychus elizabethae <extra_id_13>. ?. Hesperonychus eliza",
+            "<extra_id_0>. <extra_id_1> auch einige Arten vono. Hesperonychus elizabethae ist eine Art der",
+            "<extra_id_0>. Hesperonychus elizabethae auch die io von Hesperonychus elizabeth",
+            "<extra_id_0>. Hesperonychus elizabethae <extra_id_56>e eliza",
+            "<extra_id_0>. Hesperonychus elizabethae - Wikipedia, <extra_id_56>gen",
+            "<extra_id_0>. Hesperonychus elizabethae ist eine Art aus der Familie der Dromaeosauridae",
+            "<extra_id_0>-ähnlicher. Hesperonychus elizabethae  <extra_id_1>. Hesperonychus elizabetha",
+            "<extra_id_0>i - - <extra_id_1> von Hesperonychus elizabethae <extra_id_2>, besitzt einen",
+            "<extra_id_0> Hesperonychus elizabethae  <extra_id_1>. Der Hesperonychicus elizabethae lebt",
+            "<extra_id_0>t von Hesperonychus elizabethae. klingt von den auch.  <extra_id_17> <extra_id_4>."
+          ]
+        },
+        {
+          "prompt": "Mit den Kommentaren, die live im Fernsehen abgegeben wurden, gaben hochrangige iranische Quellen zum ersten Mal zu, dass die Sanktionen Wirkung zeigen.x",
+          "mult": 1.0,
+          "escape_noise": 3.875,
+          "sigma_noisy": 3.875,
+          "clean_output": "<extra_id_0>. <extra_id_1>  <extra_id_2>  <extra_id_3>  <extra_id_4>  <extra_id_5>  <extra_id_6>  <extra_id_7>  <extra_id_8>  <extra_id_9>  <extra_id_10>  <extra_id_11>  <extra_id_12>",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.18620689655172418,
+            "dep_overlap_uas_mean_over_trials": 0.22758620689655173,
+            "dep_overlap_labeled_std_over_trials": 0.09655172413793105,
+            "dep_overlap_uas_std_over_trials": 0.11663127258819146
+          },
+          "noisy_outputs": [
+            "<extra_id_0> und iranische Politiker iraner - iran - - - Schon entschieden",
+            "<extra_id_0>ten hatten <extra_id_1>svolles  <extra_id_3>bache  <extra_id_1> iranisches Thema:  <extra_id_11>ey <extra_id_12>",
+            "<extra_id_0> x  <extra_id_1> x  <extra_id_2> x teilen x  <extra_id_3> x x  <extra_id_8>x",
+            "<extra_id_0>ter auch x.x  <extra_id_10> . x .  <extra_id_15> . . .",
+            "<extra_id_0>. <extra_id_1>  <extra_id_2> iranische Quellen  <extra_id_10>re x nl  <extra_id_11>t x <extra_id_12>",
+            "<extra_id_0> schon lange Zeit auch schon daran gegangen zu haben. <extra_id_1>  <extra_id_9>- <extra_id_10> x <extra_id_11>",
+            "<extra_id_0>  <extra_id_1> - Wennt mir x x  <extra_id_15> x x ) x x",
+            "<extra_id_0>: <extra_id_1>  <extra_id_2>ran -  <extra_id_50> >>> <extra_id_55> gende",
+            "<extra_id_0>n  <extra_id_1> -  <extra_id_2>a x <extra_id_3> x x x x - iran-",
+            "<extra_id_0>"
+          ]
+        },
+        {
+          "prompt": "Ein ehemaliger Schüler sagte, dass er „im Unterricht Umgangssprache verwendet hat, in Kommentaren Flirttechniken vermittelte und einfach ein Kumpel der Studenten war.“",
+          "mult": 1.0,
+          "escape_noise": 3.875,
+          "sigma_noisy": 3.875,
+          "clean_output": "<extra_id_0>. <extra_id_1> auch schon erwähnt. <extra_id_2>  <extra_id_3>  <extra_id_4>  <extra_id_5>  <extra_id_6>  <extra_id_7>  <extra_id_8>",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.19130434782608696,
+            "dep_overlap_uas_mean_over_trials": 0.25217391304347825,
+            "dep_overlap_labeled_std_over_trials": 0.06791521457310135,
+            "dep_overlap_uas_std_over_trials": 0.09078527399052652
+          },
+          "noisy_outputs": [
+            "<extra_id_0>:  <extra_id_1> auch auch ohne  <extra_id_2> zu sagen. . auch  <extra_id_3> einen",
+            "<extra_id_0>:  <extra_id_1> Auch - - Flirttechniken - - Flirttechniken -",
+            "<extra_id_0>. <extra_id_2>.com Auch ihn kennen gelernt hatte einen einen Flirter <extra_id_17>t",
+            "<extra_id_0>-Studenten-Kandisien? <extra_id_1>- und/Chauffeureinunterhaltung:,  <extra_id_3>de",
+            "<extra_id_0>er einer sagte:ien :: <extra_id_39>: Flirttechniken <extra_id_18>t",
+            "<extra_id_0>e auch auch Freunde gemacht.  <extra_id_6>en Flirttechniken verwenden <extra_id_10> sagte",
+            "<extra_id_0> entschloss. Flirttechniken Flirttechnik verwenden <extra_id_3>e -student- <extra_id_4>m Flirt",
+            "<extra_id_0> sprach <extra_id_1> -  <extra_id_2> - Flirttechniken - Flirttechniken - Flirttechnik",
+            "<extra_id_0>.d <extra_id_1>en <extra_id_2>en.  <extra_id_2>os -  <extra_id_4> er auch auch Flirtschüler ge",
+            "<extra_id_0> sein sollte. Auch einer der gleichen Freunde hatte <extra_id_1>e  <extra_id_2>  <extra_id_3> l <extra_id_3>"
+          ]
+        },
+        {
+          "prompt": "Darüber hinaus wurde der oberste Richter Evangelos Kalousis inhaftiert, da er der Korruption und des verkommenen Verhaltens schuldig gesprochen wurde.",
+          "mult": 1.0,
+          "escape_noise": 3.875,
+          "sigma_noisy": 3.875,
+          "clean_output": "<extra_id_0>. Auch der Vorsitzende der Staatsanwaltschaft, Dimitris Dimitriadis, wurde entlassen.",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.16428571428571426,
+            "dep_overlap_uas_mean_over_trials": 0.18571428571428567,
+            "dep_overlap_labeled_std_over_trials": 0.10618620533798932,
+            "dep_overlap_uas_std_over_trials": 0.11605769149479943
+          },
+          "noisy_outputs": [
+            "<extra_id_0>e bekannt. . Skandalo und Korruption. Auch in Athen mussten alle Verantwortige",
+            "<extra_id_0>us auch schuldig ist. <extra_id_18>bei. Weitere Artikel...  <extra_id_55>",
+            "<extra_id_0> statt. Der Präsident des ersten Gerichtsratsa . auch inhaftiert <extra_id_18>e",
+            "<extra_id_0>os - Skandal",
+            "<extra_id_0> entschuldigt.  <extra_id_1>t auch dierten.  <extra_id_16> gemachter handeltt. <extra_id_7>",
+            "<extra_id_0> den Korruption schuldig  <extra_id_3>. . . <extra_id_4>es Thema in der Region -  <extra_id_5>",
+            "<extra_id_0> wegen Korruption und Korruption.",
+            "<extra_id_0>-Zeit: Aktuelles, auch und - auch - Aktuelles - Aktuelles",
+            "<extra_id_0>che. / / s/ / /",
+            "<extra_id_0>i.sa. Weitere Veröffentlichungen der athens -  <extra_id_17>. - Weitere"
+          ]
+        }
+      ],
+      "Italian": [
+        {
+          "prompt": "Lo hangeul è l'unico alfabeto inventato intenzionalmente per l'uso quotidiano da parte del popolo. Fu ideato durante il regno del Re Sejong (1418-1450) nel 1444.",
+          "mult": 1.0,
+          "escape_noise": 2.665,
+          "sigma_noisy": 2.665,
+          "clean_output": "<extra_id_0> e nel 1445. Lo hangeul - Wikipedia Lo hangeul o hangeul è",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.2,
+            "dep_overlap_uas_mean_over_trials": 0.24117647058823527,
+            "dep_overlap_labeled_std_over_trials": 0.11823383083671636,
+            "dep_overlap_uas_std_over_trials": 0.14516426681474195
+          },
+          "noisy_outputs": [
+            "<extra_id_0>. Lo hangeul o Lo hangeul è l'unico alfabeto scritto in coreano",
+            "<extra_id_0> Lo hangeul o Hangeul? è un'altra versione dell'alfabeto coreano",
+            "<extra_id_0> Il hangeul è l'unico alfabeto della Corea del Sud. Lo hangeul",
+            "<extra_id_0>eul  <extra_id_1> è l'unico alfabeto unico in Corea del Nord. Lo hangeul",
+            "<extra_id_0>ul è l'unico alfabeto di Corea del Nord-occidentale. Lo hangeul",
+            "<extra_id_0> è l'unico alfabeto scritto in corea.  <extra_id_14>o è l'unico alfabet",
+            "<extra_id_0>eo e il suo contenuto. Lo hangeul o hangeul o hangeul",
+            "<extra_id_0> e l'unico alfabeto unico della Corea del Sud. Lo hangeul è il",
+            "<extra_id_0> in Korea del Nord. Lo hangeul è un'opera di questo alfabeto. Lo hangeul",
+            "<extra_id_0> è l'unico alfabeto scritto in lingua e nella storia del Paese. Lo"
+          ]
+        },
+        {
+          "prompt": "Negli ultimi 3 mesi, oltre 80 detenuti sono stati rilasciati dal Centro di detenzione senza una formale accusa.",
+          "mult": 1.0,
+          "escape_noise": 2.665,
+          "sigma_noisy": 2.665,
+          "clean_output": "<extra_id_0> oltre 100 detenuti sono stati rilasciati. Leggi anche: Articolo - Articolo successivo",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.23529411764705882,
+            "dep_overlap_uas_mean_over_trials": 0.2588235294117647,
+            "dep_overlap_labeled_std_over_trials": 0.1600173001027699,
+            "dep_overlap_uas_std_over_trials": 0.16259147013041472
+          },
+          "noisy_outputs": [
+            "<extra_id_0>ti e senza nessuna accusa. - - - - - - <extra_id_18>",
+            "<extra_id_0>ti i numeri e i numeri. Dopo i processi e processi in Sicilia e provincia",
+            "<extra_id_0> altri erano stati arrestati. - Annunci - BresciaLive.net - Annuncio",
+            "<extra_id_0>ati. Altro è stato detto che è stato rilasciato. Articolo precedente Articolo",
+            "<extra_id_0>aria e senza formale accusa. - Francesco Bruno <extra_id_1> parole: - <extra_id_2>li",
+            "<extra_id_0> oltre cento detenuti. Leggi anche: Articolo di informazione - Politica",
+            "<extra_id_0>i... Leggi tutto » Leggi tutto » Leggi tutto » Leggi tutto » Leggi",
+            "<extra_id_0>. Leggi anche: - Leggi anche - Leggi anche tu <extra_id_1>. -",
+            "<extra_id_0> Tribunale di Palermo. - - - - - - - -",
+            "<extra_id_0> a rilasciare i detenuti. Leggi articolo sulla sicurezza a Palermo <extra_id_14>e"
+          ]
+        },
+        {
+          "prompt": "Dopo aver funzionato per centinaia di ore, alla fine il filamento del bulbo si brucia e la lampadina smette di funzionare.",
+          "mult": 1.0,
+          "escape_noise": 2.665,
+          "sigma_noisy": 2.665,
+          "clean_output": "<extra_id_0>. <extra_id_1>. - Pagina 2 - Tutto per la famiglia La lampadina smette di funziona",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.2523809523809524,
+            "dep_overlap_uas_mean_over_trials": 0.2714285714285714,
+            "dep_overlap_labeled_std_over_trials": 0.17950549357115014,
+            "dep_overlap_uas_std_over_trials": 0.18934186049591467
+          },
+          "noisy_outputs": [
+            "<extra_id_0> - - - - - - - - - - - -",
+            "<extra_id_0>e.. <extra_id_1> lampada della lampadina sembra molto luminosa. - Altro",
+            "<extra_id_0> che funzionano per tanti anni. <extra_id_1> smette di funzionare anche la lampadina. <extra_id_2>e",
+            "<extra_id_0> - marzo 10, 2014 - Discussioni sulla soluzione di questa discussione - 1",
+            "<extra_id_0> a cento ore. - Pagina 2 - Tutto a cento ore.",
+            "<extra_id_0>e smette di funzionare. Grazie a tutti a tutti i amici. Grazie.",
+            "<extra_id_0>lata. <extra_id_1> a questa lampadina? - Tutto su di te La lampadina smette di",
+            "<extra_id_0> è successo. Dopo aver funzionato per ore e poche ore.  <extra_id_13> ore",
+            "<extra_id_0>sa. - - - - - - - - - -",
+            "<extra_id_0>. La lampadina smette di funzionare - Elettrolux La lampadina smette di funziona"
+          ]
+        },
+        {
+          "prompt": "La comparsa delle agenzie turistiche risale al XIX secolo. Un agente di viaggio rappresenta solitamente una valida alternativa per un viaggio che trascende una precedente esperienza del viaggiatore nella natura, nella cultura, nella lingua o nei Paesi a basso reddito.",
+          "mult": 1.0,
+          "escape_noise": 2.665,
+          "sigma_noisy": 2.665,
+          "clean_output": "<extra_id_0> agente di viaggio <extra_id_1> agente di viaggio <extra_id_2> agente di viaggio  <extra_id_3> agente di viaggio",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.22916666666666669,
+            "dep_overlap_uas_mean_over_trials": 0.2791666666666667,
+            "dep_overlap_labeled_std_over_trials": 0.23440971965058677,
+            "dep_overlap_uas_std_over_trials": 0.23793819225448726
+          },
+          "noisy_outputs": [
+            "<extra_id_0>go - Turismo - Turismo - Turismo - Turismo - Viaggi -",
+            "<extra_id_0> agente di viaggio <extra_id_1> se stessi <extra_id_2> agente di viaggio a milano - Tutto",
+            "<extra_id_0>r l'aspetto economico e culturale. Turismo e Turismo  <extra_id_15>e di vi",
+            "<extra_id_0> i viaggiatori. Questo è vero. Questo è vero anche per i viaggi",
+            "<extra_id_0> anche per l'Italia e la Francia.  <extra_id_3> delle agenzie turistiche - Turismo",
+            "<extra_id_0>e e anche nelle lingue straniere. . <extra_id_15> agente di viaggio  <extra_id_16>  <extra_id_17>",
+            "<extra_id_0> agente di viaggio <extra_id_1> agente di viaggio <extra_id_2> agente di viaggio agenzia di viaggio",
+            "<extra_id_0> agente di viaggio - Servizi e offerte di viaggio - Servizi e offerte",
+            "<extra_id_0> i viaggi e i viaggi <extra_id_1>i agenzia di viaggio e turismo a",
+            "<extra_id_0>. Questo è il caso delle agenzie di viaggio.  <extra_id_1>. s. a."
+          ]
+        },
+        {
+          "prompt": "Ufficialmente la Cina continua a essere uno stato comunista; ciononostante, negli ultimi trent'anni la Cina ha sviluppato un'economia di mercato.",
+          "mult": 1.0,
+          "escape_noise": 2.665,
+          "sigma_noisy": 2.665,
+          "clean_output": "<extra_id_0> è stata molto sviluppata.  <extra_id_1> è stata molto sviluppata.  <extra_id_2>",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.1526315789473684,
+            "dep_overlap_uas_mean_over_trials": 0.1526315789473684,
+            "dep_overlap_labeled_std_over_trials": 0.08632220772029855,
+            "dep_overlap_uas_std_over_trials": 0.08632220772029855
+          },
+          "noisy_outputs": [
+            "<extra_id_0> e della Cina - Economia e politica - Economia e Politica - e",
+            "<extra_id_0>m <extra_id_1>. Economia e politica della Cina - Economia e politica - 2019 -",
+            "<extra_id_0> a destra. La Cina è stata anche comunista, anche se oggi è",
+            "<extra_id_0>a e l'altro stato comunisti. La Cina è stata ancora una volta di",
+            "<extra_id_0> l'altro giorno. La Cina è stata fondata nel '900 e',",
+            "<extra_id_0> a essere uno stato comunista. - La Cina è stata comunista?",
+            "<extra_id_0> e l'economia cinese sono molto diverse. La Cina è stata fondata nel",
+            "<extra_id_0>. La Cina è stata e sarà un'economia commerciale e politica.  <extra_id_15>.",
+            "<extra_id_0> e l'economia di mercato. La Cina ha sviluppato un'economia di mercato.",
+            "<extra_id_0>. l'economia cinese. Economia della Cina - Economia e Politica -"
+          ]
+        },
+        {
+          "prompt": "I sikh chiamano la loro religione Gurmat, che in Punjabi vuol dire \"via del guru\". Il guru, elemento centrale in tutte le religioni dell'India, ha assunto nel sikhismo un'importanza tale da costituire il cuore delle credenze sikh.",
+          "mult": 1.0,
+          "escape_noise": 2.665,
+          "sigma_noisy": 2.665,
+          "clean_output": "<extra_id_0>. I sikh chiamano la loro religione Gurmat <extra_id_1> significa \"via del guru\".  <extra_id_2> si",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.2884615384615385,
+            "dep_overlap_uas_mean_over_trials": 0.3230769230769231,
+            "dep_overlap_labeled_std_over_trials": 0.1266897622461585,
+            "dep_overlap_uas_std_over_trials": 0.12307692307692307
+          },
+          "noisy_outputs": [
+            "<extra_id_0> è l'India e la loro religione <extra_id_1>. I sikh chiamano la loro",
+            "<extra_id_0>o. I sikh chiamano la loro religione Gurmat  <extra_id_1> e l'India",
+            "<extra_id_0>li e fondamenti. <extra_id_18> sikh - sikhismo - Gurmat  <extra_id_7>  <extra_id_7>m",
+            "<extra_id_0>. Leggi di più  <extra_id_1> e altre cose. Leggi di più nella categoria Religioni",
+            "<extra_id_0>i sikh chiamano la loro religione Gurmat o Gurmat  <extra_id_14>  <extra_id_15> insegna.",
+            "<extra_id_0>si da sikh.  <extra_id_1> sikhismo - Pagina 2 - Sikhismo - Sikh",
+            "<extra_id_0> e della. I sikh chiamano la loro religione Gurmat  <extra_id_13> sikh  <extra_id_14>",
+            "<extra_id_0>. Il guru è il maestro che insegna a tutti i sikh.  <extra_id_1> sikh.",
+            "<extra_id_0>. <extra_id_1> insegnamento a tutto il suo corso. I sikh chiamano la loro religion",
+            "<extra_id_0>à <extra_id_1> i sikh chiamano la loro religione Gurmat e sikh chiamano la"
+          ]
+        },
+        {
+          "prompt": "Nel Rogaland e nell'Agder vengono generalmente chiamati \"hei\", termine che indica una brughiera priva di alberi di solito ricoperta di erica.",
+          "mult": 1.0,
+          "escape_noise": 2.665,
+          "sigma_noisy": 2.665,
+          "clean_output": "<extra_id_0>. <extra_id_1>. Nei boschi della regione vengono chiamati \"hei\". Nei boschi della",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.256,
+            "dep_overlap_uas_mean_over_trials": 0.272,
+            "dep_overlap_labeled_std_over_trials": 0.12419339757008019,
+            "dep_overlap_uas_std_over_trials": 0.1312097557348538
+          },
+          "noisy_outputs": [
+            "<extra_id_0>e. Questo è il motivo per cui viene usato anche per questo termine.  <extra_id_12>",
+            "<extra_id_0> a loro \"hei\". \"He\" è un termine generico che indica una brughiera <extra_id_10>",
+            "<extra_id_0>ad essi. Nei boschi della Norvegia i \"hei\" - Norvegia",
+            "<extra_id_0> e nella regione della Norvegia. - - - - - -",
+            "<extra_id_0>e nella regione del Norvegese. Questo è il termine ufficiale della Norveg",
+            "<extra_id_0> e caccia a quelle.  <extra_id_1> termine è usato nel ' <extra_id_2>imos'.",
+            "<extra_id_0>'sae. Questo è il termine di una visita. - - - -",
+            "<extra_id_0>'altro' o \"so\" \"so\" \" <extra_id_3>ia\"\".  <extra_id_4>o e \"",
+            "<extra_id_0> anche nella regione della Norvegia. . <extra_id_3>. - Wikipedia Norvegia -",
+            "<extra_id_0> a termine.  <extra_id_1>i e erba.  <extra_id_11> e erba.  <extra_id_3> e"
+          ]
+        },
+        {
+          "prompt": "Non dormire a terra su un materasso o una stuoia nei luoghi di cui non si conosce la fauna locale.",
+          "mult": 1.0,
+          "escape_noise": 2.665,
+          "sigma_noisy": 2.665,
+          "clean_output": "<extra_id_0>re a terra su un materasso o una stuoia. Non dormire a terra su",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.31111111111111117,
+            "dep_overlap_uas_mean_over_trials": 0.31111111111111117,
+            "dep_overlap_labeled_std_over_trials": 0.11706281947614154,
+            "dep_overlap_uas_std_over_trials": 0.11706281947614154
+          },
+          "noisy_outputs": [
+            "<extra_id_0>te a secco.  <extra_id_1> e a secco. Non dormire a terra",
+            "<extra_id_0> o a letto a terra. Non dormire a terra o su un materasso.",
+            "<extra_id_0>' o a piedi. Non dormire a terra su un materasso o una s",
+            "<extra_id_0> Dormire a terra su un materasso o una stuoia. Dormire a terra su un",
+            "<extra_id_0> o a secco. Non dormire a terra su un materasso o una s",
+            "<extra_id_0>. Dormire a terra su un materasso o un stuoi. Dormire a terra <extra_id_1>a",
+            "<extra_id_0> a piedi o a piedi a terra.  <extra_id_13> o a piedi. Non",
+            "<extra_id_0>i. <extra_id_1>. Non dormire a terra su un materasso o una stuoia. <extra_id_15>",
+            "<extra_id_0> o sdrai a terra o su un materasso. Non dormire a terra.",
+            "<extra_id_0> riposo e riposo <extra_id_1>a. Non dormire a terra o a terra su"
+          ]
+        },
+        {
+          "prompt": "È bene scegliere con attenzione la compagnia all'interno di un'alleanza aerea per il frequent flyer.",
+          "mult": 1.0,
+          "escape_noise": 2.665,
+          "sigma_noisy": 2.665,
+          "clean_output": "<extra_id_0> aeree <extra_id_1> aeree e aerei. <extra_id_2> aeree <extra_id_3> aere",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.26315789473684215,
+            "dep_overlap_uas_mean_over_trials": 0.27894736842105256,
+            "dep_overlap_labeled_std_over_trials": 0.11531001210635075,
+            "dep_overlap_uas_std_over_trials": 0.11780541729262838
+          },
+          "noisy_outputs": [
+            "<extra_id_0> per il frequent flyer. Consiglio di volare con i voli diretti da e verso l",
+            "<extra_id_0>i è possibile. Altro articolo - Il Consiglio di Federico II è l",
+            "<extra_id_0> aereo. Consigli per il frequent flyer e il loyalty aereo.it È",
+            "<extra_id_0> a aereo o aereo aereo. Consigli per il frequent flyer",
+            "<extra_id_0>e a bordo o a bordo bagaglio. Consigli per prenotare con il frequent",
+            "<extra_id_0> a basso costo. Non solo è possibile volare con un aereo o un",
+            "<extra_id_0> aereo e aereo e aerei nazionali. Leggi anche Consigli",
+            "<extra_id_0> e oe. aereo o aereo oe.  <extra_id_3> a",
+            "<extra_id_0> e altrove. Consiglio sulla scelta dei frequent flyers <extra_id_15>à è",
+            "<extra_id_0> aereo e compagnia aerea è aerea o aereo"
+          ]
+        },
+        {
+          "prompt": "Per esaminare la vittima, è necessario prima ispezionare la scena per garantire la propria sicurezza.",
+          "mult": 1.0,
+          "escape_noise": 2.665,
+          "sigma_noisy": 2.665,
+          "clean_output": "<extra_id_0> è possibile anche senza ispezionare la scena. Articolo successivoCome evitare la violen",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.3,
+            "dep_overlap_uas_mean_over_trials": 0.32941176470588235,
+            "dep_overlap_labeled_std_over_trials": 0.19051923224354875,
+            "dep_overlap_uas_std_over_trials": 0.1936715015665215
+          },
+          "noisy_outputs": [
+            "<extra_id_0> è possibile anche senza l’ispettore. Altro che ispezionare la scena",
+            "<extra_id_0>. <extra_id_1> - Articolo - - - - - - - - -",
+            "<extra_id_0>te a quelle a cui è stata fatta aggressione. Articolo successivo <extra_id_7>te",
+            "<extra_id_0> è possibile evitare l’aggressione. Articolo precedenteCome usare la penna",
+            "<extra_id_0>. - Questo articolo è stato pubblicato su Crime e crimini - Articolo",
+            "<extra_id_0> anche l'uomo <extra_id_1> e abbia i motivi di essere visti. Non è",
+            "<extra_id_0> della sicurezza è indispensabile. Articolo successivo: Articolo successivo Articolo precedente: Articolo successivo",
+            "<extra_id_0>ma. Articolo successivo Per esaminare la scena della violenza sessuale è necessario prima i",
+            "<extra_id_0>are è possibile. Per evitare questo tipo di indagine, è necessario prima",
+            "<extra_id_0> essere ispezionare la scena. Per evitare l’omicidio o l’om"
+          ]
+        },
+        {
+          "prompt": "Nel sito sono in corso i lavori di costruzione di cinque nuovi grattacieli, con un centro trasporti e un parco alla memoria nel mezzo.",
+          "mult": 1.0,
+          "escape_noise": 2.665,
+          "sigma_noisy": 2.665,
+          "clean_output": "<extra_id_0> e a breve saranno assegnati a altri cinque. Nuovo quartiere",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.19285714285714284,
+            "dep_overlap_uas_mean_over_trials": 0.19285714285714284,
+            "dep_overlap_labeled_std_over_trials": 0.06428571428571428,
+            "dep_overlap_uas_std_over_trials": 0.06428571428571428
+          },
+          "noisy_outputs": [
+            "<extra_id_0>. - Genova - ore 10:34 - ANSA.IT - Genova",
+            "<extra_id_0> della notte. Tutti i dettagli. a Palermo - ore 17.30-18.30",
+            "<extra_id_0> a Palermo, Palermo e Palermo. I lavori sono in corso. Nuovo sito",
+            "<extra_id_0>. a.s.. - - - - - - - -",
+            "<extra_id_0>uto. a. - ore 17.30, ore 19.00, ore 21.00 <extra_id_1>e.",
+            "<extra_id_0> anche un nuovo stadio. Articolo - Palermo - Venerdì, ore 18,00",
+            "<extra_id_0>te e servizi. <extra_id_2> e i suoi quartieri. - - - <extra_id_3>",
+            "<extra_id_0> a quota cielo. - - - - <extra_id_3> - - -",
+            "<extra_id_0> di centomila euro. Aeroporto di Torino - Aeroporto di Torino <extra_id_1> - Aeroporto di",
+            "<extra_id_0>. e. r.. . . . . . . . ."
+          ]
+        },
+        {
+          "prompt": "Gli schemi di pensiero convergenti sono tecniche di risoluzione dei problemi: esse combinano idee o ambiti diversi per giungere a una soluzione.",
+          "mult": 1.0,
+          "escape_noise": 2.665,
+          "sigma_noisy": 2.665,
+          "clean_output": "<extra_id_0>. <extra_id_1>. - Pagina 2 - Tutto su Informatica - Pagina 2 -",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.1894736842105263,
+            "dep_overlap_uas_mean_over_trials": 0.1894736842105263,
+            "dep_overlap_labeled_std_over_trials": 0.21979592650338,
+            "dep_overlap_uas_std_over_trials": 0.21979592650338
+          },
+          "noisy_outputs": [
+            "<extra_id_0> a una soluzione. - - - - - <extra_id_13> è possibile?",
+            "<extra_id_0>te che si ottengono quando i problemi vengono risolti. Questo è un metodo di",
+            "<extra_id_0> i problemi e i problemi risolti. - - - - <extra_id_14> -",
+            "<extra_id_0> anche: - Questo è un nuovo termine a termine -  <extra_id_14> -",
+            "<extra_id_0> i scaffali della notte è stata chiusa <extra_id_1> solo oggi è",
+            "<extra_id_0>.. - Wikipedia  <extra_id_1>. <extra_id_2> di pensiero convergente - - <extra_id_3> convergente",
+            "<extra_id_0>i a questo articolo.  <extra_id_1>o - Teoria e - Teoria -",
+            "<extra_id_0>o a soluzione dei problemi <extra_id_1>o. <extra_id_2> a soluzione. <extra_id_3> soluzione.",
+            "<extra_id_0> e convergenti - Pagina - Wikibooks.com <extra_id_1>e - Pagina - Wiki",
+            "<extra_id_0> -  <extra_id_1> - - - - <extra_id_17> - - - - <extra_id_18> -"
+          ]
+        },
+        {
+          "prompt": "La guerra di successione spagnola fu la prima centrata sulla questione dell'equilibrio del potere.",
+          "mult": 1.0,
+          "escape_noise": 2.665,
+          "sigma_noisy": 2.665,
+          "clean_output": "<extra_id_0> a favore della guerra di successione spagnola <extra_id_1> a favore della guerra di",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.255,
+            "dep_overlap_uas_mean_over_trials": 0.29,
+            "dep_overlap_labeled_std_over_trials": 0.19678668654154427,
+            "dep_overlap_uas_std_over_trials": 0.21189620100417092
+          },
+          "noisy_outputs": [
+            "<extra_id_0> a guerra di successione spagnola <extra_id_3> e guerra di successione spagnola <extra_id_7> guerra",
+            "<extra_id_0> spagnola fu la prima guerra di successione spagnola <extra_id_17>a. Guerra di successione spagnol",
+            "<extra_id_0>e e della guerra di successione spagnola. La guerra di successione spagnola",
+            "<extra_id_0>a sulla questione della guerra di successioni spagnola. La guerra di successioni spagnol",
+            "<extra_id_0>e spagnola. Guerra di successione spagnola <extra_id_1> essere stata molto attiva sulla",
+            "<extra_id_0> e spagnola e guerra di successioni spagnola <extra_id_14> della guerra di successione",
+            "<extra_id_0>o. Guerra di successione spagnola - Wikipedia - storia estoria <extra_id_1> guerra di",
+            "<extra_id_0> e guerra di successioni spagnole. La guerra di successioni spagnola La guerra di",
+            "<extra_id_0>o della guerra di successione spagnola. Guerra di successione spagnola Guerra di success",
+            "<extra_id_0>à <extra_id_1>. Guerra di successione spagnola La guerra di successione spagnola Guerra di success"
+          ]
+        },
+        {
+          "prompt": "Vivere e fare volontariato all'estero è un ottimo modo per sperimentare una cultura diversa, incontrare nuove persone, conoscere meglio se stessi, ampliare le proprie prospettive e acquisire nuove capacità.",
+          "mult": 1.0,
+          "escape_noise": 2.665,
+          "sigma_noisy": 2.665,
+          "clean_output": "<extra_id_0>re e fare volontariato all'estero è un ottimo modo per sperimentare una cultura diversa",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.26315789473684215,
+            "dep_overlap_uas_mean_over_trials": 0.29473684210526313,
+            "dep_overlap_labeled_std_over_trials": 0.2434743896046395,
+            "dep_overlap_uas_std_over_trials": 0.251532697796811
+          },
+          "noisy_outputs": [
+            "<extra_id_0>amente. <extra_id_1> è possibile. Quando a Roma o all'estero? - Tutto per",
+            "<extra_id_0>to e fatto volontariato all'estero. Fare volontariato all'estero <extra_id_7>e è un'esperienza",
+            "<extra_id_0>itao all'estero è un'opportunità per sperimentare una cultura diversa. Tutti i",
+            "<extra_id_0> a Firenze e a Milano. Fare volontariato all'estero è possibile? Fare volontariato",
+            "<extra_id_0>si e l'estero è un'occasione unica per fare volontariato all'estero. Fare",
+            "<extra_id_0>l'estero? Fare volontariato all'estero è un'ottimo modo per sperimentare una cultura divers",
+            "<extra_id_0>si è molto bello. Fare volontariato all'estero è un ottimo modo per sperimenta",
+            "<extra_id_0> e altro. Fare volontariato all'estero è un ottimo modo per sperimentare una cultura",
+            "<extra_id_0>to e fare volontariato all'estero è possibile fare volontariato all'estero? Fare volontariato all",
+            "<extra_id_0>o scambio. Fare volontariato all'estero è un'ottima occasione per sperimentare nuov"
+          ]
+        },
+        {
+          "prompt": "Jonny Reid, co-pilota della squadra neozelandese dell’A1GP, è entrato oggi nella storia come il più veloce di sempre a guidare sull’Auckland Harbour Bridge, 48 anni, in Nuova Zelanda, in modo legale.",
+          "mult": 1.0,
+          "escape_noise": 2.665,
+          "sigma_noisy": 2.665,
+          "clean_output": "<extra_id_0>.  <extra_id_1>.  <extra_id_2>.  <extra_id_3>.  <extra_id_4>.  <extra_id_5>.  <extra_id_6>.  <extra_id_7>.  <extra_id_8>",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.1657142857142857,
+            "dep_overlap_uas_mean_over_trials": 0.1657142857142857,
+            "dep_overlap_labeled_std_over_trials": 0.11972758194146835,
+            "dep_overlap_uas_std_over_trials": 0.11972758194146835
+          },
+          "noisy_outputs": [
+            "<extra_id_0> a Auckland Harbour Bridge - Auckland Harbour Bridge - Auckland Harbour Bridge -",
+            "<extra_id_0>. Questo è tutto. . . . . . . .  <extra_id_17>",
+            "<extra_id_0>.  <extra_id_1>s. - - - Il Post -  <extra_id_13>ita - - -",
+            "<extra_id_0>ì l’attesa.  <extra_id_1> è stato l’uomo più veloce della sua",
+            "<extra_id_0>ando a oltre i tempi di oggi.  <extra_id_1>. Auckland Harbour Bridge <extra_id_15>a",
+            "<extra_id_0>m. Il nuovo record di Reid -  <extra_id_1> Reid è ancora più giovane",
+            "<extra_id_0> a guida sulla Auckland Harbour Bridge <extra_id_1>s - Auckland Harbour Bridge - -",
+            "<extra_id_0>la. “Il più veloce di sempre”  <extra_id_4>to a Auckland Harbour Bridge è",
+            "<extra_id_0>. Il nuovo record di Reid è di nuovo registrato.  <extra_id_14>le.  <extra_id_15>’.",
+            "<extra_id_0>. <extra_id_1>  <extra_id_2> a guida legale <extra_id_3>s a Auckland Harbour Bridge, Auckland,"
+          ]
+        },
+        {
+          "prompt": "I B&B della fascia più alta naturalmente si fanno concorrenza soprattutto a livello di biancheria da letto e colazione.",
+          "mult": 1.0,
+          "escape_noise": 2.665,
+          "sigma_noisy": 2.665,
+          "clean_output": "<extra_id_0> e colazione. I B&B della fascia più alta hanno i prezzi più",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.24705882352941178,
+            "dep_overlap_uas_mean_over_trials": 0.3117647058823529,
+            "dep_overlap_labeled_std_over_trials": 0.20512465616661996,
+            "dep_overlap_uas_std_over_trials": 0.19340332026792467
+          },
+          "noisy_outputs": [
+            "<extra_id_0>i e a livello di servizi e della colazione. Insomma, io",
+            "<extra_id_0> e i B&B della fascia più alta <extra_id_1> concorrenza.  <extra_id_15> B&B",
+            "<extra_id_0> e i prezzi. I B&B della fascia più alta <extra_id_13> di colazione e",
+            "<extra_id_0> colazione e i prezzi. I B&B della fascia più alta hanno i",
+            "<extra_id_0> a livelli di servizio e colazione.  <extra_id_15> della fascia più alta.",
+            "<extra_id_0> molto di più. I B&B della fascia più alta e i B&B",
+            "<extra_id_0> a livello di servizio e colazione. I B&B della fascia più",
+            "<extra_id_0> e colazione. I B&B della fascia più alta e colazione e colazione",
+            "<extra_id_0>.  <extra_id_1> e a livello di servizio. I B&B della fascia p",
+            "<extra_id_0>. <extra_id_1>. <extra_id_2> a livello di servizio e servizio. I B&B"
+          ]
+        },
+        {
+          "prompt": "Negli ultimi 20 anni nella zona Uptown di Charlotte il numero di opzioni a misura di bambino è aumentato in modo esponenziale.",
+          "mult": 1.0,
+          "escape_noise": 2.665,
+          "sigma_noisy": 2.665,
+          "clean_output": "<extra_id_0>to. Questo è stato fatto anche con i vestiti di notte.  <extra_id_1>to",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.016666666666666666,
+            "dep_overlap_uas_mean_over_trials": 0.02222222222222222,
+            "dep_overlap_labeled_std_over_trials": 0.02545875386086578,
+            "dep_overlap_uas_std_over_trials": 0.036851386559504436
+          },
+          "noisy_outputs": [
+            "<extra_id_0> e oltre. <extra_id_1>. - <extra_id_2>a - Bambino - 2020 <extra_id_13>- e",
+            "<extra_id_0>. - Bambini e bambini - Charlotte, Nuovo Hampshire Bambini e",
+            "<extra_id_0> e a misura di bambino - Bambini e bambini - 2020 Tutto su",
+            "<extra_id_0> o no. - January 16, 2020 - 12:11 / Articoli / Bambini",
+            "<extra_id_0>. - Bambini e Bambini Charlotte - Bambini e Bambini Charlotte",
+            "<extra_id_0> a misura di bambino Charlotte - bambini - 2020 Charlotte, Charlotte (USA) -",
+            "<extra_id_0> anche i bambini <extra_id_1>. Altro <extra_id_2> e oltre tutto l'altro <extra_id_3> di",
+            "<extra_id_0>o a destra e a sinistra. Tutto è stato fatto -",
+            "<extra_id_0>ly.it - Bambini e bambini a misura di Charlotte, NC - Charlotte,",
+            "<extra_id_0>... Bambini a misura di bambino - Charlotte - Baby - 2020 Perché acquista"
+          ]
+        },
+        {
+          "prompt": "Il sanscrito è una lingua decisamente ricca e complessa che ha dato origine a molte delle lingue indiane moderne, così come il latino è all'origine di alcune lingue europee, come il francese e lo spagnolo.",
+          "mult": 1.0,
+          "escape_noise": 2.665,
+          "sigma_noisy": 2.665,
+          "clean_output": "<extra_id_0> e delle lingue europee moderne. <extra_id_1> e delle lingue europee moderne. Il sanscrito",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.28181818181818186,
+            "dep_overlap_uas_mean_over_trials": 0.2954545454545454,
+            "dep_overlap_labeled_std_over_trials": 0.17463066102089586,
+            "dep_overlap_uas_std_over_trials": 0.18096390215813074
+          },
+          "noisy_outputs": [
+            "<extra_id_0> anche l'inglese. <extra_id_1> e l'inglese è l'altra lingua della",
+            "<extra_id_0>i. Questo è stato possibile conoscere l'origine del sanscrito <extra_id_13>i anche",
+            "<extra_id_0>è <extra_id_1> è stato l'origine di tutte le lingue moderne. Il latino è l",
+            "<extra_id_0> lingue e lingue <extra_id_1> a tutto. Il sanscrito è una lingua molto antica",
+            "<extra_id_0> e l'inglese e l'arabo. <extra_id_1>iche e linguistiche -",
+            "<extra_id_0>  <extra_id_1> ha dato origine a molte delle lingue europee moderne.  <extra_id_9>ne. <extra_id_10>e.",
+            "<extra_id_0> delle lingue indiane moderne e quelle occidentali. Il latino è stato fondato sul latino",
+            "<extra_id_0>... Il sanscrito è una lingua molto antica e ricca di lingue diverse. Il",
+            "<extra_id_0>",
+            "<extra_id_0>e l'India. Il latino è l'origine del latino è stato detto in latino"
+          ]
+        },
+        {
+          "prompt": "L'equilibrio dei poteri era un sistema in base al quale le nazioni europee si impegnavano a mantenere la sovranità nazionale di ogni Stato europeo.",
+          "mult": 1.0,
+          "escape_noise": 2.665,
+          "sigma_noisy": 2.665,
+          "clean_output": "<extra_id_0> l'equilibrio dei poteri <extra_id_1> l'equilibrio dei poteri. L'",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.36111111111111116,
+            "dep_overlap_uas_mean_over_trials": 0.38333333333333336,
+            "dep_overlap_labeled_std_over_trials": 0.2386303510546059,
+            "dep_overlap_uas_std_over_trials": 0.2611111111111111
+          },
+          "noisy_outputs": [
+            "<extra_id_0>sa che l'equilibrio dei poteri. L'equilibrio dei poteri",
+            "<extra_id_0> a favore di ogni Stato e a favore di ogni Stato.  <extra_id_15>",
+            "<extra_id_0>a della storia dell'Europa <extra_id_1>e e stato l'equilibrio dei poteri",
+            "<extra_id_0>'. <extra_id_1> equilibrio dei poteri - Wikipedia L'equilibrio dei poteri era",
+            "<extra_id_0> a livello regionale e continentale. Sistema di equilibrio dei poteri",
+            "<extra_id_0>amente l'equilibrio dei poteri. Era usato anche in Italia e in Germania.",
+            "<extra_id_0> di poteri <extra_id_1> equilibrio dei poteri <extra_id_3> equilibrio dei poteri.",
+            "<extra_id_0> - Wikipedia L'equilibrio dei poteri era un'altra teoria del equilibrio dei",
+            "<extra_id_0> di potere. L'equilibrio dei poteri era un sistema di governo della unione europea",
+            "<extra_id_0>va a livello internazionale <extra_id_1>o l'Europa. L'equilibrio dei poteri"
+          ]
+        },
+        {
+          "prompt": "La protesta intorno alle 11:29 si è trasferita a Whitehall, oltre Trafalgar Square, lungo lo Strand, passando per Aldwych e risalendo per Kingsway in direzione di Holborn, dove era in corso il forum di primavera del Partito conservatore presso l'hotel Grand Connaught Rooms.",
+          "mult": 1.0,
+          "escape_noise": 2.665,
+          "sigma_noisy": 2.665,
+          "clean_output": "<extra_id_0> a Holborn.  <extra_id_1> a Holborn e oltre lo Strand a Holborn a Hol",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.43157894736842106,
+            "dep_overlap_uas_mean_over_trials": 0.46842105263157896,
+            "dep_overlap_labeled_std_over_trials": 0.1408325069501016,
+            "dep_overlap_uas_std_over_trials": 0.13613175954081647
+          },
+          "noisy_outputs": [
+            "<extra_id_0> a Westminster. <extra_id_1>o a Whitehall e oltre il Strand. Dopo il Consiglio",
+            "<extra_id_0>to.  <extra_id_1> a Westminster  <extra_id_2> a Westminster a Westminster <extra_id_3> a Holborn",
+            "<extra_id_0>della protesta a Holborn e a Whitehall a Holborn e a Holborn a",
+            "<extra_id_0>p <extra_id_1> a Trafalgar Square. La protesta a Whitehall a Whitehall a Whitehall",
+            "<extra_id_0> e a Westminster. La protesta è stata anche spostata a Holborn e",
+            "<extra_id_0> e a Westminster oltre il Hyde Park. Dopo le 11:20, la protesta è",
+            "<extra_id_0>e. a.  <extra_id_1> a Westminster e a Holborn. . a Westminster",
+            "<extra_id_0>.  <extra_id_1> a questo punto è stata fatta a Holborn. a 11:40",
+            "<extra_id_0> a Whitehall <extra_id_1> a Holborn. La protesta è stata accolta a Whitehall",
+            "<extra_id_0> a Trafalgar Square e per Kingsway. a Holborn e a Whitehall  <extra_id_13>"
+          ]
+        }
+      ],
+      "English": [
+        {
+          "prompt": "For one thing, northern New Mexico has significant problems with drunk driving, and the concentration of intoxicated drivers is high close to small-town bars.",
+          "mult": 1.0,
+          "escape_noise": 3.89,
+          "sigma_noisy": 3.89,
+          "clean_output": "<extra_id_0> driving.  <extra_id_1> driving northern New Mexico - - - <extra_id_2> driving - -",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.2714285714285714,
+            "dep_overlap_uas_mean_over_trials": 0.29047619047619044,
+            "dep_overlap_labeled_std_over_trials": 0.1782377835448848,
+            "dep_overlap_uas_std_over_trials": 0.1761904761904762
+          },
+          "noisy_outputs": [
+            "<extra_id_0>er. a  <extra_id_1>e  <extra_id_2> as a dangerously driving a intoxicated driver <extra_id_3>",
+            "<extra_id_0>politics.com - a - - - - a - - - <extra_id_18>",
+            "<extra_id_0> drivers often drive intoxicated drivers, whereas a attorney. <extra_id_15>us.com",
+            "<extra_id_0>-neve drivers. However, a northern New Mexico is a significant problem of drunk",
+            "<extra_id_0>.com - - - - - - - - - -  <extra_id_7>",
+            "<extra_id_0> county. According to the newspaper, a n,  <extra_id_4> , , .",
+            "<extra_id_0> roads are a few reports of a northern New Mexico drivers is intoxicated.",
+            "<extra_id_0>.  <extra_id_1>ne in northern New Mexico is northern New Mexico. Northern New Mexico drivers are dangerous",
+            "<extra_id_0>, driving is a crime. The county reports a thousand cases <extra_id_3>. They are",
+            "<extra_id_0>tting. . . . , .  <extra_id_3> . . . ."
+          ]
+        },
+        {
+          "prompt": "The 100-metre ship was en route to pick up its usual fertiliser cargo and initially officials feared the vessel could spill a load.",
+          "mult": 1.0,
+          "escape_noise": 3.89,
+          "sigma_noisy": 3.89,
+          "clean_output": "<extra_id_0>.  <extra_id_1> could carry a heavy container of fertilizer.  <extra_id_2>  <extra_id_3> a",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.43809523809523804,
+            "dep_overlap_uas_mean_over_trials": 0.4714285714285714,
+            "dep_overlap_labeled_std_over_trials": 0.14253932901995967,
+            "dep_overlap_uas_std_over_trials": 0.15857929338425442
+          },
+          "noisy_outputs": [
+            "<extra_id_0> officials said.  <extra_id_1> .  <extra_id_16>  <extra_id_1>  <extra_id_4> officials said.  <extra_id_45>a loading",
+            "<extra_id_0> of a officials said the investigation isn.  <extra_id_13> to officials. officials were concerned",
+            "<extra_id_0> the vessel?  <extra_id_3>i a a a a a a a a",
+            "<extra_id_0> a vessel . a . . . . . .  <extra_id_1> .",
+            "<extra_id_0> unknowns.  <extra_id_1> a <extra_id_1> a  <extra_id_15> a n  <extra_id_16> a  <extra_id_16>",
+            "<extra_id_0>e  <extra_id_1> - . / . . . . . . .",
+            "<extra_id_0> - - , -  <extra_id_15> - - - - -  <extra_id_4> -",
+            "<extra_id_0> agricultural supplies.  <extra_id_2>. The vessel was a agricultural vessel.  <extra_id_20>",
+            "<extra_id_0> a vessel reportedly <extra_id_1>  <extra_id_2> r a r t r r  <extra_id_12>",
+            "<extra_id_0> officials said.  <extra_id_56> they a few weeks of"
+          ]
+        },
+        {
+          "prompt": "He was staying in the team hotel ahead of a match planned for Sunday against Bolonia.",
+          "mult": 1.0,
+          "escape_noise": 3.89,
+          "sigma_noisy": 3.89,
+          "clean_output": "<extra_id_0>ing in the hotel <extra_id_1>. <extra_id_2> - ESPN FC - ESPN.com - ESPN.com",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.34,
+            "dep_overlap_uas_mean_over_trials": 0.38,
+            "dep_overlap_labeled_std_over_trials": 0.08,
+            "dep_overlap_uas_std_over_trials": 0.07810249675906655
+          },
+          "noisy_outputs": [
+            "<extra_id_0>ing a matchday against Bologna against Bologna. - - - - Officially!",
+            "<extra_id_0>a -  <extra_id_1>k/ - a a a - a <extra_id_4>a -",
+            "<extra_id_0>a - ESPN reports. Leonardo says the squad is missing. <extra_id_17> -  <extra_id_13>",
+            "<extra_id_0>s reported. - - - - - Officials of Fiorentina - Fiorentina",
+            "<extra_id_0>t a stadium a stadium - - - - - - <extra_id_6> -",
+            "<extra_id_0> atalanta Calcio - Calcio - Calcio 1 - - Calcio - -",
+            "<extra_id_0>er: - / - Posted by / /a <extra_id_11>. / <extra_id_6>, says",
+            "<extra_id_0>o a mercato. - a Fiorentina - - Fiorentina - -  <extra_id_13>",
+            "<extra_id_0> he was taken in a hotel <extra_id_2> nia - -  <extra_id_8>news.com -  <extra_id_9>",
+            "<extra_id_0>ing in - -. - - <extra_id_14> - - - -  <extra_id_17> Online"
+          ]
+        },
+        {
+          "prompt": "The U.S. says it has received information from an undisclosed source that specifically mentions the use of suicide bombers to will blow up \"prominent landmarks\" in Ethiopia and Kenya.",
+          "mult": 1.0,
+          "escape_noise": 3.89,
+          "sigma_noisy": 3.89,
+          "clean_output": "<extra_id_0> says it has received information from undisclosed source that has received information from undisclosed source.",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.23684210526315788,
+            "dep_overlap_uas_mean_over_trials": 0.2631578947368421,
+            "dep_overlap_labeled_std_over_trials": 0.09191710103459463,
+            "dep_overlap_uas_std_over_trials": 0.10786263964167998
+          },
+          "noisy_outputs": [
+            "<extra_id_0> bombers - Ethiopia and Kenya - Ethiopian News -  <extra_id_4>i says -",
+            "<extra_id_0>s a reports that reports. The sources are anonymous. According to the sources <extra_id_13>",
+            "<extra_id_0> of Ethiopia and Kenya reports on January 11 . The U.S. says Ethiopia and Kenya",
+            "<extra_id_0> s reports a .com.com .  <extra_id_4> e  <extra_id_13> a a",
+            "<extra_id_0>. The latest reports indicate a threat of attacks against Ethiopia and Ethiopia and Kenya",
+            "<extra_id_0> of Ethiopia and Kenya - Breaking news - Ethiopia News - News - The Washington Post",
+            "<extra_id_0>a Ethiopia s says the Ethiopia and Ethiopia and Kenya Ethiopia, Ethiopia and Kenya. <extra_id_15>",
+            "<extra_id_0> says Ethiopian-lea - n a says  <extra_id_6>l  <extra_id_7> reports",
+            "<extra_id_0> The U.S. says agencies and intelligence agencies  <extra_id_13>ed <extra_id_9>  <extra_id_7> says",
+            "<extra_id_0>t reports said the U.S. says the sources from a source of Washington.  <extra_id_3>"
+          ]
+        },
+        {
+          "prompt": "The Brazilian suffered a serious head injury after a crash during the 2009 Hungarian Grand Prix.",
+          "mult": 1.0,
+          "escape_noise": 3.89,
+          "sigma_noisy": 3.89,
+          "clean_output": "<extra_id_0>. <extra_id_1> - Yahoo News  <extra_id_2>. - Yahoo News - MSN News - MSN News",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.33809523809523806,
+            "dep_overlap_uas_mean_over_trials": 0.3571428571428571,
+            "dep_overlap_labeled_std_over_trials": 0.14823221348831792,
+            "dep_overlap_uas_std_over_trials": 0.1479259482572292
+          },
+          "noisy_outputs": [
+            "<extra_id_0>: Brazilian Brazilian Brazilian Brazilian GP Brazilian Brazilian Brazilian driver Fernando Oliveira  <extra_id_9>R",
+            "<extra_id_0> de Marques- - - - ESPN Classifieds <extra_id_1>al - - - Brazilian",
+            "<extra_id_0>: Brazilian riders - - - - - - - - -",
+            "<extra_id_0>  <extra_id_1>ders - - - - . - a-s - -",
+            "<extra_id_0>, October, 2009 - - - - <extra_id_1>... -  <extra_id_16> - -",
+            "<extra_id_0> and related news - t - - - -",
+            "<extra_id_0> - - Formula One World - - <extra_id_3>- - - - - -",
+            "<extra_id_0>ed a Brazilian suffered head injury <extra_id_13> g g g r a  <extra_id_14>",
+            "<extra_id_0>  <extra_id_1> - - - - - - - - - - -",
+            "<extra_id_0>ii - - - a - n - - - - -"
+          ]
+        },
+        {
+          "prompt": "Not all were supportive of the inclusion of the women’s ranks.",
+          "mult": 1.0,
+          "escape_noise": 3.89,
+          "sigma_noisy": 3.89,
+          "clean_output": "<extra_id_0>s <extra_id_1>s. Posted by  <extra_id_2>s  <extra_id_3>s - ESPN ESPN  <extra_id_14>s  <extra_id_15>",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.29545454545454547,
+            "dep_overlap_uas_mean_over_trials": 0.3,
+            "dep_overlap_labeled_std_over_trials": 0.09370694603676502,
+            "dep_overlap_uas_std_over_trials": 0.09136250564655354
+          },
+          "noisy_outputs": [
+            "<extra_id_0>  <extra_id_1> a a a .  <extra_id_2> . . .. . .",
+            "<extra_id_0> their teams <extra_id_1> debates. .  <extra_id_13> leagues leagues i league",
+            "<extra_id_0>, a few . a.  <extra_id_2> of the league without a jury of",
+            "<extra_id_0>.  <extra_id_1> to basketballs.  <extra_id_2> a. . - a.. .",
+            "<extra_id_0>es and a.o. They are a finalists of these are rules. <extra_id_13> of",
+            "<extra_id_0>ofinterest. . <extra_id_1>.  <extra_id_2>  <extra_id_3> a a a a s a",
+            "<extra_id_0> a inclusion says - . . .  <extra_id_13> !  <extra_id_18> .  <extra_id_7>",
+            "<extra_id_0>es.com. They said they .  <extra_id_9> of",
+            "<extra_id_0> - - - Posted in - - Posted: Posted: January 11, 2020",
+            "<extra_id_0> basketball - a a - a a - a - a -"
+          ]
+        },
+        {
+          "prompt": "A Hangi Meal is cooked in a hot pit in the ground.",
+          "mult": 1.0,
+          "escape_noise": 3.89,
+          "sigma_noisy": 3.89,
+          "clean_output": "<extra_id_0>. <extra_id_1>. a Hangi Meal is cooked in a hot pit in the ground. a Hang",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.34285714285714286,
+            "dep_overlap_uas_mean_over_trials": 0.41428571428571426,
+            "dep_overlap_labeled_std_over_trials": 0.10605265453009566,
+            "dep_overlap_uas_std_over_trials": 0.13477115902938006
+          },
+          "noisy_outputs": [
+            "<extra_id_0>gawat is a cooking. A Hangi Meal is a traditional cooking. Cooking <extra_id_3>",
+            "<extra_id_0>. a a few ways. a Hangi <extra_id_55> a a a a hang",
+            "<extra_id_0> a a famous culinary abilities. A Hangi Meal is cooked in a hot pit",
+            "<extra_id_0> heating. Cooking in the ground. Cooking in the ground. Cooking in the pit. <extra_id_15>..",
+            "<extra_id_0>y fried. A HangI Meal is a special combination of rice and rice.  <extra_id_1>",
+            "<extra_id_0>ions. <extra_id_1>se a a A Hangi Meal is cooked in a hot pit. a",
+            "<extra_id_0> a a few minutes. a few meters from the stove. A Hangi Meal",
+            "<extra_id_0> cooking. a Hangi Meal is a traditional fried chicken. a few",
+            "<extra_id_0> - - - - - A Hangi Meal is a a hanging fried",
+            "<extra_id_0>. A Hangi Meal is fried beef fried. . <extra_id_7>t. cooking  <extra_id_8>."
+          ]
+        },
+        {
+          "prompt": "There were no heavy traffic delays reported on the beltway, the city's alternate route.",
+          "mult": 1.0,
+          "escape_noise": 3.89,
+          "sigma_noisy": 3.89,
+          "clean_output": "<extra_id_0>.  <extra_id_1> reported on the alternate route.  <extra_id_2> reported on the alternate route <extra_id_3>.  <extra_id_4>",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.29230769230769227,
+            "dep_overlap_uas_mean_over_trials": 0.3307692307692308,
+            "dep_overlap_labeled_std_over_trials": 0.08104349040655953,
+            "dep_overlap_uas_std_over_trials": 0.07337993857053428
+          },
+          "noisy_outputs": [
+            "<extra_id_0>er to a alternate route. <extra_id_1> to a alternate route. - Traffic Traffic Traffic",
+            "<extra_id_0> on the alternate route. According to the police, there were were reports of a delay of the",
+            "<extra_id_0> of a few roads.  <extra_id_13> along the alternate route  <extra_id_7>s",
+            "<extra_id_0>. The alternate route wased a narrow a day <extra_id_13> a few increases <extra_id_14>",
+            "<extra_id_0> posted a a few 3:30 p.  <extra_id_3> to a .  <extra_id_7>, says",
+            "<extra_id_0>s closed. According to a few minutes <extra_id_1> was a delay in the alternate route.",
+            "<extra_id_0>y was a few weeks. The reports reported no heavy traffic delays on the beltway",
+            "<extra_id_0> between the beltway. Additional roads were blocked off on the alternate route. Then <extra_id_8>",
+            "<extra_id_0> Updated:  <extra_id_1>dt: a a -  <extra_id_13> reported <extra_id_7> - Posted on",
+            "<extra_id_0>e... more » -  <extra_id_1> - Posted at a a- s- -"
+          ]
+        },
+        {
+          "prompt": "International Horticultural Expositions are specialised events which showcase floral displays, botanical gardens and anything else to do with plants.",
+          "mult": 1.0,
+          "escape_noise": 3.89,
+          "sigma_noisy": 3.89,
+          "clean_output": "<extra_id_0>. International Horticultural Expositions <extra_id_1>  <extra_id_2>  <extra_id_3>  <extra_id_4> - iihf.org.",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.34285714285714286,
+            "dep_overlap_uas_mean_over_trials": 0.38095238095238093,
+            "dep_overlap_labeled_std_over_trials": 0.19378085666072192,
+            "dep_overlap_uas_std_over_trials": 0.21081851067789195
+          },
+          "noisy_outputs": [
+            "<extra_id_0> International International Horticultural Expositions International horticultural exhibitions International These are International <extra_id_14>their",
+            "<extra_id_0> - - - - - . - - <extra_id_3>- - - -",
+            "<extra_id_0> International International Horto - Exhibitions  <extra_id_14>. International International Horticultural Expositions -",
+            "<extra_id_0> - iihf International Exhibitions International International Exhibitions - Exhibitions - l",
+            "<extra_id_0>  <extra_id_1>tal International Horticultural Expositions International International Exhibitions International Exhibitions and International Exhibitions",
+            "<extra_id_0>  <extra_id_1> International International Horticultural Expositions are agricultural <extra_id_14>. International  <extra_id_6>bounty <extra_id_13> Exhibition",
+            "<extra_id_0>  <extra_id_1> International Horticultural Exposition These International Horticultural Expositions <extra_id_12>t <extra_id_13> Exhibitions International",
+            "<extra_id_0>",
+            "<extra_id_0> told Exhibitions International International Horti",
+            "<extra_id_0> International Horticultural Expositions International Horticultural Exhibitions International Exhibitions International Exhibitions <extra_id_13>"
+          ]
+        },
+        {
+          "prompt": "Real-time text translator apps – applications that are capable of automatically translating whole segments of text from one language into another.",
+          "mult": 1.0,
+          "escape_noise": 3.89,
+          "sigma_noisy": 3.89,
+          "clean_output": "<extra_id_0> apps – these are a few of the most popular text translator apps. <extra_id_1> translator apps –",
+          "summary": {
+            "dep_overlap_labeled_mean_over_trials": 0.31304347826086953,
+            "dep_overlap_uas_mean_over_trials": 0.3565217391304348,
+            "dep_overlap_labeled_std_over_trials": 0.08430747578115355,
+            "dep_overlap_uas_std_over_trials": 0.12111641980160102
+          },
+          "noisy_outputs": [
+            "<extra_id_0>on a few of foreign languages. These apps are useful for anyone using",
+            "<extra_id_0>. Real-time text translator apps – apps that provide a real",
+            "<extra_id_0>. Real time text translator apps – translators.com.com. Real time text translator apps – text",
+            "<extra_id_0>ed. translators – These are absolutely free and affordable. Real-time text translator",
+            "<extra_id_0> a translator – translator. . <extra_id_15>s a few orn",
+            "<extra_id_0> translator – a native translator of languages. <extra_id_11>ent.. Real-time text translator apps",
+            "<extra_id_0>... These apps for you – - - - - - - - - Text",
+            "<extra_id_0>s of a real text translator. Text translator apps – <extra_id_15> Real-time text translator apps –",
+            "<extra_id_0>ce. These are a few translators that we have to say.. <extra_id_1>sd. <extra_id_15>",
+            "<extra_id_0>er app. Text translators – translators of various languages.s <extra_id_39>en apps – <extra_id_11>"
+          ]
+        }
+      ],
+      "French": [],
+      "Danish": [],
+      "Chinese": [],
+      "Russian": [],
+      "Korean": []
+    }
+  }
+}

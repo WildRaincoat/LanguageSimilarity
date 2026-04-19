@@ -1,0 +1,8 @@
+{
+  "tables": [
+    "flores",
+    "tatoeba",
+    "mc4"
+  ],
+  "n_common_shared_tokens_all3": 7208
+}

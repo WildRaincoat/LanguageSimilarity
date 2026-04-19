@@ -1,0 +1,524 @@
+{
+  "meta": {
+    "model": "ai-forever/mGPT",
+    "flores_dir": "/ACL_exp/data/flores",
+    "flores_split": "flores_all_dev",
+    "langs": [
+      "Japanese",
+      "Turkish",
+      "Vietnamese",
+      "German",
+      "Italian"
+    ],
+    "n_prompts_per_lang": 100,
+    "max_new_tokens": 25,
+    "sigma_clean": 0.0,
+    "n_repeat": 10,
+    "sigma_mults": [
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      1.0
+    ],
+    "ud_backend": "stanza_multi_lang_pipelines",
+    "stanza_dir": "/ACL_exp/stanza_resources",
+    "escape_noise_json": "/ACL_exp/Structure/escape_noise_mgpt.json",
+    "fallback_escape_noise": 0.2,
+    "save_noisy_outputs": true,
+    "save_per_trial_metrics": false,
+    "seed": 42,
+    "notes": {
+      "sigma_noisy_policy": "sigma_noisy = mult * escape_noise[language]",
+      "metrics": [
+        "dep_overlap_labeled",
+        "dep_overlap_uas"
+      ],
+      "parser_policy": "parse outputs with prompt-language parser"
+    }
+  },
+  "per_language_escape": {
+    "Japanese": 0.17570000000000013,
+    "Turkish": 0.17109999999999992,
+    "Vietnamese": 0.1989000000000001,
+    "German": 0.17900000000000002,
+    "Italian": 0.17010000000000003
+  },
+  "summary": {
+    "0.1x": {
+      "Japanese": {
+        "n_prompts": 100,
+        "escape_noise": 0.17570000000000013,
+        "sigma_noisy": 0.017570000000000013,
+        "dep_overlap_labeled_mean": 0.7859500800388575,
+        "dep_overlap_labeled_std": 0.13327165261905252,
+        "dep_overlap_uas_mean": 0.8090514479067256,
+        "dep_overlap_uas_std": 0.123174834527978
+      },
+      "Turkish": {
+        "n_prompts": 100,
+        "escape_noise": 0.17109999999999992,
+        "sigma_noisy": 0.017109999999999993,
+        "dep_overlap_labeled_mean": 0.6474582370501875,
+        "dep_overlap_labeled_std": 0.21095667613161295,
+        "dep_overlap_uas_mean": 0.6812091790991944,
+        "dep_overlap_uas_std": 0.1960741820208884
+      },
+      "Vietnamese": {
+        "n_prompts": 100,
+        "escape_noise": 0.1989000000000001,
+        "sigma_noisy": 0.019890000000000012,
+        "dep_overlap_labeled_mean": 0.6523541158360046,
+        "dep_overlap_labeled_std": 0.18302657917182127,
+        "dep_overlap_uas_mean": 0.7094972816871811,
+        "dep_overlap_uas_std": 0.16196049554272526
+      },
+      "German": {
+        "n_prompts": 100,
+        "escape_noise": 0.17900000000000002,
+        "sigma_noisy": 0.017900000000000003,
+        "dep_overlap_labeled_mean": 0.7174706514591135,
+        "dep_overlap_labeled_std": 0.17029888041373428,
+        "dep_overlap_uas_mean": 0.7326900345386056,
+        "dep_overlap_uas_std": 0.16148710423043747
+      },
+      "Italian": {
+        "n_prompts": 100,
+        "escape_noise": 0.17010000000000003,
+        "sigma_noisy": 0.017010000000000004,
+        "dep_overlap_labeled_mean": 0.7570179224680811,
+        "dep_overlap_labeled_std": 0.1550829404748771,
+        "dep_overlap_uas_mean": 0.7799735400309971,
+        "dep_overlap_uas_std": 0.14337693017938444
+      }
+    },
+    "0.2x": {
+      "Japanese": {
+        "n_prompts": 100,
+        "escape_noise": 0.17570000000000013,
+        "sigma_noisy": 0.035140000000000025,
+        "dep_overlap_labeled_mean": 0.6663286652470254,
+        "dep_overlap_labeled_std": 0.14983614317340194,
+        "dep_overlap_uas_mean": 0.706039221533092,
+        "dep_overlap_uas_std": 0.14032926103673873
+      },
+      "Turkish": {
+        "n_prompts": 100,
+        "escape_noise": 0.17109999999999992,
+        "sigma_noisy": 0.03421999999999999,
+        "dep_overlap_labeled_mean": 0.47980465019156965,
+        "dep_overlap_labeled_std": 0.19120679358680417,
+        "dep_overlap_uas_mean": 0.5340727336517972,
+        "dep_overlap_uas_std": 0.17965010888714444
+      },
+      "Vietnamese": {
+        "n_prompts": 100,
+        "escape_noise": 0.1989000000000001,
+        "sigma_noisy": 0.039780000000000024,
+        "dep_overlap_labeled_mean": 0.5247070715017697,
+        "dep_overlap_labeled_std": 0.16866540979861824,
+        "dep_overlap_uas_mean": 0.6062198800898105,
+        "dep_overlap_uas_std": 0.15560946830763378
+      },
+      "German": {
+        "n_prompts": 100,
+        "escape_noise": 0.17900000000000002,
+        "sigma_noisy": 0.035800000000000005,
+        "dep_overlap_labeled_mean": 0.5919000849873269,
+        "dep_overlap_labeled_std": 0.15088983082902022,
+        "dep_overlap_uas_mean": 0.6151462918466047,
+        "dep_overlap_uas_std": 0.14204200433896938
+      },
+      "Italian": {
+        "n_prompts": 100,
+        "escape_noise": 0.17010000000000003,
+        "sigma_noisy": 0.03402000000000001,
+        "dep_overlap_labeled_mean": 0.6199596511042313,
+        "dep_overlap_labeled_std": 0.17194771678377244,
+        "dep_overlap_uas_mean": 0.656895132279702,
+        "dep_overlap_uas_std": 0.16277257132964038
+      }
+    },
+    "0.3x": {
+      "Japanese": {
+        "n_prompts": 100,
+        "escape_noise": 0.17570000000000013,
+        "sigma_noisy": 0.05271000000000004,
+        "dep_overlap_labeled_mean": 0.5891050293150655,
+        "dep_overlap_labeled_std": 0.14330160291814054,
+        "dep_overlap_uas_mean": 0.6388815160907879,
+        "dep_overlap_uas_std": 0.1382761373463513
+      },
+      "Turkish": {
+        "n_prompts": 100,
+        "escape_noise": 0.17109999999999992,
+        "sigma_noisy": 0.05132999999999997,
+        "dep_overlap_labeled_mean": 0.39375214650760315,
+        "dep_overlap_labeled_std": 0.15068039450507723,
+        "dep_overlap_uas_mean": 0.4608327048123875,
+        "dep_overlap_uas_std": 0.14678330176617144
+      },
+      "Vietnamese": {
+        "n_prompts": 100,
+        "escape_noise": 0.1989000000000001,
+        "sigma_noisy": 0.05967000000000003,
+        "dep_overlap_labeled_mean": 0.4399175570387645,
+        "dep_overlap_labeled_std": 0.14792902969842375,
+        "dep_overlap_uas_mean": 0.5365942511521845,
+        "dep_overlap_uas_std": 0.13919599927877474
+      },
+      "German": {
+        "n_prompts": 100,
+        "escape_noise": 0.17900000000000002,
+        "sigma_noisy": 0.053700000000000005,
+        "dep_overlap_labeled_mean": 0.5210131449564778,
+        "dep_overlap_labeled_std": 0.13967196149497882,
+        "dep_overlap_uas_mean": 0.5541852760602196,
+        "dep_overlap_uas_std": 0.1344531829745837
+      },
+      "Italian": {
+        "n_prompts": 100,
+        "escape_noise": 0.17010000000000003,
+        "sigma_noisy": 0.051030000000000006,
+        "dep_overlap_labeled_mean": 0.5524388941425307,
+        "dep_overlap_labeled_std": 0.14793158098816375,
+        "dep_overlap_uas_mean": 0.5954452843577729,
+        "dep_overlap_uas_std": 0.14207271110457648
+      }
+    },
+    "0.4x": {
+      "Japanese": {
+        "n_prompts": 100,
+        "escape_noise": 0.17570000000000013,
+        "sigma_noisy": 0.07028000000000005,
+        "dep_overlap_labeled_mean": 0.5501748243054538,
+        "dep_overlap_labeled_std": 0.12877445299378384,
+        "dep_overlap_uas_mean": 0.6050981371138012,
+        "dep_overlap_uas_std": 0.1269716870771154
+      },
+      "Turkish": {
+        "n_prompts": 100,
+        "escape_noise": 0.17109999999999992,
+        "sigma_noisy": 0.06843999999999997,
+        "dep_overlap_labeled_mean": 0.35117047027619785,
+        "dep_overlap_labeled_std": 0.15243197221958268,
+        "dep_overlap_uas_mean": 0.41773663928520727,
+        "dep_overlap_uas_std": 0.1526567237770808
+      },
+      "Vietnamese": {
+        "n_prompts": 100,
+        "escape_noise": 0.1989000000000001,
+        "sigma_noisy": 0.07956000000000005,
+        "dep_overlap_labeled_mean": 0.4027213208446181,
+        "dep_overlap_labeled_std": 0.12591118735482598,
+        "dep_overlap_uas_mean": 0.5036947985880648,
+        "dep_overlap_uas_std": 0.12532075158938463
+      },
+      "German": {
+        "n_prompts": 100,
+        "escape_noise": 0.17900000000000002,
+        "sigma_noisy": 0.07160000000000001,
+        "dep_overlap_labeled_mean": 0.4668100477798775,
+        "dep_overlap_labeled_std": 0.12552800812556558,
+        "dep_overlap_uas_mean": 0.5035340267257308,
+        "dep_overlap_uas_std": 0.1211993971319547
+      },
+      "Italian": {
+        "n_prompts": 100,
+        "escape_noise": 0.17010000000000003,
+        "sigma_noisy": 0.06804000000000002,
+        "dep_overlap_labeled_mean": 0.5053463227148033,
+        "dep_overlap_labeled_std": 0.13909323418569644,
+        "dep_overlap_uas_mean": 0.5526520136354724,
+        "dep_overlap_uas_std": 0.136238994055376
+      }
+    },
+    "0.5x": {
+      "Japanese": {
+        "n_prompts": 100,
+        "escape_noise": 0.17570000000000013,
+        "sigma_noisy": 0.08785000000000007,
+        "dep_overlap_labeled_mean": 0.49783988268670903,
+        "dep_overlap_labeled_std": 0.128948545211437,
+        "dep_overlap_uas_mean": 0.5582788932758966,
+        "dep_overlap_uas_std": 0.13494385916831372
+      },
+      "Turkish": {
+        "n_prompts": 100,
+        "escape_noise": 0.17109999999999992,
+        "sigma_noisy": 0.08554999999999996,
+        "dep_overlap_labeled_mean": 0.30838785060828405,
+        "dep_overlap_labeled_std": 0.1329136132164101,
+        "dep_overlap_uas_mean": 0.3821372369718345,
+        "dep_overlap_uas_std": 0.13842527756332745
+      },
+      "Vietnamese": {
+        "n_prompts": 100,
+        "escape_noise": 0.1989000000000001,
+        "sigma_noisy": 0.09945000000000005,
+        "dep_overlap_labeled_mean": 0.3460255384321561,
+        "dep_overlap_labeled_std": 0.13342719415814178,
+        "dep_overlap_uas_mean": 0.45692583232471,
+        "dep_overlap_uas_std": 0.13186952405124303
+      },
+      "German": {
+        "n_prompts": 100,
+        "escape_noise": 0.17900000000000002,
+        "sigma_noisy": 0.08950000000000001,
+        "dep_overlap_labeled_mean": 0.42973919557525525,
+        "dep_overlap_labeled_std": 0.1303687056297281,
+        "dep_overlap_uas_mean": 0.4678273261886406,
+        "dep_overlap_uas_std": 0.12501527189453743
+      },
+      "Italian": {
+        "n_prompts": 100,
+        "escape_noise": 0.17010000000000003,
+        "sigma_noisy": 0.08505000000000001,
+        "dep_overlap_labeled_mean": 0.46013921033570004,
+        "dep_overlap_labeled_std": 0.13717450104996914,
+        "dep_overlap_uas_mean": 0.5094059245786295,
+        "dep_overlap_uas_std": 0.1369369015442491
+      }
+    },
+    "0.6x": {
+      "Japanese": {
+        "n_prompts": 100,
+        "escape_noise": 0.17570000000000013,
+        "sigma_noisy": 0.10542000000000008,
+        "dep_overlap_labeled_mean": 0.4517736094829871,
+        "dep_overlap_labeled_std": 0.12456131267956766,
+        "dep_overlap_uas_mean": 0.5106737725194769,
+        "dep_overlap_uas_std": 0.1313126742981658
+      },
+      "Turkish": {
+        "n_prompts": 100,
+        "escape_noise": 0.17109999999999992,
+        "sigma_noisy": 0.10265999999999995,
+        "dep_overlap_labeled_mean": 0.27546274065631654,
+        "dep_overlap_labeled_std": 0.11176221731641799,
+        "dep_overlap_uas_mean": 0.3517847093867605,
+        "dep_overlap_uas_std": 0.12116176796069977
+      },
+      "Vietnamese": {
+        "n_prompts": 100,
+        "escape_noise": 0.1989000000000001,
+        "sigma_noisy": 0.11934000000000006,
+        "dep_overlap_labeled_mean": 0.3157534003878818,
+        "dep_overlap_labeled_std": 0.11216365770000108,
+        "dep_overlap_uas_mean": 0.42821662535520894,
+        "dep_overlap_uas_std": 0.11937015981523873
+      },
+      "German": {
+        "n_prompts": 100,
+        "escape_noise": 0.17900000000000002,
+        "sigma_noisy": 0.10740000000000001,
+        "dep_overlap_labeled_mean": 0.3939796488105678,
+        "dep_overlap_labeled_std": 0.12682571086659153,
+        "dep_overlap_uas_mean": 0.4327033530044014,
+        "dep_overlap_uas_std": 0.12511137883083523
+      },
+      "Italian": {
+        "n_prompts": 100,
+        "escape_noise": 0.17010000000000003,
+        "sigma_noisy": 0.10206000000000001,
+        "dep_overlap_labeled_mean": 0.4211990005410826,
+        "dep_overlap_labeled_std": 0.13432200570125197,
+        "dep_overlap_uas_mean": 0.47373952139640324,
+        "dep_overlap_uas_std": 0.13558783564783028
+      }
+    },
+    "0.7x": {
+      "Japanese": {
+        "n_prompts": 100,
+        "escape_noise": 0.17570000000000013,
+        "sigma_noisy": 0.12299000000000009,
+        "dep_overlap_labeled_mean": 0.40470377069671815,
+        "dep_overlap_labeled_std": 0.12194828336501622,
+        "dep_overlap_uas_mean": 0.4646666057905413,
+        "dep_overlap_uas_std": 0.13573637034382482
+      },
+      "Turkish": {
+        "n_prompts": 100,
+        "escape_noise": 0.17109999999999992,
+        "sigma_noisy": 0.11976999999999993,
+        "dep_overlap_labeled_mean": 0.2332138001961918,
+        "dep_overlap_labeled_std": 0.09520779645242303,
+        "dep_overlap_uas_mean": 0.30805866698660817,
+        "dep_overlap_uas_std": 0.11113562969696965
+      },
+      "Vietnamese": {
+        "n_prompts": 100,
+        "escape_noise": 0.1989000000000001,
+        "sigma_noisy": 0.13923000000000008,
+        "dep_overlap_labeled_mean": 0.2700123753224759,
+        "dep_overlap_labeled_std": 0.087671096395196,
+        "dep_overlap_uas_mean": 0.38064430364097546,
+        "dep_overlap_uas_std": 0.10145600040802984
+      },
+      "German": {
+        "n_prompts": 100,
+        "escape_noise": 0.17900000000000002,
+        "sigma_noisy": 0.1253,
+        "dep_overlap_labeled_mean": 0.3417385180264464,
+        "dep_overlap_labeled_std": 0.09855007896614147,
+        "dep_overlap_uas_mean": 0.3843109282948322,
+        "dep_overlap_uas_std": 0.10190704119668802
+      },
+      "Italian": {
+        "n_prompts": 100,
+        "escape_noise": 0.17010000000000003,
+        "sigma_noisy": 0.11907000000000001,
+        "dep_overlap_labeled_mean": 0.37853789891462386,
+        "dep_overlap_labeled_std": 0.13200439017628762,
+        "dep_overlap_uas_mean": 0.4336290299382942,
+        "dep_overlap_uas_std": 0.1369153470644854
+      }
+    },
+    "0.8x": {
+      "Japanese": {
+        "n_prompts": 100,
+        "escape_noise": 0.17570000000000013,
+        "sigma_noisy": 0.1405600000000001,
+        "dep_overlap_labeled_mean": 0.34180122831855025,
+        "dep_overlap_labeled_std": 0.11967343087942127,
+        "dep_overlap_uas_mean": 0.39805072686662707,
+        "dep_overlap_uas_std": 0.13544605329105472
+      },
+      "Turkish": {
+        "n_prompts": 100,
+        "escape_noise": 0.17109999999999992,
+        "sigma_noisy": 0.13687999999999995,
+        "dep_overlap_labeled_mean": 0.1907108636719318,
+        "dep_overlap_labeled_std": 0.09240269372785757,
+        "dep_overlap_uas_mean": 0.2680610912092723,
+        "dep_overlap_uas_std": 0.11086053666740307
+      },
+      "Vietnamese": {
+        "n_prompts": 100,
+        "escape_noise": 0.1989000000000001,
+        "sigma_noisy": 0.1591200000000001,
+        "dep_overlap_labeled_mean": 0.20127655478336592,
+        "dep_overlap_labeled_std": 0.05766249735647578,
+        "dep_overlap_uas_mean": 0.30180555108376317,
+        "dep_overlap_uas_std": 0.07460171993847588
+      },
+      "German": {
+        "n_prompts": 100,
+        "escape_noise": 0.17900000000000002,
+        "sigma_noisy": 0.14320000000000002,
+        "dep_overlap_labeled_mean": 0.26515696047984405,
+        "dep_overlap_labeled_std": 0.07400301145944824,
+        "dep_overlap_uas_mean": 0.3023841376400778,
+        "dep_overlap_uas_std": 0.07906418243185397
+      },
+      "Italian": {
+        "n_prompts": 100,
+        "escape_noise": 0.17010000000000003,
+        "sigma_noisy": 0.13608000000000003,
+        "dep_overlap_labeled_mean": 0.31318371178405807,
+        "dep_overlap_labeled_std": 0.10626485561513922,
+        "dep_overlap_uas_mean": 0.36380979975854155,
+        "dep_overlap_uas_std": 0.11701408184987128
+      }
+    },
+    "0.9x": {
+      "Japanese": {
+        "n_prompts": 100,
+        "escape_noise": 0.17570000000000013,
+        "sigma_noisy": 0.15813000000000013,
+        "dep_overlap_labeled_mean": 0.24213035989285359,
+        "dep_overlap_labeled_std": 0.08585838993803654,
+        "dep_overlap_uas_mean": 0.2859466962326662,
+        "dep_overlap_uas_std": 0.10052621767208418
+      },
+      "Turkish": {
+        "n_prompts": 100,
+        "escape_noise": 0.17109999999999992,
+        "sigma_noisy": 0.15398999999999993,
+        "dep_overlap_labeled_mean": 0.15447196678450545,
+        "dep_overlap_labeled_std": 0.06836333121135814,
+        "dep_overlap_uas_mean": 0.21750635703305982,
+        "dep_overlap_uas_std": 0.08294441751955169
+      },
+      "Vietnamese": {
+        "n_prompts": 100,
+        "escape_noise": 0.1989000000000001,
+        "sigma_noisy": 0.17901000000000009,
+        "dep_overlap_labeled_mean": 0.15915486112185026,
+        "dep_overlap_labeled_std": 0.04883447527860719,
+        "dep_overlap_uas_mean": 0.2507402881131596,
+        "dep_overlap_uas_std": 0.06704681871285473
+      },
+      "German": {
+        "n_prompts": 100,
+        "escape_noise": 0.17900000000000002,
+        "sigma_noisy": 0.16110000000000002,
+        "dep_overlap_labeled_mean": 0.15522599974127366,
+        "dep_overlap_labeled_std": 0.0538762981786391,
+        "dep_overlap_uas_mean": 0.1835546669490902,
+        "dep_overlap_uas_std": 0.06342969265232233
+      },
+      "Italian": {
+        "n_prompts": 100,
+        "escape_noise": 0.17010000000000003,
+        "sigma_noisy": 0.15309000000000003,
+        "dep_overlap_labeled_mean": 0.2101367792497133,
+        "dep_overlap_labeled_std": 0.08095652690462495,
+        "dep_overlap_uas_mean": 0.24773743521771144,
+        "dep_overlap_uas_std": 0.08965794803778601
+      }
+    },
+    "1.0x": {
+      "Japanese": {
+        "n_prompts": 100,
+        "escape_noise": 0.17570000000000013,
+        "sigma_noisy": 0.17570000000000013,
+        "dep_overlap_labeled_mean": 0.2102427627870564,
+        "dep_overlap_labeled_std": 0.08208510198610464,
+        "dep_overlap_uas_mean": 0.2534449846264662,
+        "dep_overlap_uas_std": 0.0964217896262925
+      },
+      "Turkish": {
+        "n_prompts": 100,
+        "escape_noise": 0.17109999999999992,
+        "sigma_noisy": 0.17109999999999992,
+        "dep_overlap_labeled_mean": 0.14359580948377387,
+        "dep_overlap_labeled_std": 0.07797518223454444,
+        "dep_overlap_uas_mean": 0.20776964239321047,
+        "dep_overlap_uas_std": 0.09341575506787775
+      },
+      "Vietnamese": {
+        "n_prompts": 100,
+        "escape_noise": 0.1989000000000001,
+        "sigma_noisy": 0.1989000000000001,
+        "dep_overlap_labeled_mean": 0.1419787668343009,
+        "dep_overlap_labeled_std": 0.05115097899981218,
+        "dep_overlap_uas_mean": 0.2334681881328166,
+        "dep_overlap_uas_std": 0.06996631640275225
+      },
+      "German": {
+        "n_prompts": 100,
+        "escape_noise": 0.17900000000000002,
+        "sigma_noisy": 0.17900000000000002,
+        "dep_overlap_labeled_mean": 0.10176990174177984,
+        "dep_overlap_labeled_std": 0.04122994673395967,
+        "dep_overlap_uas_mean": 0.1238665324975424,
+        "dep_overlap_uas_std": 0.050103273315219
+      },
+      "Italian": {
+        "n_prompts": 100,
+        "escape_noise": 0.17010000000000003,
+        "sigma_noisy": 0.17010000000000003,
+        "dep_overlap_labeled_mean": 0.14975985200318892,
+        "dep_overlap_labeled_std": 0.058996427864661055,
+        "dep_overlap_uas_mean": 0.1801570308949886,
+        "dep_overlap_uas_std": 0.0656100281069493
+      }
+    }
+  }
+}

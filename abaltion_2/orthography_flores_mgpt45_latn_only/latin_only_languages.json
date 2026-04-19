@@ -1,0 +1,111 @@
+{
+  "n_languages": 26,
+  "languages": [
+    "English",
+    "German",
+    "Danish",
+    "Swedish",
+    "Afrikaans",
+    "French",
+    "Italian",
+    "Spanish",
+    "Portuguese",
+    "Romanian",
+    "Polish",
+    "Lithuanian",
+    "Latvian",
+    "Finnish",
+    "Hungarian",
+    "Estonian",
+    "Turkish",
+    "Azerbaijani",
+    "Uzbek",
+    "Indonesian",
+    "Malay",
+    "Javanese",
+    "Vietnamese",
+    "Swahili",
+    "Yoruba",
+    "Basque"
+  ],
+  "lang_used_codes": {
+    "English": [
+      "eng_Latn"
+    ],
+    "German": [
+      "deu_Latn"
+    ],
+    "Danish": [
+      "dan_Latn"
+    ],
+    "Swedish": [
+      "swe_Latn"
+    ],
+    "Afrikaans": [
+      "afr_Latn"
+    ],
+    "French": [
+      "fra_Latn"
+    ],
+    "Italian": [
+      "ita_Latn"
+    ],
+    "Spanish": [
+      "spa_Latn"
+    ],
+    "Portuguese": [
+      "por_Latn"
+    ],
+    "Romanian": [
+      "ron_Latn"
+    ],
+    "Polish": [
+      "pol_Latn"
+    ],
+    "Lithuanian": [
+      "lit_Latn"
+    ],
+    "Latvian": [
+      "lvs_Latn"
+    ],
+    "Finnish": [
+      "fin_Latn"
+    ],
+    "Hungarian": [
+      "hun_Latn"
+    ],
+    "Estonian": [
+      "est_Latn"
+    ],
+    "Turkish": [
+      "tur_Latn"
+    ],
+    "Azerbaijani": [
+      "azj_Latn"
+    ],
+    "Uzbek": [
+      "uzn_Latn"
+    ],
+    "Indonesian": [
+      "ind_Latn"
+    ],
+    "Malay": [
+      "zsm_Latn"
+    ],
+    "Javanese": [
+      "jav_Latn"
+    ],
+    "Vietnamese": [
+      "vie_Latn"
+    ],
+    "Swahili": [
+      "swh_Latn"
+    ],
+    "Yoruba": [
+      "yor_Latn"
+    ],
+    "Basque": [
+      "eus_Latn"
+    ]
+  }
+}

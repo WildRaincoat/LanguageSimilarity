@@ -1,0 +1,246 @@
+{
+  "dataset": "FLORES",
+  "n_languages": 45,
+  "languages": [
+    "English",
+    "German",
+    "Danish",
+    "Swedish",
+    "Afrikaans",
+    "French",
+    "Italian",
+    "Spanish",
+    "Portuguese",
+    "Romanian",
+    "Russian",
+    "Ukrainian",
+    "Belarusian",
+    "Bulgarian",
+    "Polish",
+    "Greek",
+    "Lithuanian",
+    "Latvian",
+    "Hindi",
+    "Marathi",
+    "Bengali",
+    "Persian",
+    "Finnish",
+    "Hungarian",
+    "Estonian",
+    "Turkish",
+    "Azerbaijani",
+    "Uzbek",
+    "Kazakh",
+    "Kyrgyz",
+    "Arabic",
+    "Indonesian",
+    "Malay",
+    "Javanese",
+    "Malayalam",
+    "Chinese",
+    "Burmese",
+    "Japanese",
+    "Korean",
+    "Thai",
+    "Mongolian",
+    "Vietnamese",
+    "Swahili",
+    "Yoruba",
+    "Basque"
+  ],
+  "lang_used_meta": {
+    "English": [
+      "eng_Latn"
+    ],
+    "German": [
+      "deu_Latn"
+    ],
+    "Danish": [
+      "dan_Latn"
+    ],
+    "Swedish": [
+      "swe_Latn"
+    ],
+    "Afrikaans": [
+      "afr_Latn"
+    ],
+    "French": [
+      "fra_Latn"
+    ],
+    "Italian": [
+      "ita_Latn"
+    ],
+    "Spanish": [
+      "spa_Latn"
+    ],
+    "Portuguese": [
+      "por_Latn"
+    ],
+    "Romanian": [
+      "ron_Latn"
+    ],
+    "Russian": [
+      "rus_Cyrl"
+    ],
+    "Ukrainian": [
+      "ukr_Cyrl"
+    ],
+    "Belarusian": [
+      "bel_Cyrl"
+    ],
+    "Bulgarian": [
+      "bul_Cyrl"
+    ],
+    "Polish": [
+      "pol_Latn"
+    ],
+    "Greek": [
+      "ell_Grek"
+    ],
+    "Lithuanian": [
+      "lit_Latn"
+    ],
+    "Latvian": [
+      "lvs_Latn"
+    ],
+    "Hindi": [
+      "hin_Deva"
+    ],
+    "Marathi": [
+      "mar_Deva"
+    ],
+    "Bengali": [
+      "ben_Beng"
+    ],
+    "Persian": [
+      "pes_Arab"
+    ],
+    "Finnish": [
+      "fin_Latn"
+    ],
+    "Hungarian": [
+      "hun_Latn"
+    ],
+    "Estonian": [
+      "est_Latn"
+    ],
+    "Turkish": [
+      "tur_Latn"
+    ],
+    "Azerbaijani": [
+      "azj_Latn"
+    ],
+    "Uzbek": [
+      "uzn_Latn"
+    ],
+    "Kazakh": [
+      "kaz_Cyrl"
+    ],
+    "Kyrgyz": [
+      "kir_Cyrl"
+    ],
+    "Arabic": [
+      "arb_Arab"
+    ],
+    "Indonesian": [
+      "ind_Latn"
+    ],
+    "Malay": [
+      "zsm_Latn"
+    ],
+    "Javanese": [
+      "jav_Latn"
+    ],
+    "Malayalam": [
+      "mal_Mlym"
+    ],
+    "Chinese": [
+      "zho_Hans",
+      "zho_Hant"
+    ],
+    "Burmese": [
+      "mya_Mymr"
+    ],
+    "Japanese": [
+      "jpn_Jpan"
+    ],
+    "Korean": [
+      "kor_Hang"
+    ],
+    "Thai": [
+      "tha_Thai"
+    ],
+    "Mongolian": [
+      "khk_Cyrl"
+    ],
+    "Vietnamese": [
+      "vie_Latn"
+    ],
+    "Swahili": [
+      "swh_Latn"
+    ],
+    "Yoruba": [
+      "yor_Latn"
+    ],
+    "Basque": [
+      "eus_Latn"
+    ]
+  },
+  "top_k": 2000,
+  "merge_chinese": true,
+  "exclude_special_tokens": true,
+  "exclude_whitespace_only": true,
+  "tokenizers": {
+    "mGPT": {
+      "hf_name": "ai-forever/mGPT",
+      "top_k": 2000,
+      "n_languages": 45,
+      "matrix_csv": "mGPT_token_overlap_min.csv",
+      "matrix_png": "mGPT_token_overlap_min.png"
+    },
+    "mT5": {
+      "hf_name": "google/mt5-xl",
+      "top_k": 2000,
+      "n_languages": 45,
+      "matrix_csv": "mT5_token_overlap_min.csv",
+      "matrix_png": "mT5_token_overlap_min.png"
+    },
+    "XLM-R": {
+      "hf_name": "FacebookAI/xlm-roberta-large",
+      "top_k": 2000,
+      "n_languages": 45,
+      "matrix_csv": "XLM-R_token_overlap_min.csv",
+      "matrix_png": "XLM-R_token_overlap_min.png"
+    },
+    "Qwen3": {
+      "hf_name": "Qwen/Qwen3-8B",
+      "top_k": 2000,
+      "n_languages": 45,
+      "matrix_csv": "Qwen3_token_overlap_min.csv",
+      "matrix_png": "Qwen3_token_overlap_min.png"
+    },
+    "Apertus": {
+      "hf_name": "swiss-ai/Apertus-8B-2509",
+      "top_k": 2000,
+      "n_languages": 45,
+      "matrix_csv": "Apertus_token_overlap_min.csv",
+      "matrix_png": "Apertus_token_overlap_min.png"
+    }
+  },
+  "outputs": {
+    "per_tokenizer_min_matrix_csv": [
+      "mGPT_token_overlap_min.csv",
+      "mT5_token_overlap_min.csv",
+      "XLM-R_token_overlap_min.csv",
+      "Qwen3_token_overlap_min.csv",
+      "Apertus_token_overlap_min.csv"
+    ],
+    "rsa_table_csv": "tokenizer_min_rsa_table.csv",
+    "rsa_spearman_r_csv": "tokenizer_min_rsa_spearman_r.csv",
+    "rsa_spearman_p_csv": "tokenizer_min_rsa_spearman_p.csv",
+    "rsa_pearson_r_csv": "tokenizer_min_rsa_pearson_r.csv",
+    "rsa_pearson_p_csv": "tokenizer_min_rsa_pearson_p.csv",
+    "rsa_spearman_r_png": "tokenizer_min_rsa_spearman_r.png",
+    "rsa_pearson_r_png": "tokenizer_min_rsa_pearson_r.png"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "model_name": "ai-forever/mGPT",
+  "flores_path": "/ACL_exp/data/flores/flores_all_dev",
+  "flores_split": "flores_all_dev",
+  "latin_only": true,
+  "n_languages": 26,
+  "languages": [
+    "English",
+    "German",
+    "Danish",
+    "Swedish",
+    "Afrikaans",
+    "French",
+    "Italian",
+    "Spanish",
+    "Portuguese",
+    "Romanian",
+    "Polish",
+    "Lithuanian",
+    "Latvian",
+    "Finnish",
+    "Hungarian",
+    "Estonian",
+    "Turkish",
+    "Azerbaijani",
+    "Uzbek",
+    "Indonesian",
+    "Malay",
+    "Javanese",
+    "Vietnamese",
+    "Swahili",
+    "Yoruba",
+    "Basque"
+  ],
+  "lang_used_codes": {
+    "English": [
+      "eng_Latn"
+    ],
+    "German": [
+      "deu_Latn"
+    ],
+    "Danish": [
+      "dan_Latn"
+    ],
+    "Swedish": [
+      "swe_Latn"
+    ],
+    "Afrikaans": [
+      "afr_Latn"
+    ],
+    "French": [
+      "fra_Latn"
+    ],
+    "Italian": [
+      "ita_Latn"
+    ],
+    "Spanish": [
+      "spa_Latn"
+    ],
+    "Portuguese": [
+      "por_Latn"
+    ],
+    "Romanian": [
+      "ron_Latn"
+    ],
+    "Polish": [
+      "pol_Latn"
+    ],
+    "Lithuanian": [
+      "lit_Latn"
+    ],
+    "Latvian": [
+      "lvs_Latn"
+    ],
+    "Finnish": [
+      "fin_Latn"
+    ],
+    "Hungarian": [
+      "hun_Latn"
+    ],
+    "Estonian": [
+      "est_Latn"
+    ],
+    "Turkish": [
+      "tur_Latn"
+    ],
+    "Azerbaijani": [
+      "azj_Latn"
+    ],
+    "Uzbek": [
+      "uzn_Latn"
+    ],
+    "Indonesian": [
+      "ind_Latn"
+    ],
+    "Malay": [
+      "zsm_Latn"
+    ],
+    "Javanese": [
+      "jav_Latn"
+    ],
+    "Vietnamese": [
+      "vie_Latn"
+    ],
+    "Swahili": [
+      "swh_Latn"
+    ],
+    "Yoruba": [
+      "yor_Latn"
+    ],
+    "Basque": [
+      "eus_Latn"
+    ]
+  },
+  "top_k": 2000,
+  "exclude_special_tokens": true,
+  "exclude_whitespace_only": true,
+  "outputs": {
+    "directional_json": "token_overlap_directional_latn_only.json",
+    "directional_csv": "token_overlap_directional_latn_only.csv",
+    "min_csv": "token_overlap_min_latn_only.csv",
+    "max_csv": "token_overlap_max_latn_only.csv",
+    "sum_csv": "token_overlap_sum_latn_only.csv",
+    "avg_csv": "token_overlap_avg_latn_only.csv",
+    "jaccard_csv": "token_overlap_jaccard_latn_only.csv",
+    "topk_tokens_json": "topk_tokens_per_language_latn_only.json"
+  }
+}

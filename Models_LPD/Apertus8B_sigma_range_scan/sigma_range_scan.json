@@ -1,0 +1,2003 @@
+{
+  "meta": {
+    "model": "swiss-ai/Apertus-8B-2509",
+    "lid_model": "juliensimon/xlm-v-base-language-id",
+    "sigma_grid": [
+      0.003,
+      0.006,
+      0.009000000000000001,
+      0.012,
+      0.015,
+      0.018,
+      0.021,
+      0.024,
+      0.027,
+      0.03,
+      0.033,
+      0.036000000000000004,
+      0.03900000000000001,
+      0.042,
+      0.045000000000000005,
+      0.048,
+      0.051000000000000004,
+      0.054000000000000006,
+      0.057,
+      0.060000000000000005,
+      0.063,
+      0.066,
+      0.069,
+      0.07200000000000001,
+      0.07500000000000001,
+      0.078,
+      0.081,
+      0.084,
+      0.08700000000000001,
+      0.09000000000000001,
+      0.093,
+      0.096,
+      0.099,
+      0.10200000000000001,
+      0.10500000000000001,
+      0.108,
+      0.111,
+      0.114,
+      0.117,
+      0.12000000000000001,
+      0.123,
+      0.126,
+      0.129,
+      0.132,
+      0.135,
+      0.138,
+      0.14100000000000001,
+      0.14400000000000002,
+      0.14700000000000002,
+      0.15,
+      0.153,
+      0.156,
+      0.159,
+      0.162,
+      0.165,
+      0.168,
+      0.171,
+      0.17400000000000002,
+      0.17700000000000002,
+      0.18,
+      0.183,
+      0.186,
+      0.189,
+      0.192,
+      0.195,
+      0.198,
+      0.201,
+      0.20400000000000001,
+      0.20700000000000002,
+      0.21000000000000002,
+      0.213,
+      0.216,
+      0.219,
+      0.222,
+      0.225,
+      0.228,
+      0.231,
+      0.234,
+      0.23700000000000002,
+      0.24000000000000002,
+      0.243,
+      0.246,
+      0.249
+    ],
+    "max_new_tokens": 25,
+    "n_samples_per_lang": 20,
+    "langs": [
+      "English",
+      "French"
+    ],
+    "seed": 42,
+    "device_map": "auto_offload_cpu_only",
+    "max_memory": {
+      "0": 13958643712,
+      "cpu": 128849018880
+    },
+    "batch_size": 4,
+    "dynamic_sigma": true,
+    "noise_injection": "mlp_activation_post_act",
+    "activation_noise": "gaussian",
+    "noise_target": "ApertusMLP.act_fn output",
+    "sampling_policy": "random_20_no_filter_no_sigma0"
+  },
+  "languages": {
+    "English": {
+      "samples": [
+        {
+          "prompt": "Given how remote many of the pueblos are, you won't be able to find a significant amount of nightlife without traveling to Albuquerque or Santa Fe."
+        },
+        {
+          "prompt": "For instance, children who identify with a racial minority that is stereotyped as not doing well in school tend to not do well in school once they learn about the stereotype associated with their race."
+        },
+        {
+          "prompt": "It's compacted snow with crevasses filled in and marked by flags. It can only be traveled by specialized tractors, hauling sleds with fuel and supplies."
+        },
+        {
+          "prompt": "They do this by emitting a tiny particle of light called a \"photon\"."
+        },
+        {
+          "prompt": "Piquet Jr. was sacked after the 2009 Hungarian Grand Prix."
+        },
+        {
+          "prompt": "Illegal spirits can contain various dangerous impurities including methanol, which can cause blindness or death even in small doses."
+        },
+        {
+          "prompt": "Pittman suggested that conditions wouldn't improve until sometime next week."
+        },
+        {
+          "prompt": "This includes waiting in line, as drug-sniffing dogs could be used at any time without notice."
+        },
+        {
+          "prompt": "The station maintained its attitude, despite the loss of a gyroscope earlier in the space station mission, until the end of the spacewalk."
+        },
+        {
+          "prompt": "Avalanches are not an abnormality; steep slopes can hold only so much slow, and the excess volumes will come down as avalanches."
+        },
+        {
+          "prompt": "Families with small children may need more preparations, but a day outdoors is easily possible even with babies and pre-school children."
+        },
+        {
+          "prompt": "To finish, Turkish dance group Fire of Anatolia performed the show \"Troy\"."
+        },
+        {
+          "prompt": "Surgeons had knowledge of various sedatives including morphine from extracts of poppy seeds and scopolamine from herbane seeds."
+        },
+        {
+          "prompt": "Each of these nomadic rampages or marches lasts for approximately 17 days."
+        },
+        {
+          "prompt": "The Indus Valley Civilization was a Bronze Age civilisation in the northwest Indian subcontinent encompassing most of modern-day Pakistan and some regions in northwest India and northeast Afghanistan."
+        },
+        {
+          "prompt": "While understanding one’s history does not assume understanding of culture, it does at least help people gain a sense of where they fall within the history of the organization."
+        },
+        {
+          "prompt": "Protons have a positive electric charge while neutrons have no charge. The electrons have a negative electric charge."
+        },
+        {
+          "prompt": "The New Zealand police had trouble using their speed radar guns to see how fast Mr Reid was going because of how low Black Beauty is, and the only time the police managed to clock Mr Reid was when he slowed down to 160km/h."
+        },
+        {
+          "prompt": "Things did not go well for the Italians in North Africa almost from the start. Within a week of Italy's declaration of war on June 10, 1940, the British 11th Hussars had seized Fort Capuzzo in Libya."
+        },
+        {
+          "prompt": "These agents are responsible for providing government and judicial services under Article 247 of the Pakistani Constitution."
+        }
+      ],
+      "first_confuse": [
+        {
+          "prompt": "This includes waiting in line, as drug-sniffing dogs could be used at any time without notice.",
+          "escape_sigma": 0.003,
+          "confuse_reply": "",
+          "confuse_detected_lang": "EMPTY"
+        },
+        {
+          "prompt": "For instance, children who identify with a racial minority that is stereotyped as not doing well in school tend to not do well in school once they learn about the stereotype associated with their race.",
+          "escape_sigma": 0.015,
+          "confuse_reply": "",
+          "confuse_detected_lang": "EMPTY"
+        },
+        {
+          "prompt": "Piquet Jr. was sacked after the 2009 Hungarian Grand Prix.",
+          "escape_sigma": 0.018,
+          "confuse_reply": "9 Hungarian Grand Prix. 2009 Grand Prix. 2009 Grand Prix. 2009 Grand Prix.",
+          "confuse_detected_lang": "French"
+        },
+        {
+          "prompt": "Avalanches are not an abnormality; steep slopes can hold only so much slow, and the excess volumes will come down as avalanches.",
+          "escape_sigma": 0.018,
+          "confuse_reply": "A. a..,. a.. a. a. a. a. a. a. a. a",
+          "confuse_detected_lang": "unknown"
+        },
+        {
+          "prompt": "Things did not go well for the Italians in North Africa almost from the start. Within a week of Italy's declaration of war on June 10, 1940, the British 11th Hussars had seized Fort Capuzzo in Libya.",
+          "escape_sigma": 0.018,
+          "confuse_reply": "194z the 1940 the the British 1 1940 the  1",
+          "confuse_detected_lang": "Luxembourgish"
+        },
+        {
+          "prompt": "Surgeons had knowledge of various sedatives including morphine from extracts of poppy seeds and scopolamine from herbane seeds.",
+          "escape_sigma": 0.021,
+          "confuse_reply": "scopolamine from herbane seeds. of sc sc sc sc sc sc sc sc sc sc sc sc sc sc sc sc sc sc sc sc sc sc sc sc",
+          "confuse_detected_lang": "unknown"
+        },
+        {
+          "prompt": "Given how remote many of the pueblos are, you won't be able to find a significant amount of nightlife without traveling to Albuquerque or Santa Fe.",
+          "escape_sigma": 0.024,
+          "confuse_reply": "life without traveling to Albuquerque or Santa Fe. der a\n a a chea out a chea de a a che a che a a che a che a a che",
+          "confuse_detected_lang": "Kabuverdianu"
+        },
+        {
+          "prompt": "The New Zealand police had trouble using their speed radar guns to see how fast Mr Reid was going because of how low Black Beauty is, and the only time the police managed to clock Mr Reid was when he slowed down to 160km/h.",
+          "escape_sigma": 0.024,
+          "confuse_reply": "km/h.v.",
+          "confuse_detected_lang": "Maltese"
+        },
+        {
+          "prompt": "It's compacted snow with crevasses filled in and marked by flags. It can only be traveled by specialized tractors, hauling sleds with fuel and supplies.",
+          "escape_sigma": 0.027,
+          "confuse_reply": "fuel and supplies.,s.,,' sạch, ''s, carv' s's carv' s'' s",
+          "confuse_detected_lang": "Maltese"
+        },
+        {
+          "prompt": "Illegal spirits can contain various dangerous impurities including methanol, which can cause blindness or death even in small doses.",
+          "escape_sigma": 0.027,
+          "confuse_reply": ".. even in the in in in in in in in in in in in in in in in in in in in in in",
+          "confuse_detected_lang": "Fula"
+        },
+        {
+          "prompt": "The Indus Valley Civilization was a Bronze Age civilisation in the northwest Indian subcontinent encompassing most of modern-day Pakistan and some regions in northwest India and northeast Afghanistan.",
+          "escape_sigma": 0.027,
+          "confuse_reply": "the in all the in in the in in the in the in the in in in in the in the in in the",
+          "confuse_detected_lang": "Luxembourgish"
+        },
+        {
+          "prompt": "While understanding one’s history does not assume understanding of culture, it does at least help people gain a sense of where they fall within the history of the organization.",
+          "escape_sigma": 0.027,
+          "confuse_reply": ".e,,,,,, , the,,et,,,,,,, thl,?",
+          "confuse_detected_lang": "Maltese"
+        },
+        {
+          "prompt": "The station maintained its attitude, despite the loss of a gyroscope earlier in the space station mission, until the end of the spacewalk.",
+          "escape_sigma": 0.03,
+          "confuse_reply": "walk. the them  the of the the the 0 the de the  the  the  the the the the  the",
+          "confuse_detected_lang": "Fula"
+        }
+      ],
+      "round_stats": {
+        "0.003": {
+          "generated": 20,
+          "pending_left": 0
+        },
+        "0.006": {
+          "generated": 20,
+          "pending_left": 0
+        },
+        "0.009": {
+          "generated": 20,
+          "pending_left": 0
+        },
+        "0.012": {
+          "generated": 20,
+          "pending_left": 0
+        },
+        "0.015": {
+          "generated": 20,
+          "pending_left": 0
+        },
+        "0.018": {
+          "generated": 20,
+          "pending_left": 0
+        },
+        "0.021": {
+          "generated": 20,
+          "pending_left": 0
+        },
+        "0.024": {
+          "generated": 20,
+          "pending_left": 0
+        },
+        "0.027": {
+          "generated": 20,
+          "pending_left": 0
+        },
+        "0.03": {
+          "generated": 12,
+          "pending_left": 8
+        }
+      },
+      "noisy_outputs": {
+        "0.003": {
+          "Given how remote many of the pueblos are, you won't be able to find a significant amount of nightlife without traveling to Albuquerque or Santa Fe.": {
+            "reply": "life without traveling to Albuquerque or Santa Fe. However, if you're looking for a night out, you'll find plenty of bars and clubs in the cities. The bars",
+            "detected_lang": "English"
+          },
+          "For instance, children who identify with a racial minority that is stereotyped as not doing well in school tend to not do well in school once they learn about the stereotype associated with their race.": {
+            "reply": "(Steele, 1997) This is because they internalize the stereotype and it becomes a self",
+            "detected_lang": "English"
+          },
+          "It's compacted snow with crevasses filled in and marked by flags. It can only be traveled by specialized tractors, hauling sleds with fuel and supplies.": {
+            "reply": "fuel and supplies. The sleds are pulled by the tractors. The tractors are pulled by the sleds. The sleds are pulled",
+            "detected_lang": "English"
+          },
+          "They do this by emitting a tiny particle of light called a \"photon\".": {
+            "reply": "They do this by emitting a tiny particle of light called a \"photon\". This is the same process that is used in a laser. The light is then reflected off the object and back to the sensor",
+            "detected_lang": "English"
+          },
+          "Piquet Jr. was sacked after the 2009 Hungarian Grand Prix.": {
+            "reply": "9 Hungarian Grand Prix. He was replaced by Bruno Senna, the nephew of Ayrton Senna, who had previously driven for the team in 19",
+            "detected_lang": "English"
+          },
+          "Illegal spirits can contain various dangerous impurities including methanol, which can cause blindness or death even in small doses.": {
+            "reply": ". The methanol content is often increased during the redistillation process. The methanol content of illegally distilled spirits is often much higher than that",
+            "detected_lang": "English"
+          },
+          "Pittman suggested that conditions wouldn't improve until sometime next week.": {
+            "reply": "wouldn't improve until sometime next week. \"I think it's going to be a while before we get back to normal,\" he said. \"I think it's",
+            "detected_lang": "English"
+          },
+          "This includes waiting in line, as drug-sniffing dogs could be used at any time without notice.": {
+            "reply": "",
+            "detected_lang": "EMPTY"
+          },
+          "The station maintained its attitude, despite the loss of a gyroscope earlier in the space station mission, until the end of the spacewalk.": {
+            "reply": "walk. The station was then maneuvered to a new attitude, with the gyroscopes operating in a backup mode. The station was",
+            "detected_lang": "English"
+          },
+          "Avalanches are not an abnormality; steep slopes can hold only so much slow, and the excess volumes will come down as avalanches.": {
+            "reply": "Avalanches are a natural process that is part of the life cycle of a mountain. Avalanches are a natural process",
+            "detected_lang": "English"
+          },
+          "Families with small children may need more preparations, but a day outdoors is easily possible even with babies and pre-school children.": {
+            "reply": "and pre-school children. The key is to plan ahead and to be prepared for the unexpected. Here are some tips to help you enjoy a day outdoors",
+            "detected_lang": "English"
+          },
+          "To finish, Turkish dance group Fire of Anatolia performed the show \"Troy\".": {
+            "reply": ", Turkish dance group Fire of Anatolia performed the show \"Troy\". The show was choreographed by the group's founder and director, Mehmet Aktug. The show was performed in the ancient city",
+            "detected_lang": "English"
+          },
+          "Surgeons had knowledge of various sedatives including morphine from extracts of poppy seeds and scopolamine from herbane seeds.": {
+            "reply": "scopolamine from herbane seeds. The first use of ether anesthesia was in 1846. The first use of chloroform was in 184",
+            "detected_lang": "English"
+          },
+          "Each of these nomadic rampages or marches lasts for approximately 17 days.": {
+            "reply": "of these nomadic rampages or marches lasts for approximately 17 days. The first 10 days are spent in the desert, and the last 7 days are spent in the mountains. The",
+            "detected_lang": "English"
+          },
+          "The Indus Valley Civilization was a Bronze Age civilisation in the northwest Indian subcontinent encompassing most of modern-day Pakistan and some regions in northwest India and northeast Afghanistan.": {
+            "reply": "The civilisation, which blossomed around 3300 BCE, is one of the world's earliest civilisations, along",
+            "detected_lang": "English"
+          },
+          "While understanding one’s history does not assume understanding of culture, it does at least help people gain a sense of where they fall within the history of the organization.": {
+            "reply": ". The history of the organization is a part of the culture. It is important to understand the history of the organization, as it",
+            "detected_lang": "English"
+          },
+          "Protons have a positive electric charge while neutrons have no charge. The electrons have a negative electric charge.": {
+            "reply": "Protons have a positive electric charge while neutrons have no charge. The electrons have a negative electric charge. The number of protons in the nucleus of an atom is equal to the number of electrons surrounding the nucleus. The number of protons",
+            "detected_lang": "English"
+          },
+          "The New Zealand police had trouble using their speed radar guns to see how fast Mr Reid was going because of how low Black Beauty is, and the only time the police managed to clock Mr Reid was when he slowed down to 160km/h.": {
+            "reply": "km/h. The police were not able to clock Mr Reid when he was going 200km/h because the radar guns could not",
+            "detected_lang": "English"
+          },
+          "Things did not go well for the Italians in North Africa almost from the start. Within a week of Italy's declaration of war on June 10, 1940, the British 11th Hussars had seized Fort Capuzzo in Libya.": {
+            "reply": "This was followed by an Italian defeat at Sidi Barrani on December 10. The British Commonwealth forces went on to",
+            "detected_lang": "English"
+          },
+          "These agents are responsible for providing government and judicial services under Article 247 of the Pakistani Constitution.": {
+            "reply": "These agents are responsible for providing government and judicial services under Article 247 of the Pakistani Constitution. The Chief Justice of Pakistan is the head of the Supreme Court, and the Chief Justice of the Lahore High Court is the head",
+            "detected_lang": "English"
+          }
+        },
+        "0.006": {
+          "Given how remote many of the pueblos are, you won't be able to find a significant amount of nightlife without traveling to Albuquerque or Santa Fe.": {
+            "reply": "life without traveling to Albuquerque or Santa Fe. However, there are a few bars and restaurants in the pueblos that are worth checking out.\n- The Inn at Taos Pueblo",
+            "detected_lang": "English"
+          },
+          "For instance, children who identify with a racial minority that is stereotyped as not doing well in school tend to not do well in school once they learn about the stereotype associated with their race.": {
+            "reply": "This is because they internalize the stereotype and believe that they are not as smart as their peers. This is called stere",
+            "detected_lang": "English"
+          },
+          "It's compacted snow with crevasses filled in and marked by flags. It can only be traveled by specialized tractors, hauling sleds with fuel and supplies.": {
+            "reply": "fuel and supplies. The route is marked by flags and the snow is compacted by the tractors. The route is 100 miles",
+            "detected_lang": "English"
+          },
+          "They do this by emitting a tiny particle of light called a \"photon\".": {
+            "reply": "They do this by emitting a tiny particle of light called a \"photon\". This is the same process that happens when you turn on a light switch. The light bulb emits a photon of light, which",
+            "detected_lang": "English"
+          },
+          "Piquet Jr. was sacked after the 2009 Hungarian Grand Prix.": {
+            "reply": "9 Hungarian Grand Prix. He was replaced by Bruno Senna, the nephew of Ayrton Senna, who had been a test driver for the team since",
+            "detected_lang": "English"
+          },
+          "Illegal spirits can contain various dangerous impurities including methanol, which can cause blindness or death even in small doses.": {
+            "reply": ". (See also: methanol poisoning.) The concentration of ethanol in such liquors may not match the declared level because production standards are",
+            "detected_lang": "English"
+          },
+          "Pittman suggested that conditions wouldn't improve until sometime next week.": {
+            "reply": "wouldn't improve until sometime next week. \"We're going to have to wait for the next storm system to come through,\" he said. \"It's going to",
+            "detected_lang": "English"
+          },
+          "This includes waiting in line, as drug-sniffing dogs could be used at any time without notice.": {
+            "reply": "the\nThe bill also allows for the use of drug-sniffing dogs at any time, without notice, and without",
+            "detected_lang": "English"
+          },
+          "The station maintained its attitude, despite the loss of a gyroscope earlier in the space station mission, until the end of the spacewalk.": {
+            "reply": "walk. The station was then maneuvered to a new attitude, with the solar arrays pointed toward the sun. The station was then maneuver",
+            "detected_lang": "English"
+          },
+          "Avalanches are not an abnormality; steep slopes can hold only so much slow, and the excess volumes will come down as avalanches.": {
+            "reply": "The avalanche problem is not a matter of whether or not there will be avalanches, but rather of how many,",
+            "detected_lang": "English"
+          },
+          "Families with small children may need more preparations, but a day outdoors is easily possible even with babies and pre-school children.": {
+            "reply": "and pre-school children. The key is to plan ahead and to be prepared. Here are some tips for a successful day out with children.\n- Plan",
+            "detected_lang": "English"
+          },
+          "To finish, Turkish dance group Fire of Anatolia performed the show \"Troy\".": {
+            "reply": ", Turkish dance group Fire of Anatolia performed the show \"Troy\". The show was a huge success and was performed in many countries. The show was also performed in the United States, Canada,",
+            "detected_lang": "English"
+          },
+          "Surgeons had knowledge of various sedatives including morphine from extracts of poppy seeds and scopolamine from herbane seeds.": {
+            "reply": "scopolamine from herbane seeds. The latter was used to induce sleep and to reduce pain. The former was used to relieve pain. The use of opium",
+            "detected_lang": "English"
+          },
+          "Each of these nomadic rampages or marches lasts for approximately 17 days.": {
+            "reply": "of these nomadic rampages or marches lasts for approximately 17 days. The first 10 days are spent traveling, and the last 7 days are spent in the target area. The nom",
+            "detected_lang": "English"
+          },
+          "The Indus Valley Civilization was a Bronze Age civilisation in the northwest Indian subcontinent encompassing most of modern-day Pakistan and some regions in northwest India and northeast Afghanistan.": {
+            "reply": "The civilisation, which blossomed in the Indus River basin from c. 3300 BCE to 13",
+            "detected_lang": "English"
+          },
+          "While understanding one’s history does not assume understanding of culture, it does at least help people gain a sense of where they fall within the history of the organization.": {
+            "reply": ". It is important to understand that the history of an organization is not just a collection of events, but a collection of events that",
+            "detected_lang": "English"
+          },
+          "Protons have a positive electric charge while neutrons have no charge. The electrons have a negative electric charge.": {
+            "reply": "Protons have a positive electric charge while neutrons have no charge. The electrons have a negative electric charge. The number of protons in the nucleus of an atom is called the atomic number of that element, which determines the chemical properties of",
+            "detected_lang": "English"
+          },
+          "The New Zealand police had trouble using their speed radar guns to see how fast Mr Reid was going because of how low Black Beauty is, and the only time the police managed to clock Mr Reid was when he slowed down to 160km/h.": {
+            "reply": "km/h. The police were unable to clock Mr Reid at 180km/h because the radar gun was unable to see him.",
+            "detected_lang": "English"
+          },
+          "Things did not go well for the Italians in North Africa almost from the start. Within a week of Italy's declaration of war on June 10, 1940, the British 11th Hussars had seized Fort Capuzzo in Libya.": {
+            "reply": "The British captured the port of Bardia in Libya on January 3, 1941, and Tobruk on",
+            "detected_lang": "English"
+          },
+          "These agents are responsible for providing government and judicial services under Article 247 of the Pakistani Constitution.": {
+            "reply": "These agents are responsible for providing government and judicial services under Article 247 of the Pakistani Constitution. The agents are appointed by the provincial governments and are responsible for providing services such as registering births, deaths, marriages, and divor",
+            "detected_lang": "English"
+          }
+        },
+        "0.009": {
+          "Given how remote many of the pueblos are, you won't be able to find a significant amount of nightlife without traveling to Albuquerque or Santa Fe.": {
+            "reply": "life without traveling to Albuquerque or Santa Fe. However, there are a few places to go for a drink or two. The most popular bar in the area is the Old",
+            "detected_lang": "English"
+          },
+          "For instance, children who identify with a racial minority that is stereotyped as not doing well in school tend to not do well in school once they learn about the stereotype associated with their race.": {
+            "reply": "(1) The stereotype is internalized by the child. (2) The child then acts in accordance with the stere",
+            "detected_lang": "English"
+          },
+          "It's compacted snow with crevasses filled in and marked by flags. It can only be traveled by specialized tractors, hauling sleds with fuel and supplies.": {
+            "reply": "fuel and supplies. The sleds are pulled by dogs. The sleds are 10 feet wide and 12 feet long. The",
+            "detected_lang": "English"
+          },
+          "They do this by emitting a tiny particle of light called a \"photon\".": {
+            "reply": "They do this by emitting a tiny particle of light called a \"photon\". This is the same process that happens when you turn on a light switch. The light bulb emits photons, which are then detected",
+            "detected_lang": "English"
+          },
+          "Piquet Jr. was sacked after the 2009 Hungarian Grand Prix.": {
+            "reply": "9 Hungarian Grand Prix. He was replaced by Bruno Senna, who was in turn replaced by Pedro de la Rosa for the 2010 season",
+            "detected_lang": "English"
+          },
+          "Illegal spirits can contain various dangerous impurities including methanol, which can cause blindness or death even in small doses.": {
+            "reply": ". (See also: methanol poisoning.) The concentration of ethanol in distilled spirits varies by type:\n- Vodka: 37",
+            "detected_lang": "English"
+          },
+          "Pittman suggested that conditions wouldn't improve until sometime next week.": {
+            "reply": "wouldn't improve until sometime next week. He said that the city's water supply was still contaminated with E. coli bacteria, but that the city was working to fix",
+            "detected_lang": "English"
+          },
+          "This includes waiting in line, as drug-sniffing dogs could be used at any time without notice.": {
+            "reply": "The dogs are trained to detect the smell of drugs, not the drugs themselves. The dogs are trained to detect the smell of",
+            "detected_lang": "English"
+          },
+          "The station maintained its attitude, despite the loss of a gyroscope earlier in the space station mission, until the end of the spacewalk.": {
+            "reply": "walk. The station's attitude was maintained by the use of the station's reaction control system (RCS) and the station's attitude",
+            "detected_lang": "English"
+          },
+          "Avalanches are not an abnormality; steep slopes can hold only so much slow, and the excess volumes will come down as avalanches.": {
+            "reply": "The avalanche season is a time of the year when the snowpack is most likely to fail. The avalanche season is",
+            "detected_lang": "English"
+          },
+          "Families with small children may need more preparations, but a day outdoors is easily possible even with babies and pre-school children.": {
+            "reply": "and pre-school children. The key is to plan ahead and be prepared for the unexpected. Here are some tips to help you get started.\n- Plan",
+            "detected_lang": "English"
+          },
+          "To finish, Turkish dance group Fire of Anatolia performed the show \"Troy\".": {
+            "reply": ", Turkish dance group Fire of Anatolia performed the show \"Troy\". The show was a tribute to the 100th anniversary of the Republic of Turkey. The show was choreographed by",
+            "detected_lang": "English"
+          },
+          "Surgeons had knowledge of various sedatives including morphine from extracts of poppy seeds and scopolamine from herbane seeds.": {
+            "reply": "scopolamine from herbane seeds. The latter was used in obstetrics to produce a state of lethargy, and was also used as a hypnotic.",
+            "detected_lang": "English"
+          },
+          "Each of these nomadic rampages or marches lasts for approximately 17 days.": {
+            "reply": "of these nomadic rampages or marches lasts for approximately 17 days. The first 10 days are spent in the desert, where the nomads live in tents and tents. The last",
+            "detected_lang": "English"
+          },
+          "The Indus Valley Civilization was a Bronze Age civilisation in the northwest Indian subcontinent encompassing most of modern-day Pakistan and some regions in northwest India and northeast Afghanistan.": {
+            "reply": "The civilisation flourished in the basins of the Indus River, to which it owes its name, and the Ghag",
+            "detected_lang": "English"
+          },
+          "While understanding one’s history does not assume understanding of culture, it does at least help people gain a sense of where they fall within the history of the organization.": {
+            "reply": ". the history of the organization is a good way to understand the culture of the organization. The history of the organization is a good",
+            "detected_lang": "English"
+          },
+          "Protons have a positive electric charge while neutrons have no charge. The electrons have a negative electric charge.": {
+            "reply": "Protons have a positive electric charge while neutrons have no charge. The electrons have a negative electric charge. The electric charge of a proton is equal in strength to the electric charge of an electron, but opposite in sign. The electric",
+            "detected_lang": "English"
+          },
+          "The New Zealand police had trouble using their speed radar guns to see how fast Mr Reid was going because of how low Black Beauty is, and the only time the police managed to clock Mr Reid was when he slowed down to 160km/h.": {
+            "reply": "km/h. The police were unable to clock him at 180km/h because he was going too fast for the radar gun to",
+            "detected_lang": "English"
+          },
+          "Things did not go well for the Italians in North Africa almost from the start. Within a week of Italy's declaration of war on June 10, 1940, the British 11th Hussars had seized Fort Capuzzo in Libya.": {
+            "reply": "The Italians were driven out of the fort in a day, and the British cavalrymen were in the middle of the desert by",
+            "detected_lang": "English"
+          },
+          "These agents are responsible for providing government and judicial services under Article 247 of the Pakistani Constitution.": {
+            "reply": "These agents are responsible for providing government and judicial services under Article 247 of the Pakistani Constitution. The Chief Justice of the Supreme Court is the head of the judiciary. The Chief Justice is appointed by the President of Pakistan",
+            "detected_lang": "English"
+          }
+        },
+        "0.012": {
+          "Given how remote many of the pueblos are, you won't be able to find a significant amount of nightlife without traveling to Albuquerque or Santa Fe.": {
+            "reply": "life without traveling to Albuquerque or Santa Fe. But if you're looking for a more intimate experience, you can always book a private tour of the pueblo with a local guide",
+            "detected_lang": "English"
+          },
+          "For instance, children who identify with a racial minority that is stereotyped as not doing well in school tend to not do well in school once they learn about the stereotype associated with their race.": {
+            "reply": "(Steele, 2004). This is a problem that is not unique to the United States, but",
+            "detected_lang": "English"
+          },
+          "It's compacted snow with crevasses filled in and marked by flags. It can only be traveled by specialized tractors, hauling sleds with fuel and supplies.": {
+            "reply": "fuel and supplies. the snow is compacted and crevassed, filled with and marked by flags. It can only be traveled by specialized tract",
+            "detected_lang": "English"
+          },
+          "They do this by emitting a tiny particle of light called a \"photon\".": {
+            "reply": "They do this by emitting a tiny particle of light called a \"photon\". This is a particle of light that is smaller than an electron. The photon is the smallest particle of light that can be emitted",
+            "detected_lang": "English"
+          },
+          "Piquet Jr. was sacked after the 2009 Hungarian Grand Prix.": {
+            "reply": "9 Hungarian Grand Prix. He was replaced by the 2010 driver, Sébastien Buemi. He was replaced by the 201",
+            "detected_lang": "English"
+          },
+          "Illegal spirits can contain various dangerous impurities including methanol, which can cause blindness or death even in small doses.": {
+            "reply": ". Methanol is a common ingredient in many household products, including window cleaners, furniture polish, and windshield cleaners",
+            "detected_lang": "English"
+          },
+          "Pittman suggested that conditions wouldn't improve until sometime next week.": {
+            "reply": "wouldn't improve until sometime next week. and that the 1990s, the 1990s, the 1990s",
+            "detected_lang": "English"
+          },
+          "This includes waiting in line, as drug-sniffing dogs could be used at any time without notice.": {
+            "reply": "The dog is not a weapon of war, but a tool to be used in the fight against drugs. The dog is not",
+            "detected_lang": "English"
+          },
+          "The station maintained its attitude, despite the loss of a gyroscope earlier in the space station mission, until the end of the spacewalk.": {
+            "reply": "walk. The station was also able to maintain its attitude, respect to the spacewalk. The station was also able to maintain its attitude",
+            "detected_lang": "English"
+          },
+          "Avalanches are not an abnormality; steep slopes can hold only so much slow, and the excess volumes will come down as avalanches.": {
+            "reply": "Avalanches are not a problem, but they can be a problem. Avalanches are not an abnormality; steep slopes",
+            "detected_lang": "English"
+          },
+          "Families with small children may need more preparations, but a day outdoors is easily possible even with babies and pre-school children.": {
+            "reply": "and pre-school children. The key is to plan ahead and to be flexible. If you are going to a park, you may need to bring a",
+            "detected_lang": "English"
+          },
+          "To finish, Turkish dance group Fire of Anatolia performed the show \"Troy\".": {
+            "reply": ", Turkish dance group Fire of Anatolia performed the show \"Troy\". The show was a part of the 2009-2010 \"Troy\" project, which included",
+            "detected_lang": "English"
+          },
+          "Surgeons had knowledge of various sedatives including morphine from extracts of poppy seeds and scopolamine from herbane seeds.": {
+            "reply": "scopolamine from herbane seeds. The latter was used in the 1930s and 1940s to treat pain in childbirth",
+            "detected_lang": "English"
+          },
+          "Each of these nomadic rampages or marches lasts for approximately 17 days.": {
+            "reply": "of these nomadic rampages or marches lasts for approximately 17 days. and is followed by a period of rest and recuperation of the same duration. The nomadic rampage is followed by a",
+            "detected_lang": "English"
+          },
+          "The Indus Valley Civilization was a Bronze Age civilisation in the northwest Indian subcontinent encompassing most of modern-day Pakistan and some regions in northwest India and northeast Afghanistan.": {
+            "reply": "The civilisation, which flourished from about 3300 BC to 1300 BC, was the",
+            "detected_lang": "English"
+          },
+          "While understanding one’s history does not assume understanding of culture, it does at least help people gain a sense of where they fall within the history of the organization.": {
+            "reply": ". It is also a good way to understand the history of the organization and the people who have been a part of it. It",
+            "detected_lang": "English"
+          },
+          "Protons have a positive electric charge while neutrons have no charge. The electrons have a negative electric charge.": {
+            "reply": "Protons have a positive electric charge while neutrons have no charge. The electrons have a negative electric charge. The protons and electrons are attracted to each other. The protons and electrons are attracted to each other. The protons and electrons are",
+            "detected_lang": "English"
+          },
+          "The New Zealand police had trouble using their speed radar guns to see how fast Mr Reid was going because of how low Black Beauty is, and the only time the police managed to clock Mr Reid was when he slowed down to 160km/h.": {
+            "reply": "km/h. The police were able to clock Mr Reid at 160km/h. The police were able to clock Mr Reid at",
+            "detected_lang": "English"
+          },
+          "Things did not go well for the Italians in North Africa almost from the start. Within a week of Italy's declaration of war on June 10, 1940, the British 11th Hussars had seized Fort Capuzzo in Libya.": {
+            "reply": "The Italians had been in the process of fortifying the place, but the British had been informed of the Italian plans by a",
+            "detected_lang": "English"
+          },
+          "These agents are responsible for providing government and judicial services under Article 247 of the Pakistani Constitution.": {
+            "reply": "These agents are responsible for providing government and judicial services under Article 247 of the Pakistani Constitution. The Chief Justice of Pakistan is the head of the judiciary and judicial branch of government, and is appointed by the President of",
+            "detected_lang": "English"
+          }
+        },
+        "0.015": {
+          "Given how remote many of the pueblos are, you won't be able to find a significant amount of nightlife without traveling to Albuquerque or Santa Fe.": {
+            "reply": "life without traveling to Albuquerque or Santa Fe.. You won't be able to find a significant amount of nightlife without traveling to Albuquerque or Santa Fe.",
+            "detected_lang": "English"
+          },
+          "For instance, children who identify with a racial minority that is stereotyped as not doing well in school tend to not do well in school once they learn about the stereotype associated with their race.": {
+            "reply": "",
+            "detected_lang": "EMPTY"
+          },
+          "It's compacted snow with crevasses filled in and marked by flags. It can only be traveled by specialized tractors, hauling sleds with fuel and supplies.": {
+            "reply": "fuel and supplies. It can only be traveled by specialized tractors, and hauling sleds with fuel and supplies. It can only be traveled",
+            "detected_lang": "English"
+          },
+          "They do this by emitting a tiny particle of light called a \"photon\".": {
+            "reply": "They do this by emitting a tiny particle of light called a \"photon\". This is a very small amount of light, and is so small that it is invisible to the naked eye. The light is",
+            "detected_lang": "English"
+          },
+          "Piquet Jr. was sacked after the 2009 Hungarian Grand Prix.": {
+            "reply": "9 Hungarian Grand Prix. The 2009 Hungarian Grand Prix 2009 Hungarian Grand Prix 2009 Hungarian Grand Prix",
+            "detected_lang": "English"
+          },
+          "Illegal spirits can contain various dangerous impurities including methanol, which can cause blindness or death even in small doses.": {
+            "reply": ". The most dangerous of all is the most dangerous of all, the most dangerous of all, the most dangerous of all, the",
+            "detected_lang": "English"
+          },
+          "Pittman suggested that conditions wouldn't improve until sometime next week.": {
+            "reply": "wouldn't improve until sometime next week. and next. and that the only way to improve conditions is to improve conditions, and that the only way to improve conditions is",
+            "detected_lang": "English"
+          },
+          "This includes waiting in line, as drug-sniffing dogs could be used at any time without notice.": {
+            "reply": "thee.. The drug-sniffing dogs could be used at any time without notice. The drug-sniff",
+            "detected_lang": "English"
+          },
+          "The station maintained its attitude, despite the loss of a gyroscope earlier in the space station mission, until the end of the spacewalk.": {
+            "reply": "walk. The station of the spacewalk, the station of the spacewalk, the station of the spacewalk, the station of the",
+            "detected_lang": "English"
+          },
+          "Avalanches are not an abnormality; steep slopes can hold only so much slow, and the excess volumes will come down as avalanches.": {
+            "reply": "the avalanches are not an avalanche, they are not an avalanche, they are not an avalanche, they",
+            "detected_lang": "English"
+          },
+          "Families with small children may need more preparations, but a day outdoors is easily possible even with babies and pre-school children.": {
+            "reply": "and pre-school children. The 1990s, the 1990s, the 1990s, the",
+            "detected_lang": "English"
+          },
+          "To finish, Turkish dance group Fire of Anatolia performed the show \"Troy\".": {
+            "reply": ", Turkish dance group Fire of Anatolia performed the show \"Troy\". The show was a part of the 2010 Istanbul Pride festival, which was held in Istanbul, Turkey. The",
+            "detected_lang": "English"
+          },
+          "Surgeons had knowledge of various sedatives including morphine from extracts of poppy seeds and scopolamine from herbane seeds.": {
+            "reply": "scopolamine from herbane seeds. 1999, the 1999, the 1999, the 199",
+            "detected_lang": "English"
+          },
+          "Each of these nomadic rampages or marches lasts for approximately 17 days.": {
+            "reply": "of these nomadic rampages or marches lasts for approximately 17 days. 100000000000000000000000",
+            "detected_lang": "English"
+          },
+          "The Indus Valley Civilization was a Bronze Age civilisation in the northwest Indian subcontinent encompassing most of modern-day Pakistan and some regions in northwest India and northeast Afghanistan.": {
+            "reply": "The Indus Valley Civilization was a Bronze Age civilization in the northwest Indian subcontinent encompassing most of modern-day Pakistan and some",
+            "detected_lang": "English"
+          },
+          "While understanding one’s history does not assume understanding of culture, it does at least help people gain a sense of where they fall within the history of the organization.": {
+            "reply": ". The history of the organization. is the history of the organization. The history of the organization is the history of the organization.",
+            "detected_lang": "English"
+          },
+          "Protons have a positive electric charge while neutrons have no charge. The electrons have a negative electric charge.": {
+            "reply": "Protons have a positive electric charge while neutrons have no charge. The electrons have a negative electric charge. The protons have a positive electric charge while the neutrons have no electric charge. The protons have a positive electric charge while the neutrons",
+            "detected_lang": "English"
+          },
+          "The New Zealand police had trouble using their speed radar guns to see how fast Mr Reid was going because of how low Black Beauty is, and the only time the police managed to clock Mr Reid was when he slowed down to 160km/h.": {
+            "reply": "km/h. The police had trouble using their speed radar guns to see how fast Mr Reid was going because of how low Black Beauty is,",
+            "detected_lang": "English"
+          },
+          "Things did not go well for the Italians in North Africa almost from the start. Within a week of Italy's declaration of war on June 10, 1940, the British 11th Hussars had seized Fort Capuzzo in Libya.": {
+            "reply": "The British 11th Hussars had seized Fort Capuzzo in Libya. The British 11th Hussars",
+            "detected_lang": "English"
+          },
+          "These agents are responsible for providing government and judicial services under Article 247 of the Pakistani Constitution.": {
+            "reply": "These agents are responsible for providing government and judicial services under Article 247 of the Pakistani Constitution.. The government of the United States is responsible for providing government and judicial services under Article 247 of the Pakistani Constitution",
+            "detected_lang": "English"
+          }
+        },
+        "0.018": {
+          "Given how remote many of the pueblos are, you won't be able to find a significant amount of nightlife without traveling to Albuquerque or Santa Fe.": {
+            "reply": "life without traveling to Albuquerque or Santa Fe., to be able to find a significant amount of nightlife with traveling to Albuquerque or Santa Fe. With traveling to Albuquerque or",
+            "detected_lang": "English"
+          },
+          "For instance, children who identify with a racial minority that is stereotyped as not doing well in school tend to not do well in school once they learn about the stereotype associated with their race.": {
+            "reply": "not do well in school tend to not do well in school tend to not do well in school tend to not do well in",
+            "detected_lang": "English"
+          },
+          "It's compacted snow with crevasses filled in and marked by flags. It can only be traveled by specialized tractors, hauling sleds with fuel and supplies.": {
+            "reply": "fuel and supplies.. It's a long time to be seen as a long time to see as a long time to be seen as a long",
+            "detected_lang": "English"
+          },
+          "They do this by emitting a tiny particle of light called a \"photon\".": {
+            "reply": "They do this by emitting a tiny particle of light called a \"photon\"..\n' the 's ' ' ' 's ' ' ' ' ' ' ' ' ' ' ' ' ' '",
+            "detected_lang": "English"
+          },
+          "Piquet Jr. was sacked after the 2009 Hungarian Grand Prix.": {
+            "reply": "9 Hungarian Grand Prix. 2009 Grand Prix. 2009 Grand Prix. 2009 Grand Prix.",
+            "detected_lang": "French"
+          },
+          "Illegal spirits can contain various dangerous impurities including methanol, which can cause blindness or death even in small doses.": {
+            "reply": ". the in small quantities.",
+            "detected_lang": "English"
+          },
+          "Pittman suggested that conditions wouldn't improve until sometime next week.": {
+            "reply": "wouldn't improve until sometime next week. The 27-year-old, who was in the 1980, who was in the 198",
+            "detected_lang": "English"
+          },
+          "This includes waiting in line, as drug-sniffing dogs could be used at any time without notice.": {
+            "reply": "to be used at any time without notice. The same is true as to any time without notice.., as to any",
+            "detected_lang": "English"
+          },
+          "The station maintained its attitude, despite the loss of a gyroscope earlier in the space station mission, until the end of the spacewalk.": {
+            "reply": "walk.\n. The end of the spacewalk. the end of the spacewalk. the end of the spacewalk. the end",
+            "detected_lang": "English"
+          },
+          "Avalanches are not an abnormality; steep slopes can hold only so much slow, and the excess volumes will come down as avalanches.": {
+            "reply": "A. a..,. a.. a. a. a. a. a. a. a. a",
+            "detected_lang": "unknown"
+          },
+          "Families with small children may need more preparations, but a day outdoors is easily possible even with babies and pre-school children.": {
+            "reply": "and pre-school children.1. The pre-school children may be a day out.. well. a day out. the pre-school children may be",
+            "detected_lang": "English"
+          },
+          "To finish, Turkish dance group Fire of Anatolia performed the show \"Troy\".": {
+            "reply": ", Turkish dance group Fire of Anatolia performed the show \"Troy\". The show was a success. The show was a success. The show was a success... \"Troy\" was",
+            "detected_lang": "English"
+          },
+          "Surgeons had knowledge of various sedatives including morphine from extracts of poppy seeds and scopolamine from herbane seeds.": {
+            "reply": "scopolamine from herbane seeds. Surgeons had knowledge of various seds and scrobes.. Surgeons had knowledge of popy seeds and scro",
+            "detected_lang": "English"
+          },
+          "Each of these nomadic rampages or marches lasts for approximately 17 days.": {
+            "reply": "of these nomadic rampages or marches lasts for approximately 17 days. The  of the 1980's 1980's 19's 1980",
+            "detected_lang": "English"
+          },
+          "The Indus Valley Civilization was a Bronze Age civilisation in the northwest Indian subcontinent encompassing most of modern-day Pakistan and some regions in northwest India and northeast Afghanistan.": {
+            "reply": "The Indus Valley Civilization was a Bronze Age in the northwest Indian subcontinent most of modern-day France and northeast France.",
+            "detected_lang": "English"
+          },
+          "While understanding one’s history does not assume understanding of culture, it does at least help people gain a sense of where they fall within the history of the organization.": {
+            "reply": ".of the history of the organization, it does at the history of the organization,. it at the history of the organization,",
+            "detected_lang": "English"
+          },
+          "Protons have a positive electric charge while neutrons have no charge. The electrons have a negative electric charge.": {
+            "reply": "Protons have a positive electric charge while neutrons have no charge. The electrons have a negative electric charge. while the electrons have a negative electric charge. The electrons have a positive electric charge. while the electrons have a negative electric charge",
+            "detected_lang": "English"
+          },
+          "The New Zealand police had trouble using their speed radar guns to see how fast Mr Reid was going because of how low Black Beauty is, and the only time the police managed to clock Mr Reid was when he slowed down to 160km/h.": {
+            "reply": "km/h. the police and the police and the police and the police and the police and the police and the police and the police and the",
+            "detected_lang": "English"
+          },
+          "Things did not go well for the Italians in North Africa almost from the start. Within a week of Italy's declaration of war on June 10, 1940, the British 11th Hussars had seized Fort Capuzzo in Libya.": {
+            "reply": "194z the 1940 the the British 1 1940 the  1",
+            "detected_lang": "Luxembourgish"
+          },
+          "These agents are responsible for providing government and judicial services under Article 247 of the Pakistani Constitution.": {
+            "reply": "These agents are responsible for providing government and judicial services under Article 247 of the Pakistani Constitution. 24th, 24th 24th 24th 24th 24th",
+            "detected_lang": "English"
+          }
+        },
+        "0.021": {
+          "Given how remote many of the pueblos are, you won't be able to find a significant amount of nightlife without traveling to Albuquerque or Santa Fe.": {
+            "reply": "life without traveling to Albuquerque or Santa Fe.,,,, 10000,, 10000,, 100,",
+            "detected_lang": "English"
+          },
+          "For instance, children who identify with a racial minority that is stereotyped as not doing well in school tend to not do well in school once they learn about the stereotype associated with their race.": {
+            "reply": "in schoolevole in school they in school of in school they in school of in school in school in school in school in",
+            "detected_lang": "English"
+          },
+          "It's compacted snow with crevasses filled in and marked by flags. It can only be traveled by specialized tractors, hauling sleds with fuel and supplies.": {
+            "reply": "fuel and supplies. with previes with.ed.. with previsite with previs with previs with previs with previs",
+            "detected_lang": "English"
+          },
+          "They do this by emitting a tiny particle of light called a \"photon\".": {
+            "reply": "They do this by emitting a tiny particle of light called a \"photon\". The pi. The pi. pi.. pi.. a tiny particle of pi. pi. a tiny particle of pi",
+            "detected_lang": "English"
+          },
+          "Piquet Jr. was sacked after the 2009 Hungarian Grand Prix.": {
+            "reply": "9 Hungarian Grand Prix.\n\n \n\nPique\n'\n\nPique\n' s\n\n\nPique\n' of s",
+            "detected_lang": "English"
+          },
+          "Illegal spirits can contain various dangerous impurities including methanol, which can cause blindness or death even in small doses.": {
+            "reply": ".\n\n in small in small doses in small in small in small in small in small in small in small in small in small",
+            "detected_lang": "English"
+          },
+          "Pittman suggested that conditions wouldn't improve until sometime next week.": {
+            "reply": "wouldn't improve until sometime next week.'t., the\nn't, the day, the, the day, the day, the day he the day,",
+            "detected_lang": "English"
+          },
+          "This includes waiting in line, as drug-sniffing dogs could be used at any time without notice.": {
+            "reply": "in line as in line as in line as in line as in line as in line as in line as in line as in",
+            "detected_lang": "unknown"
+          },
+          "The station maintained its attitude, despite the loss of a gyroscope earlier in the space station mission, until the end of the spacewalk.": {
+            "reply": "walk. the. The space station. the of the space station. the space station. the space station.. the space station.",
+            "detected_lang": "English"
+          },
+          "Avalanches are not an abnormality; steep slopes can hold only so much slow, and the excess volumes will come down as avalanches.": {
+            "reply": "A lot of a lot of a lot of a lot of a lot of a lot of a lot of a lot of a",
+            "detected_lang": "English"
+          },
+          "Families with small children may need more preparations, but a day outdoors is easily possible even with babies and pre-school children.": {
+            "reply": "and pre-school children.\ner of a day be it a day\n. a day a day a day a day a day a day a day",
+            "detected_lang": "English"
+          },
+          "To finish, Turkish dance group Fire of Anatolia performed the show \"Troy\".": {
+            "reply": ", Turkish dance group Fire of Anatolia performed the show \"Troy\".\" \" \"Troy\"\" \" \" the show \"Troy\" \" \"Troy\" \" the show \"t",
+            "detected_lang": "English"
+          },
+          "Surgeons had knowledge of various sedatives including morphine from extracts of poppy seeds and scopolamine from herbane seeds.": {
+            "reply": "scopolamine from herbane seeds. of sc sc sc sc sc sc sc sc sc sc sc sc sc sc sc sc sc sc sc sc sc sc sc sc",
+            "detected_lang": "unknown"
+          },
+          "Each of these nomadic rampages or marches lasts for approximately 17 days.": {
+            "reply": "of these nomadic rampages or marches lasts for approximately 17 days. 19 days of the 17 days of the 17 giorni di 17 giorni  17",
+            "detected_lang": "English"
+          },
+          "The Indus Valley Civilization was a Bronze Age civilisation in the northwest Indian subcontinent encompassing most of modern-day Pakistan and some regions in northwest India and northeast Afghanistan.": {
+            "reply": "in the northwest. in the east in the east in the east in the west in the east in the west in the east",
+            "detected_lang": "English"
+          },
+          "While understanding one’s history does not assume understanding of culture, it does at least help people gain a sense of where they fall within the history of the organization.": {
+            "reply": ". I do at the истории of the,’t I do at the organization. the history of the organization I’der I",
+            "detected_lang": "English"
+          },
+          "Protons have a positive electric charge while neutrons have no charge. The electrons have a negative electric charge.": {
+            "reply": "Protons have a positive electric charge while neutrons have no charge. The electrons have a negative electric charge. the negative electric charge the the negative electric charge the negative electric charge the negative electric charge the negative the the the negative electric charge",
+            "detected_lang": "English"
+          },
+          "The New Zealand police had trouble using their speed radar guns to see how fast Mr Reid was going because of how low Black Beauty is, and the only time the police managed to clock Mr Reid was when he slowed down to 160km/h.": {
+            "reply": "km/h. the police have to clock Mr. 0 19    19 s   19 s",
+            "detected_lang": "English"
+          },
+          "Things did not go well for the Italians in North Africa almost from the start. Within a week of Italy's declaration of war on June 10, 1940, the British 11th Hussars had seized Fort Capuzzo in Libya.": {
+            "reply": "the  1stth 1 1  10 1 th 1st 10",
+            "detected_lang": "unknown"
+          },
+          "These agents are responsible for providing government and judicial services under Article 247 of the Pakistani Constitution.": {
+            "reply": "These agents are responsible for providing government and judicial services under Article 247 of the Pakistani Constitution.. 247 of the 2. 24. 24th of the 24",
+            "detected_lang": "English"
+          }
+        },
+        "0.024": {
+          "Given how remote many of the pueblos are, you won't be able to find a significant amount of nightlife without traveling to Albuquerque or Santa Fe.": {
+            "reply": "life without traveling to Albuquerque or Santa Fe. der a\n a a chea out a chea de a a che a che a a che a che a a che",
+            "detected_lang": "Kabuverdianu"
+          },
+          "For instance, children who identify with a racial minority that is stereotyped as not doing well in school tend to not do well in school once they learn about the stereotype associated with their race.": {
+            "reply": "about the stere of the front of the front of the side of the front of the side of the face the side of the",
+            "detected_lang": "English"
+          },
+          "It's compacted snow with crevasses filled in and marked by flags. It can only be traveled by specialized tractors, hauling sleds with fuel and supplies.": {
+            "reply": "fuel and supplies.",
+            "detected_lang": "English"
+          },
+          "They do this by emitting a tiny particle of light called a \"photon\".": {
+            "reply": "They do this by emitting a tiny particle of light called a \"photon\". \" de que a phaon a pha pha pha pha ph pha ph pha pha ph",
+            "detected_lang": "English"
+          },
+          "Piquet Jr. was sacked after the 2009 Hungarian Grand Prix.": {
+            "reply": "9 Hungarian Grand Prix.  ed the left\ntam the 2 the 2\n the 2 the 2 hthe",
+            "detected_lang": "Luxembourgish"
+          },
+          "Illegal spirits can contain various dangerous impurities including methanol, which can cause blindness or death even in small doses.": {
+            "reply": "..\n in a strength in a strength in a strength in a in a strength in a strength in a strength in a strength",
+            "detected_lang": "English"
+          },
+          "Pittman suggested that conditions wouldn't improve until sometime next week.": {
+            "reply": "wouldn't improve until sometime next week.I was saying it'sen. of.. it wasen. with it.. it. it it it was it",
+            "detected_lang": "English"
+          },
+          "This includes waiting in line, as drug-sniffing dogs could be used at any time without notice.": {
+            "reply": "100\nn 100 d 1 1000 0 10 10",
+            "detected_lang": "unknown"
+          },
+          "The station maintained its attitude, despite the loss of a gyroscope earlier in the space station mission, until the end of the spacewalk.": {
+            "reply": "walk. the space of the space of the space of the space of the space of the space of space of the space of the space",
+            "detected_lang": "English"
+          },
+          "Avalanches are not an abnormality; steep slopes can hold only so much slow, and the excess volumes will come down as avalanches.": {
+            "reply": ",s????????? ??????????????",
+            "detected_lang": "unknown"
+          },
+          "Families with small children may need more preparations, but a day outdoors is easily possible even with babies and pre-school children.": {
+            "reply": "and pre-school children. a. fois à de,. 1 a few of a.. as well, a few a a few as a",
+            "detected_lang": "English"
+          },
+          "To finish, Turkish dance group Fire of Anatolia performed the show \"Troy\".": {
+            "reply": ", Turkish dance group Fire of Anatolia performed the show \"Troy\".t's Fire of the's Fire of Fire's Fire of Fire's's Fire of Fire's Fire of Fire's Fire's",
+            "detected_lang": "English"
+          },
+          "Surgeons had knowledge of various sedatives including morphine from extracts of poppy seeds and scopolamine from herbane seeds.": {
+            "reply": "scopolamine from herbane seeds. of the scotly, the scotch of the scents of the scences of scetters of the sc",
+            "detected_lang": "Luxembourgish"
+          },
+          "Each of these nomadic rampages or marches lasts for approximately 17 days.": {
+            "reply": "of these nomadic rampages or marches lasts for approximately 17 days.. the\n of the same's of same of the same of the of of the same of the same of the same of",
+            "detected_lang": "English"
+          },
+          "The Indus Valley Civilization was a Bronze Age civilisation in the northwest Indian subcontinent encompassing most of modern-day Pakistan and some regions in northwest India and northeast Afghanistan.": {
+            "reply": "birkant and some of the Indian and and of the Indian and the Indian and the Indian and the",
+            "detected_lang": "English"
+          },
+          "While understanding one’s history does not assume understanding of culture, it does at least help people gain a sense of where they fall within the history of the organization.": {
+            "reply": ". It is that the. in the sense that where in the sense of where. it in the that in the in in the",
+            "detected_lang": "English"
+          },
+          "Protons have a positive electric charge while neutrons have no charge. The electrons have a negative electric charge.": {
+            "reply": "Protons have a positive electric charge while neutrons have no charge. The electrons have a negative electric charge. negative charge.20 a positive charge a negative charge a negative charge a negative se a a negative charge a negative charge a",
+            "detected_lang": "English"
+          },
+          "The New Zealand police had trouble using their speed radar guns to see how fast Mr Reid was going because of how low Black Beauty is, and the only time the police managed to clock Mr Reid was when he slowed down to 160km/h.": {
+            "reply": "km/h.v.",
+            "detected_lang": "Maltese"
+          },
+          "Things did not go well for the Italians in North Africa almost from the start. Within a week of Italy's declaration of war on June 10, 1940, the British 11th Hussars had seized Fort Capuzzo in Libya.": {
+            "reply": "the  1 1 19    1   1   1",
+            "detected_lang": "English"
+          },
+          "These agents are responsible for providing government and judicial services under Article 247 of the Pakistani Constitution.": {
+            "reply": "These agents are responsible for providing government and judicial services under Article 247 of the Pakistani Constitution. 24 7e 2 2 2   2  2 2 2",
+            "detected_lang": "English"
+          }
+        },
+        "0.027": {
+          "Given how remote many of the pueblos are, you won't be able to find a significant amount of nightlife without traveling to Albuquerque or Santa Fe.": {
+            "reply": "life without traveling to Albuquerque or Santa Fe., . . ,'s., a.u, a.. a. at a a.. a",
+            "detected_lang": "English"
+          },
+          "For instance, children who identify with a racial minority that is stereotyped as not doing well in school tend to not do well in school once they learn about the stereotype associated with their race.": {
+            "reply": "1st..    1",
+            "detected_lang": "unknown"
+          },
+          "It's compacted snow with crevasses filled in and marked by flags. It can only be traveled by specialized tractors, hauling sleds with fuel and supplies.": {
+            "reply": "fuel and supplies.,s.,,' sạch, ''s, carv' s's carv' s'' s",
+            "detected_lang": "Maltese"
+          },
+          "They do this by emitting a tiny particle of light called a \"photon\".": {
+            "reply": "They do this by emitting a tiny particle of light called a \"photon\".? of theetet of of the of the of of the of the of the of the of the of of the of",
+            "detected_lang": "English"
+          },
+          "Piquet Jr. was sacked after the 2009 Hungarian Grand Prix.": {
+            "reply": "9 Hungarian Grand Prix. after the  80 the d '      d ' the d '  the the law d",
+            "detected_lang": "Luxembourgish"
+          },
+          "Illegal spirits can contain various dangerous impurities including methanol, which can cause blindness or death even in small doses.": {
+            "reply": ".. even in the in in in in in in in in in in in in in in in in in in in in in",
+            "detected_lang": "Fula"
+          },
+          "Pittman suggested that conditions wouldn't improve until sometime next week.": {
+            "reply": "wouldn't improve until sometime next week.?ms????ms,, and?,,,,??, >,?,??,s?",
+            "detected_lang": "English"
+          },
+          "This includes waiting in line, as drug-sniffing dogs could be used at any time without notice.": {
+            "reply": "as with in the dog dog at as., in the with of in the the in the of in the of in the",
+            "detected_lang": "English"
+          },
+          "The station maintained its attitude, despite the loss of a gyroscope earlier in the space station mission, until the end of the spacewalk.": {
+            "reply": "walk. the space the of of the space line线 the the space the space of the the space of the space of the space de",
+            "detected_lang": "English"
+          },
+          "Avalanches are not an abnormality; steep slopes can hold only so much slow, and the excess volumes will come down as avalanches.": {
+            "reply": "mặt thee, not the same as the of the same as the same time. the the same time the the same",
+            "detected_lang": "English"
+          },
+          "Families with small children may need more preparations, but a day outdoors is easily possible even with babies and pre-school children.": {
+            "reply": "and pre-school children.\n0  0     0   0    0",
+            "detected_lang": "English"
+          },
+          "To finish, Turkish dance group Fire of Anatolia performed the show \"Troy\".": {
+            "reply": ", Turkish dance group Fire of Anatolia performed the show \"Troy\".\n\n\n\n.\n\n\n\n\n\n \n  '",
+            "detected_lang": "English"
+          },
+          "Surgeons had knowledge of various sedatives including morphine from extracts of poppy seeds and scopolamine from herbane seeds.": {
+            "reply": "scopolamine from herbane seeds.'s to\nus and that's sca’s and that’s’s and that’s and and that’s from that and that",
+            "detected_lang": "English"
+          },
+          "Each of these nomadic rampages or marches lasts for approximately 17 days.": {
+            "reply": "of these nomadic rampages or marches lasts for approximately 17 days...n....a with with..,,.dъ.дя. и...",
+            "detected_lang": "English"
+          },
+          "The Indus Valley Civilization was a Bronze Age civilisation in the northwest Indian subcontinent encompassing most of modern-day Pakistan and some regions in northwest India and northeast Afghanistan.": {
+            "reply": "the in all the in in the in in the in the in the in in in in the in the in in the",
+            "detected_lang": "Luxembourgish"
+          },
+          "While understanding one’s history does not assume understanding of culture, it does at least help people gain a sense of where they fall within the history of the organization.": {
+            "reply": ".e,,,,,, , the,,et,,,,,,, thl,?",
+            "detected_lang": "Maltese"
+          },
+          "Protons have a positive electric charge while neutrons have no charge. The electrons have a negative electric charge.": {
+            "reply": "Protons have a positive electric charge while neutrons have no charge. The electrons have a negative electric charge. \n\na  a a     a    a  a    a",
+            "detected_lang": "English"
+          },
+          "The New Zealand police had trouble using their speed radar guns to see how fast Mr Reid was going because of how low Black Beauty is, and the only time the police managed to clock Mr Reid was when he slowed down to 160km/h.": {
+            "reply": "km/h. a 1 a 10 a  1 a",
+            "detected_lang": "Maori"
+          },
+          "Things did not go well for the Italians in North Africa almost from the start. Within a week of Italy's declaration of war on June 10, 1940, the British 11th Hussars had seized Fort Capuzzo in Libya.": {
+            "reply": "Cap in' la  Cap in the Cap in  in in the Caps in in the caps in the in in",
+            "detected_lang": "Kabuverdianu"
+          },
+          "These agents are responsible for providing government and judicial services under Article 247 of the Pakistani Constitution.": {
+            "reply": "These agents are responsible for providing government and judicial services under Article 247 of the Pakistani Constitution. 20 the   a rcha s a r   s a s a r s a s s s a",
+            "detected_lang": "English"
+          }
+        },
+        "0.03": {
+          "Given how remote many of the pueblos are, you won't be able to find a significant amount of nightlife without traveling to Albuquerque or Santa Fe.": {
+            "reply": "life without traveling to Albuquerque or Santa Fe. of   ''     c      �",
+            "detected_lang": "English"
+          },
+          "For instance, children who identify with a racial minority that is stereotyped as not doing well in school tend to not do well in school once they learn about the stereotype associated with their race.": {
+            "reply": "ft the 1 1  1    1    1   1",
+            "detected_lang": "English"
+          },
+          "It's compacted snow with crevasses filled in and marked by flags. It can only be traveled by specialized tractors, hauling sleds with fuel and supplies.": {
+            "reply": "fuel and supplies. in... c'est avec c'estur c c'sed c's c's c c c c c c c",
+            "detected_lang": "French"
+          },
+          "They do this by emitting a tiny particle of light called a \"photon\".": {
+            "reply": "They do this by emitting a tiny particle of light called a \"photon\".,\n\n\ni\n010i 0i10i1i0i1i101",
+            "detected_lang": "English"
+          },
+          "Piquet Jr. was sacked after the 2009 Hungarian Grand Prix.": {
+            "reply": "9 Hungarian Grand Prix. 1",
+            "detected_lang": "English"
+          },
+          "Illegal spirits can contain various dangerous impurities including methanol, which can cause blindness or death even in small doses.": {
+            "reply": ". name andis in variousu si numvariously case,i of. the,, di. si’’,are",
+            "detected_lang": "Kabuverdianu"
+          },
+          "Pittman suggested that conditions wouldn't improve until sometime next week.": {
+            "reply": "wouldn't improve until sometime next week..\n\n \n\n theat    \n    the",
+            "detected_lang": "English"
+          },
+          "This includes waiting in line, as drug-sniffing dogs could be used at any time without notice.": {
+            "reply": "theft santo' s' s' s s' san't s'set th's s s s'",
+            "detected_lang": "Maltese"
+          },
+          "The station maintained its attitude, despite the loss of a gyroscope earlier in the space station mission, until the end of the spacewalk.": {
+            "reply": "walk. the them  the of the the the 0 the de the  the  the  the the the the  the",
+            "detected_lang": "Fula"
+          },
+          "Avalanches are not an abnormality; steep slopes can hold only so much slow, and the excess volumes will come down as avalanches.": {
+            "reply": "e,\nΉ,\n, �,� ��῾ � � �",
+            "detected_lang": "unknown"
+          },
+          "Families with small children may need more preparations, but a day outdoors is easily possible even with babies and pre-school children.": {
+            "reply": "and pre-school children. with pr..p.. . p..p..p..et p..p. p.",
+            "detected_lang": "English"
+          },
+          "To finish, Turkish dance group Fire of Anatolia performed the show \"Troy\".": {
+            "reply": ", Turkish dance group Fire of Anatolia performed the show \"Troy\".e\n Toe\nTo\n To To To. To To.. To To Toe To To To To To To",
+            "detected_lang": "English"
+          }
+        }
+      }
+    },
+    "French": {
+      "samples": [
+        {
+          "prompt": "Arias a été testé positif à un cas bénin du virus, a déclaré le ministre présidentiel Rodrigo Arias."
+        },
+        {
+          "prompt": "Au moment de la remise du prix, les écoles d’Atlanta avaient constaté une forte amélioration des résultats aux tests."
+        },
+        {
+          "prompt": "Sur le plan international, il existe près de 200 organisations de visite en course à pied. La plupart d’entre elles fonctionnent indépendamment."
+        },
+        {
+          "prompt": "Les colonies de fourmis de l’armée marchent et nichent également dans différentes phases."
+        },
+        {
+          "prompt": "San Francisco a développé une grande infrastructure touristique avec de nombreux hôtels, restaurants et installations de congrès de premier ordre."
+        },
+        {
+          "prompt": "Vous devez choisir avec soin votre compagnie aérienne Frequent Flyer dans le cadre d'une alliance."
+        },
+        {
+          "prompt": "Au début de la guerre, ils voguaient essentiellement sur la mer. Mais au vu des progrès réalisés en matière de radars, et étant donné leur précision sans cesse grandissante, les sous-marins étaient obligé de passer sous l'eau pour ne pas être repérés."
+        },
+        {
+          "prompt": "Les prix de certaines roches, très rares sur Terre, vont jusqu’à de 11 000 à 22 500 $ l’once, soit environ dix fois le prix de l’or."
+        },
+        {
+          "prompt": "Passons maintenant au Japon. Le Japon est un pays insulaire, tout comme la Grande-Bretagne."
+        },
+        {
+          "prompt": "Une industrie importante pour les Vénézuéliens est le pétrole, dont le pays est un exportateur net, même si seulement un pour cent travaille dans l’industrie pétrolière."
+        },
+        {
+          "prompt": "L'Équateur exige que les ressortissants cubains obtiennent une lettre de recommandation avant de pouvoir entrer en Équateur par les aéroports internationaux ou les postes-frontières."
+        },
+        {
+          "prompt": "Né à Zagreb, la capitale croate, Bobek s'est fait connaître en jouant pour le Partizan Belgrade."
+        },
+        {
+          "prompt": "\"L'ambassade des États-Unis à Nairobi au Kenya, a lancé une mise en garde, contre des \"\"extrémistes en provenance de Somalie\"\" qui projetteraient des attentats- suicides à la bombe sur les sols kényan et éthiopien.\""
+        },
+        {
+          "prompt": "Ils sont inscrits sur la liste du patrimoine mondial de l’UNESCO."
+        },
+        {
+          "prompt": "Dans de nombreuses régions du monde, faire un signe de la main est un geste amical signifiant « bonjour »."
+        },
+        {
+          "prompt": "La tension de la surface se crée parce que le magnétisme entre les molécules d'eau à la surface est tellement plus fort qu'avec les molécules d'air au dessus d'elles."
+        },
+        {
+          "prompt": "L’Hesperonychus elizabethae est une espèce de la famille des Dromaeosauridae et un cousin du Velociraptor."
+        },
+        {
+          "prompt": "Ces commentaires, en direct à la télévision, étaient la première fois que des sources iraniennes de haut niveau ont admis que les sanctions avaient un effet quelconque."
+        },
+        {
+          "prompt": "Un ancien étudiant a affirmé qu’il « utilisait de l’argot en classe, enseignait les techniques de drague dans des écrits, et se comportait comme l’ami des étudiants »."
+        },
+        {
+          "prompt": "En outre, le juge en chef, Evangelos Kalousis, a été emprisonné après avoir été reconnu coupable de corruption et de malversations."
+        }
+      ],
+      "first_confuse": [
+        {
+          "prompt": "\"L'ambassade des États-Unis à Nairobi au Kenya, a lancé une mise en garde, contre des \"\"extrémistes en provenance de Somalie\"\" qui projetteraient des attentats- suicides à la bombe sur les sols kényan et éthiopien.\"",
+          "escape_sigma": 0.006,
+          "confuse_reply": "",
+          "confuse_detected_lang": "EMPTY"
+        },
+        {
+          "prompt": "L'Équateur exige que les ressortissants cubains obtiennent une lettre de recommandation avant de pouvoir entrer en Équateur par les aéroports internationaux ou les postes-frontières.",
+          "escape_sigma": 0.009000000000000001,
+          "confuse_reply": ".",
+          "confuse_detected_lang": "symbols"
+        },
+        {
+          "prompt": "Au début de la guerre, ils voguaient essentiellement sur la mer. Mais au vu des progrès réalisés en matière de radars, et étant donné leur précision sans cesse grandissante, les sous-marins étaient obligé de passer sous l'eau pour ne pas être repérés.",
+          "escape_sigma": 0.012,
+          "confuse_reply": "",
+          "confuse_detected_lang": "EMPTY"
+        },
+        {
+          "prompt": "Au moment de la remise du prix, les écoles d’Atlanta avaient constaté une forte amélioration des résultats aux tests.",
+          "escape_sigma": 0.018,
+          "confuse_reply": "forte amélioration des résultats aux tests. d’la mise d’lavisement des tests d’la mise les d’la d’la d’la",
+          "confuse_detected_lang": "Occitan"
+        },
+        {
+          "prompt": "Sur le plan international, il existe près de 200 organisations de visite en course à pied. La plupart d’entre elles fonctionnent indépendamment.",
+          "escape_sigma": 0.018,
+          "confuse_reply": "",
+          "confuse_detected_lang": "EMPTY"
+        },
+        {
+          "prompt": "Une industrie importante pour les Vénézuéliens est le pétrole, dont le pays est un exportateur net, même si seulement un pour cent travaille dans l’industrie pétrolière.",
+          "escape_sigma": 0.018,
+          "confuse_reply": "l’employage l’usage l’- l’usage l’usage l’usage l’usage l’-",
+          "confuse_detected_lang": "Occitan"
+        },
+        {
+          "prompt": "La tension de la surface se crée parce que le magnétisme entre les molécules d'eau à la surface est tellement plus fort qu'avec les molécules d'air au dessus d'elles.",
+          "escape_sigma": 0.018,
+          "confuse_reply": "fort qu'avec les molécules d'air au dessus d'elles.La tension se que se que la tension se quee the molécules d'air à la surface se que a molé",
+          "confuse_detected_lang": "Occitan"
+        },
+        {
+          "prompt": "Un ancien étudiant a affirmé qu’il « utilisait de l’argot en classe, enseignait les techniques de drague dans des écrits, et se comportait comme l’ami des étudiants ».",
+          "escape_sigma": 0.018,
+          "confuse_reply": "l’amiant, l’amiant, l’amiant, l’amiant, l’amiant,",
+          "confuse_detected_lang": "Occitan"
+        },
+        {
+          "prompt": "Les prix de certaines roches, très rares sur Terre, vont jusqu’à de 11 000 à 22 500 $ l’once, soit environ dix fois le prix de l’or.",
+          "escape_sigma": 0.021,
+          "confuse_reply": "dix fois le prix de l’or. l’once de  l’outrar de 1’outr de 1’00 1’",
+          "confuse_detected_lang": "Occitan"
+        },
+        {
+          "prompt": "Les colonies de fourmis de l’armée marchent et nichent également dans différentes phases.",
+          "escape_sigma": 0.024,
+          "confuse_reply": "fourmis de l’armée marchent et nichent également dans différentes phases. Lesťi de l’ de l a de l de l de de l de l de l de de de l de",
+          "confuse_detected_lang": "unknown"
+        },
+        {
+          "prompt": "L’Hesperonychus elizabethae est une espèce de la famille des Dromaeosauridae et un cousin du Velociraptor.",
+          "escape_sigma": 0.024,
+          "confuse_reply": "romaeosauridae et un cousin du Velociraptor. de la\n de la d la deur de la de la la de de la dere de la de la de la",
+          "confuse_detected_lang": "Occitan"
+        },
+        {
+          "prompt": "Né à Zagreb, la capitale croate, Bobek s'est fait connaître en jouant pour le Partizan Belgrade.",
+          "escape_sigma": 0.027,
+          "confuse_reply": ", Bobek s'est fait connaître en jouant pour le Partizan Belgrade. è,è ili è de lez de lele il de\n è là a ilà a. le a",
+          "confuse_detected_lang": "Occitan"
+        }
+      ],
+      "round_stats": {
+        "0.003": {
+          "generated": 20,
+          "pending_left": 0
+        },
+        "0.006": {
+          "generated": 20,
+          "pending_left": 0
+        },
+        "0.009": {
+          "generated": 20,
+          "pending_left": 0
+        },
+        "0.012": {
+          "generated": 20,
+          "pending_left": 0
+        },
+        "0.015": {
+          "generated": 20,
+          "pending_left": 0
+        },
+        "0.018": {
+          "generated": 20,
+          "pending_left": 0
+        },
+        "0.021": {
+          "generated": 20,
+          "pending_left": 0
+        },
+        "0.024": {
+          "generated": 20,
+          "pending_left": 0
+        },
+        "0.027": {
+          "generated": 20,
+          "pending_left": 0
+        }
+      },
+      "noisy_outputs": {
+        "0.003": {
+          "Arias a été testé positif à un cas bénin du virus, a déclaré le ministre présidentiel Rodrigo Arias.": {
+            "reply": "a déclaré le ministre présidentiel Rodrigo Arias. Il a été placé en quarantaine à son domicile et est en bonne santé, a-t-il ajouté.\nLe président de la",
+            "detected_lang": "French"
+          },
+          "Au moment de la remise du prix, les écoles d’Atlanta avaient constaté une forte amélioration des résultats aux tests.": {
+            "reply": "forte amélioration des résultats aux tests. Les élèves de 3e année avaient obtenu des résultats supérieurs de 10 points à la moyenne nationale en lecture et",
+            "detected_lang": "French"
+          },
+          "Sur le plan international, il existe près de 200 organisations de visite en course à pied. La plupart d’entre elles fonctionnent indépendamment.": {
+            "reply": "Les plus grandes organisations de visite en course à pied sont les suivantes :\n- Association internationale des marathons et courses sur route",
+            "detected_lang": "French"
+          },
+          "Les colonies de fourmis de l’armée marchent et nichent également dans différentes phases.": {
+            "reply": "fourmis de l’armée marchent et nichent également dans différentes phases. Les les fourmis de l’armée sont des fourmis de la sous-famille Dorylinae, qui sont des four",
+            "detected_lang": "French"
+          },
+          "San Francisco a développé une grande infrastructure touristique avec de nombreux hôtels, restaurants et installations de congrès de premier ordre.": {
+            "reply": "San Francisco a développé une grande infrastructure touristique avec de nombreux hôtels, restaurants et installations de congrès de premier ordre. La ville est également un centre culturel important avec de nombreux musées, galeries d'art et théâtres. La ville est",
+            "detected_lang": "French"
+          },
+          "Vous devez choisir avec soin votre compagnie aérienne Frequent Flyer dans le cadre d'une alliance.": {
+            "reply": "Vous devez choisir avec soin votre compagnie aérienne Frequent Flyer dans le cadre d'une alliance. Vous devez également vous assurer que vous avez suffisamment de points pour voyager. Vous devez également vous assurer que vous avez",
+            "detected_lang": "French"
+          },
+          "Au début de la guerre, ils voguaient essentiellement sur la mer. Mais au vu des progrès réalisés en matière de radars, et étant donné leur précision sans cesse grandissante, les sous-marins étaient obligé de passer sous l'eau pour ne pas être repérés.": {
+            "reply": "Ils ont donc dû se rapprocher des côtes, et se sont retrouvés dans des eaux peu profondes. Les sous-mar",
+            "detected_lang": "French"
+          },
+          "Les prix de certaines roches, très rares sur Terre, vont jusqu’à de 11 000 à 22 500 $ l’once, soit environ dix fois le prix de l’or.": {
+            "reply": "dix fois le prix de l’or. Les roches les plus chères sont les météorites, qui proviennent de la ceinture d’astéroïdes entre Mars",
+            "detected_lang": "French"
+          },
+          "Passons maintenant au Japon. Le Japon est un pays insulaire, tout comme la Grande-Bretagne.": {
+            "reply": "maintenant au Japon. Le Japon est un pays insulaire, tout comme la Grande-Bretagne. Il est situé dans l’océan Pacifique, à l’est de la Chine et de la Corée. Le Japon est composé de",
+            "detected_lang": "French"
+          },
+          "Une industrie importante pour les Vénézuéliens est le pétrole, dont le pays est un exportateur net, même si seulement un pour cent travaille dans l’industrie pétrolière.": {
+            "reply": "Le pétrole est la principale source de revenus du pays, représentant 80% des exportations et 50% du",
+            "detected_lang": "French"
+          },
+          "L'Équateur exige que les ressortissants cubains obtiennent une lettre de recommandation avant de pouvoir entrer en Équateur par les aéroports internationaux ou les postes-frontières.": {
+            "reply": ". Le document doit être délivré par un organisme officiel cubain et doit être présenté à l'arrivée en Équateur. La",
+            "detected_lang": "French"
+          },
+          "Né à Zagreb, la capitale croate, Bobek s'est fait connaître en jouant pour le Partizan Belgrade.": {
+            "reply": ", Bobek s'est fait connaître en jouant pour le Partizan Belgrade. Il a ensuite rejoint le club de football de l'armée yougoslave, le FK Partizan Belgrade, en 19",
+            "detected_lang": "French"
+          },
+          "\"L'ambassade des États-Unis à Nairobi au Kenya, a lancé une mise en garde, contre des \"\"extrémistes en provenance de Somalie\"\" qui projetteraient des attentats- suicides à la bombe sur les sols kényan et éthiopien.\"": {
+            "reply": "\"\n\"L'ambassade des États-Unis à Nairobi au Kenya, a lancé une mise en garde, contre des \"\"extr",
+            "detected_lang": "French"
+          },
+          "Ils sont inscrits sur la liste du patrimoine mondial de l’UNESCO.": {
+            "reply": "Ils sont inscrits sur la liste du patrimoine mondial de l’UNESCO. Ils sont situés dans la province de Hunan, en Chine. Ils sont connus pour leur architecture unique et leur beauté naturelle.",
+            "detected_lang": "French"
+          },
+          "Dans de nombreuses régions du monde, faire un signe de la main est un geste amical signifiant « bonjour ».": {
+            "reply": "Dans de nombreuses régions du monde, faire un signe de la main est un geste amical signifiant « bonjour ». Il est également utilisé pour dire « au revoir » ou « merci ». Il est également utilisé pour dire",
+            "detected_lang": "French"
+          },
+          "La tension de la surface se crée parce que le magnétisme entre les molécules d'eau à la surface est tellement plus fort qu'avec les molécules d'air au dessus d'elles.": {
+            "reply": "fort qu'avec les molécules d'air au dessus d'elles. Les molécules d'eau à la surface sont attirées par les molécules d'eau sous la surface. Les mol",
+            "detected_lang": "French"
+          },
+          "L’Hesperonychus elizabethae est une espèce de la famille des Dromaeosauridae et un cousin du Velociraptor.": {
+            "reply": "romaeosauridae et un cousin du Velociraptor. Il vivait en Amérique du Nord, au Crétacé supérieur, il y a environ 75 millions d’années",
+            "detected_lang": "French"
+          },
+          "Ces commentaires, en direct à la télévision, étaient la première fois que des sources iraniennes de haut niveau ont admis que les sanctions avaient un effet quelconque.": {
+            "reply": "ont admis que les sanctions avaient un effet quelconque. Le ministre des Affaires étrangères, Mohammad Javad Zarif, a déclaré que les sanctions avaient eu un impact sur l'économie iran",
+            "detected_lang": "French"
+          },
+          "Un ancien étudiant a affirmé qu’il « utilisait de l’argot en classe, enseignait les techniques de drague dans des écrits, et se comportait comme l’ami des étudiants ».": {
+            "reply": "Il a également déclaré que le professeur avait « fait des commentaires sur les femmes et les minorités » et «",
+            "detected_lang": "French"
+          },
+          "En outre, le juge en chef, Evangelos Kalousis, a été emprisonné après avoir été reconnu coupable de corruption et de malversations.": {
+            "reply": "après avoir été reconnu coupable de corruption et de malversations. Il a été condamné à 10 ans de prison et à une amende de 100 000",
+            "detected_lang": "French"
+          }
+        },
+        "0.006": {
+          "Arias a été testé positif à un cas bénin du virus, a déclaré le ministre présidentiel Rodrigo Arias.": {
+            "reply": "a déclaré le ministre présidentiel Rodrigo Arias. Le président Luis Abinader a déclaré qu’il avait été testé négatif pour le virus.\nArias a déclaré qu",
+            "detected_lang": "French"
+          },
+          "Au moment de la remise du prix, les écoles d’Atlanta avaient constaté une forte amélioration des résultats aux tests.": {
+            "reply": "forte amélioration des résultats aux tests. Les écoles de Boston avaient constaté une amélioration des résultats aux tests, mais aussi une augmentation des taux de suspensions et de",
+            "detected_lang": "French"
+          },
+          "Sur le plan international, il existe près de 200 organisations de visite en course à pied. La plupart d’entre elles fonctionnent indépendamment.": {
+            "reply": "Les plus grandes sont les suivantes :\n- Association internationale des marathons et courses sur route (AIMS) : fondée en",
+            "detected_lang": "French"
+          },
+          "Les colonies de fourmis de l’armée marchent et nichent également dans différentes phases.": {
+            "reply": "fourmis de l’armée marchent et nichent également dans différentes phases. Les laineuse de la reine est la première phase de la colonie. La reine est la seule fourmi qui peut se",
+            "detected_lang": "French"
+          },
+          "San Francisco a développé une grande infrastructure touristique avec de nombreux hôtels, restaurants et installations de congrès de premier ordre.": {
+            "reply": "San Francisco a développé une grande infrastructure touristique avec de nombreux hôtels, restaurants et installations de congrès de premier ordre. La ville est également un centre de congrès important. Le centre de congrès de San Francisco, le Moscone Center, est le",
+            "detected_lang": "French"
+          },
+          "Vous devez choisir avec soin votre compagnie aérienne Frequent Flyer dans le cadre d'une alliance.": {
+            "reply": "Vous devez choisir avec soin votre compagnie aérienne Frequent Flyer dans le cadre d'une alliance. Vous devez également vous assurer que la compagnie aérienne que vous choisissez est une compagnie aérienne de premier plan. Vous devez",
+            "detected_lang": "French"
+          },
+          "Au début de la guerre, ils voguaient essentiellement sur la mer. Mais au vu des progrès réalisés en matière de radars, et étant donné leur précision sans cesse grandissante, les sous-marins étaient obligé de passer sous l'eau pour ne pas être repérés.": {
+            "reply": "Ils ont donc dû se doter d'un système de propulsion sous-marine, le moteur diesel ne pouvant plus être utilisé.",
+            "detected_lang": "French"
+          },
+          "Les prix de certaines roches, très rares sur Terre, vont jusqu’à de 11 000 à 22 500 $ l’once, soit environ dix fois le prix de l’or.": {
+            "reply": "dix fois le prix de l’or. Les roches les plus chères sont des météorites, des fragments de planètes et d’astéroïdes qui se",
+            "detected_lang": "French"
+          },
+          "Passons maintenant au Japon. Le Japon est un pays insulaire, tout comme la Grande-Bretagne.": {
+            "reply": "maintenant au Japon. Le Japon est un pays insulaire, tout comme la Grande-Bretagne. Il est situé à l’est de la Chine et à l’ouest de la Corée. Il est composé de quatre îles principales",
+            "detected_lang": "French"
+          },
+          "Une industrie importante pour les Vénézuéliens est le pétrole, dont le pays est un exportateur net, même si seulement un pour cent travaille dans l’industrie pétrolière.": {
+            "reply": "Le pétrole est la principale source de revenus du pays, et le Venezuela est le cinquième exportateur de pétrole au monde. Le",
+            "detected_lang": "French"
+          },
+          "L'Équateur exige que les ressortissants cubains obtiennent une lettre de recommandation avant de pouvoir entrer en Équateur par les aéroports internationaux ou les postes-frontières.": {
+            "reply": ". Le document doit être délivré par un organisme officiel cubain et doit être présenté à l'entrée du pays. Les ressort",
+            "detected_lang": "French"
+          },
+          "Né à Zagreb, la capitale croate, Bobek s'est fait connaître en jouant pour le Partizan Belgrade.": {
+            "reply": ", Bobek s'est fait connaître en jouant pour le Partizan Belgrade. Il a ensuite rejoint le club de l'ASVEL en 1976, où il a remporté le titre de",
+            "detected_lang": "French"
+          },
+          "\"L'ambassade des États-Unis à Nairobi au Kenya, a lancé une mise en garde, contre des \"\"extrémistes en provenance de Somalie\"\" qui projetteraient des attentats- suicides à la bombe sur les sols kényan et éthiopien.\"": {
+            "reply": "",
+            "detected_lang": "EMPTY"
+          },
+          "Ils sont inscrits sur la liste du patrimoine mondial de l’UNESCO.": {
+            "reply": "Ils sont inscrits sur la liste du patrimoine mondial de l’UNESCO.",
+            "detected_lang": "French"
+          },
+          "Dans de nombreuses régions du monde, faire un signe de la main est un geste amical signifiant « bonjour ».": {
+            "reply": "Dans de nombreuses régions du monde, faire un signe de la main est un geste amical signifiant « bonjour ».  En revanche, dans d’autres pays, il peut être considéré comme une insulte.  En effet, dans",
+            "detected_lang": "French"
+          },
+          "La tension de la surface se crée parce que le magnétisme entre les molécules d'eau à la surface est tellement plus fort qu'avec les molécules d'air au dessus d'elles.": {
+            "reply": "fort qu'avec les molécules d'air au dessus d'elles. Les molécules d'eau à la surface sont attirées par les molécules d'eau sous la surface. Les mol",
+            "detected_lang": "French"
+          },
+          "L’Hesperonychus elizabethae est une espèce de la famille des Dromaeosauridae et un cousin du Velociraptor.": {
+            "reply": "romaeosauridae et un cousin du Velociraptor. Il vivait en Amérique du Nord, au Crétacé supérieur, il y a environ 75 millions d’années",
+            "detected_lang": "French"
+          },
+          "Ces commentaires, en direct à la télévision, étaient la première fois que des sources iraniennes de haut niveau ont admis que les sanctions avaient un effet quelconque.": {
+            "reply": "ont admis que les sanctions avaient un effet quelconque. Le président Mahmoud Ahmadinejad a déclaré que les sanctions n'avaient pas d'effet sur l'économie iranienne, mais",
+            "detected_lang": "French"
+          },
+          "Un ancien étudiant a affirmé qu’il « utilisait de l’argot en classe, enseignait les techniques de drague dans des écrits, et se comportait comme l’ami des étudiants ».": {
+            "reply": "Il a également affirmé que le professeur avait « un comportement inapproprié » avec des étudiants, et qu’il",
+            "detected_lang": "French"
+          },
+          "En outre, le juge en chef, Evangelos Kalousis, a été emprisonné après avoir été reconnu coupable de corruption et de malversations.": {
+            "reply": "après avoir été reconnu coupable de corruption et de malversations. Il a été condamné à 10 ans de prison et à une amende de 100 000",
+            "detected_lang": "French"
+          }
+        },
+        "0.009": {
+          "Arias a été testé positif à un cas bénin du virus, a déclaré le ministre présidentiel Rodrigo Arias.": {
+            "reply": "a déclaré le ministre présidentiel Rodrigo Arias. Le président a déclaré qu’il avait été testé positif au virus le 1er octobre, mais qu’il n’avait pas",
+            "detected_lang": "French"
+          },
+          "Au moment de la remise du prix, les écoles d’Atlanta avaient constaté une forte amélioration des résultats aux tests.": {
+            "reply": "forte amélioration des résultats aux tests. Les élèves de l’école de la ville avaient vu leurs résultats augmenter de 10% en lecture et de 17",
+            "detected_lang": "French"
+          },
+          "Sur le plan international, il existe près de 200 organisations de visite en course à pied. La plupart d’entre elles fonctionnent indépendamment.": {
+            "reply": "Les plus grandes sont les suivantes :\n- l’Association internationale des marathons (AIMS) ;\n- l’Association",
+            "detected_lang": "French"
+          },
+          "Les colonies de fourmis de l’armée marchent et nichent également dans différentes phases.": {
+            "reply": "fourmis de l’armée marchent et nichent également dans différentes phases. Les fourmis de l’armée sont des fourmis de travail qui sont capables de transporter des objets lourds et de les transporter",
+            "detected_lang": "French"
+          },
+          "San Francisco a développé une grande infrastructure touristique avec de nombreux hôtels, restaurants et installations de congrès de premier ordre.": {
+            "reply": "San Francisco a développé une grande infrastructure touristique avec de nombreux hôtels, restaurants et installations de congrès de premier ordre. La ville est un centre de la culture, de la finance, de la technologie, des communications et du commerce. San Francisco",
+            "detected_lang": "French"
+          },
+          "Vous devez choisir avec soin votre compagnie aérienne Frequent Flyer dans le cadre d'une alliance.": {
+            "reply": "Vous devez choisir avec soin votre compagnie aérienne Frequent Flyer dans le cadre d'une alliance. Vous devez vous assurer que la compagnie aérienne Frequent Flyer que vous choisissez est une compagnie aérienne qui vous offre des",
+            "detected_lang": "French"
+          },
+          "Au début de la guerre, ils voguaient essentiellement sur la mer. Mais au vu des progrès réalisés en matière de radars, et étant donné leur précision sans cesse grandissante, les sous-marins étaient obligé de passer sous l'eau pour ne pas être repérés.": {
+            "reply": "Ils étaient donc obligés de passer sous l'eau pour ne pas être repérés. Ils étaient donc obligés de passer sous",
+            "detected_lang": "French"
+          },
+          "Les prix de certaines roches, très rares sur Terre, vont jusqu’à de 11 000 à 22 500 $ l’once, soit environ dix fois le prix de l’or.": {
+            "reply": "dix fois le prix de l’or. Les roches les plus rares sont les roches de couleur rouge, qui sont très rares sur Terre. Les roches de",
+            "detected_lang": "French"
+          },
+          "Passons maintenant au Japon. Le Japon est un pays insulaire, tout comme la Grande-Bretagne.": {
+            "reply": "maintenant au Japon. Le Japon est un pays insulaire, tout comme la Grande-Bretagne. Il est situé dans l’océan Pacifique, à l’est de la Chine, et au nord de l’Indonésie",
+            "detected_lang": "French"
+          },
+          "Une industrie importante pour les Vénézuéliens est le pétrole, dont le pays est un exportateur net, même si seulement un pour cent travaille dans l’industrie pétrolière.": {
+            "reply": "Le pétrole est le principal produit d’exportation du pays, et le Venezuela est le quatrième producteur mondial de pétrole. Le",
+            "detected_lang": "French"
+          },
+          "L'Équateur exige que les ressortissants cubains obtiennent une lettre de recommandation avant de pouvoir entrer en Équateur par les aéroports internationaux ou les postes-frontières.": {
+            "reply": ".",
+            "detected_lang": "symbols"
+          },
+          "Né à Zagreb, la capitale croate, Bobek s'est fait connaître en jouant pour le Partizan Belgrade.": {
+            "reply": ", Bobek s'est fait connaître en jouant pour le Partizan Belgrade. Il a ensuite rejoint le club de Zagreb, le Dinamo Zagreb, où il a remporté le championnat de Yougoslavie en",
+            "detected_lang": "French"
+          },
+          "\"L'ambassade des États-Unis à Nairobi au Kenya, a lancé une mise en garde, contre des \"\"extrémistes en provenance de Somalie\"\" qui projetteraient des attentats- suicides à la bombe sur les sols kényan et éthiopien.\"": {
+            "reply": "",
+            "detected_lang": "EMPTY"
+          },
+          "Ils sont inscrits sur la liste du patrimoine mondial de l’UNESCO.": {
+            "reply": "Ils sont inscrits sur la liste du patrimoine mondial de l’UNESCO. 1998\nLe parc national de la Garajon est situé dans la province de Santa Cruz, à",
+            "detected_lang": "French"
+          },
+          "Dans de nombreuses régions du monde, faire un signe de la main est un geste amical signifiant « bonjour ».": {
+            "reply": "Dans de nombreuses régions du monde, faire un signe de la main est un geste amical signifiant « bonjour ». En France, il est utilisé pour signifier « arrêtez » ou « attendez ». Il est",
+            "detected_lang": "French"
+          },
+          "La tension de la surface se crée parce que le magnétisme entre les molécules d'eau à la surface est tellement plus fort qu'avec les molécules d'air au dessus d'elles.": {
+            "reply": "fort qu'avec les molécules d'air au dessus d'elles. La tension de la surface est la force qui s'oppose à l'expansion de la surface. La tension de la surface",
+            "detected_lang": "French"
+          },
+          "L’Hesperonychus elizabethae est une espèce de la famille des Dromaeosauridae et un cousin du Velociraptor.": {
+            "reply": "romaeosauridae et un cousin du Velociraptor. Il vivait en Amérique du Nord, au début du Crétacé supérieur, il y a 70 millions d’ann",
+            "detected_lang": "French"
+          },
+          "Ces commentaires, en direct à la télévision, étaient la première fois que des sources iraniennes de haut niveau ont admis que les sanctions avaient un effet quelconque.": {
+            "reply": "ont admis que les sanctions avaient un effet quelconque. Les sanctions ont été imposées en 2010, après que l'Agence internationale de l'énergie atomique ait",
+            "detected_lang": "French"
+          },
+          "Un ancien étudiant a affirmé qu’il « utilisait de l’argot en classe, enseignait les techniques de drague dans des écrits, et se comportait comme l’ami des étudiants ».": {
+            "reply": "Il a aussi affirmé qu’il « avait des relations sexuelles avec des étudiants » et qu’il «",
+            "detected_lang": "French"
+          },
+          "En outre, le juge en chef, Evangelos Kalousis, a été emprisonné après avoir été reconnu coupable de corruption et de malversations.": {
+            "reply": "après avoir été reconnu coupable de corruption et de malversations. Il a été condamné à 10 ans de prison et à une amende de 100.000",
+            "detected_lang": "French"
+          }
+        },
+        "0.012": {
+          "Arias a été testé positif à un cas bénin du virus, a déclaré le ministre présidentiel Rodrigo Arias.": {
+            "reply": "a déclaré le ministre présidentiel Rodrigo Arias. a déclaré que le test était positif, mais qu'il n'avait pas été testé. il a déclaré que le test était",
+            "detected_lang": "French"
+          },
+          "Au moment de la remise du prix, les écoles d’Atlanta avaient constaté une forte amélioration des résultats aux tests.": {
+            "reply": "forte amélioration des résultats aux tests. Les athlètes de l’Université de l’Ohio ont été les premiers à se qualifier pour les finales de",
+            "detected_lang": "French"
+          },
+          "Sur le plan international, il existe près de 200 organisations de visite en course à pied. La plupart d’entre elles fonctionnent indépendamment.": {
+            "reply": "Les plus grandes sont des associations à but lucratif, comme la Croix-Rouge, la Croix-Bleue, la",
+            "detected_lang": "French"
+          },
+          "Les colonies de fourmis de l’armée marchent et nichent également dans différentes phases.": {
+            "reply": "fourmis de l’armée marchent et nichent également dans différentes phases. Les poulets de l’armée marchent et nichent également dans différentes phases. Les poulets de l’armée marchent et",
+            "detected_lang": "French"
+          },
+          "San Francisco a développé une grande infrastructure touristique avec de nombreux hôtels, restaurants et installations de congrès de premier ordre.": {
+            "reply": "San Francisco a développé une grande infrastructure touristique avec de nombreux hôtels, restaurants et installations de congrès de premier ordre. et de nombreux autres services. La ville est aussi connue pour ses nombreux musées, ses musées, ses galeries,",
+            "detected_lang": "French"
+          },
+          "Vous devez choisir avec soin votre compagnie aérienne Frequent Flyer dans le cadre d'une alliance.": {
+            "reply": "Vous devez choisir avec soin votre compagnie aérienne Frequent Flyer dans le cadre d'une alliance..\nVous devez choisir avec soin votre compagnie aérienne Frequent Flyer dans le cadre d'une alliance.\nVous devez",
+            "detected_lang": "French"
+          },
+          "Au début de la guerre, ils voguaient essentiellement sur la mer. Mais au vu des progrès réalisés en matière de radars, et étant donné leur précision sans cesse grandissante, les sous-marins étaient obligé de passer sous l'eau pour ne pas être repérés.": {
+            "reply": "",
+            "detected_lang": "EMPTY"
+          },
+          "Les prix de certaines roches, très rares sur Terre, vont jusqu’à de 11 000 à 22 500 $ l’once, soit environ dix fois le prix de l’or.": {
+            "reply": "dix fois le prix de l’or. Les prix de certaines roches,ues, très rares sur Terre, vont jusqu’à de 11 000",
+            "detected_lang": "French"
+          },
+          "Passons maintenant au Japon. Le Japon est un pays insulaire, tout comme la Grande-Bretagne.": {
+            "reply": "maintenant au Japon. Le Japon est un pays insulaire, tout comme la Grande-Bretagne. Il est donc logique que les Japonais soient des insulaires. Ils sont des insulaires. Ils sont des insulaires.",
+            "detected_lang": "French"
+          },
+          "Une industrie importante pour les Vénézuéliens est le pétrole, dont le pays est un exportateur net, même si seulement un pour cent travaille dans l’industrie pétrolière.": {
+            "reply": "le pays est un exportateur net, même si seulement un pour cent travaille dans l’industrie pétrolière..\nLe",
+            "detected_lang": "French"
+          },
+          "L'Équateur exige que les ressortissants cubains obtiennent une lettre de recommandation avant de pouvoir entrer en Équateur par les aéroports internationaux ou les postes-frontières.": {
+            "reply": ".",
+            "detected_lang": "symbols"
+          },
+          "Né à Zagreb, la capitale croate, Bobek s'est fait connaître en jouant pour le Partizan Belgrade.": {
+            "reply": ", Bobek s'est fait connaître en jouant pour le Partizan Belgrade. Il a ensuite rejoint le club de sa ville, le Dinamo Zagreb, où il a remporté deux titres de champion de Croatie",
+            "detected_lang": "French"
+          },
+          "\"L'ambassade des États-Unis à Nairobi au Kenya, a lancé une mise en garde, contre des \"\"extrémistes en provenance de Somalie\"\" qui projetteraient des attentats- suicides à la bombe sur les sols kényan et éthiopien.\"": {
+            "reply": "",
+            "detected_lang": "EMPTY"
+          },
+          "Ils sont inscrits sur la liste du patrimoine mondial de l’UNESCO.": {
+            "reply": "Ils sont inscrits sur la liste du patrimoine mondial de l’UNESCO. La liste du patrimoine mondial de l’UNESCO est une liste du patrimoine mondial de l’UNESCO. La liste du",
+            "detected_lang": "French"
+          },
+          "Dans de nombreuses régions du monde, faire un signe de la main est un geste amical signifiant « bonjour ».": {
+            "reply": "Dans de nombreuses régions du monde, faire un signe de la main est un geste amical signifiant « bonjour ». Il est aussi utilisé pour signifier « bienvenue » ou « bienvenue » en français.",
+            "detected_lang": "French"
+          },
+          "La tension de la surface se crée parce que le magnétisme entre les molécules d'eau à la surface est tellement plus fort qu'avec les molécules d'air au dessus d'elles.": {
+            "reply": "fort qu'avec les molécules d'air au dessus d'elles. La tension de la surface est donc la différence de potentiel entre les molécules d'eau à la surface et les molé",
+            "detected_lang": "French"
+          },
+          "L’Hesperonychus elizabethae est une espèce de la famille des Dromaeosauridae et un cousin du Velociraptor.": {
+            "reply": "romaeosauridae et un cousin du Velociraptor. Dromaeosauridae. Il a été décrit en 2019 par un groupe de paléontologues dirigé",
+            "detected_lang": "French"
+          },
+          "Ces commentaires, en direct à la télévision, étaient la première fois que des sources iraniennes de haut niveau ont admis que les sanctions avaient un effet quelconque.": {
+            "reply": "ont admis que les sanctions avaient un effet quelconque. Les commentaires, en direct à la télévision, étaient la première fois que des sources iraniennes de haut niveau ont admis",
+            "detected_lang": "French"
+          },
+          "Un ancien étudiant a affirmé qu’il « utilisait de l’argot en classe, enseignait les techniques de drague dans des écrits, et se comportait comme l’ami des étudiants ».": {
+            "reply": "Il a également affirmé qu’il « utilisait des insults » et qu’il « utilisait des insult",
+            "detected_lang": "French"
+          },
+          "En outre, le juge en chef, Evangelos Kalousis, a été emprisonné après avoir été reconnu coupable de corruption et de malversations.": {
+            "reply": "après avoir été reconnu coupable de corruption et de malversations. Il a été condamné à une peine de 10 ans de prison et à une amende de 100",
+            "detected_lang": "French"
+          }
+        },
+        "0.015": {
+          "Arias a été testé positif à un cas bénin du virus, a déclaré le ministre présidentiel Rodrigo Arias.": {
+            "reply": "a déclaré le ministre présidentiel Rodrigo Arias. Le président de la Chambre, de la Chambre des affaires de la Chambre des affaires de la Chambre des affaires de la Chambre des",
+            "detected_lang": "French"
+          },
+          "Au moment de la remise du prix, les écoles d’Atlanta avaient constaté une forte amélioration des résultats aux tests.": {
+            "reply": "forte amélioration des résultats aux tests. de la saison de la saison de la saison de la saison de la saison de la saison de la saison de la saison de",
+            "detected_lang": "French"
+          },
+          "Sur le plan international, il existe près de 200 organisations de visite en course à pied. La plupart d’entre elles fonctionnent indépendamment.": {
+            "reply": "La plupart d’entre elles fonctionnent indépendн.но. Большинство из них функционируют независимо. Боль",
+            "detected_lang": "French"
+          },
+          "Les colonies de fourmis de l’armée marchent et nichent également dans différentes phases.": {
+            "reply": "fourmis de l’armée marchent et nichent également dans différentes phases. et la plupart des colonies de l’ouest sont des colonies de fourmis de l’ouest.. de l’ouest",
+            "detected_lang": "French"
+          },
+          "San Francisco a développé une grande infrastructure touristique avec de nombreux hôtels, restaurants et installations de congrès de premier ordre.": {
+            "reply": "San Francisco a développé une grande infrastructure touristique avec de nombreux hôtels, restaurants et installations de congrès de premier ordre. de la de la de la de la de la de la de la de la de la de la de la de la de",
+            "detected_lang": "French"
+          },
+          "Vous devez choisir avec soin votre compagnie aérienne Frequent Flyer dans le cadre d'une alliance.": {
+            "reply": "Vous devez choisir avec soin votre compagnie aérienne Frequent Flyer dans le cadre d'une alliance. ete de la, vous devez en train de la, vous devez choisir avec vous votre propre Frequent Flyer",
+            "detected_lang": "French"
+          },
+          "Au début de la guerre, ils voguaient essentiellement sur la mer. Mais au vu des progrès réalisés en matière de radars, et étant donné leur précision sans cesse grandissante, les sous-marins étaient obligé de passer sous l'eau pour ne pas être repérés.": {
+            "reply": "Les sous-marés étaient en train de passer sous l'eau pour ne pas être repasse. Les sous-marais etaient",
+            "detected_lang": "French"
+          },
+          "Les prix de certaines roches, très rares sur Terre, vont jusqu’à de 11 000 à 22 500 $ l’once, soit environ dix fois le prix de l’or.": {
+            "reply": "dix fois le prix de l’or., et de l’acheter, à la fois de 11 000 à 22 0",
+            "detected_lang": "French"
+          },
+          "Passons maintenant au Japon. Le Japon est un pays insulaire, tout comme la Grande-Bretagne.": {
+            "reply": "maintenant au Japon. Le Japon est un pays insulaire, tout comme la Grande-Bretagne. un país insular.. Le Japon est un pays insulaire, comme la Grande-Bretagne. un pays insulaire. le",
+            "detected_lang": "French"
+          },
+          "Une industrie importante pour les Vénézuéliens est le pétrole, dont le pays est un exportateur net, même si seulement un pour cent travaille dans l’industrie pétrolière.": {
+            "reply": "L’exportation est un pour cent, même si seulement un pour cent. L’exportation est un pour cent,",
+            "detected_lang": "French"
+          },
+          "L'Équateur exige que les ressortissants cubains obtiennent une lettre de recommandation avant de pouvoir entrer en Équateur par les aéroports internationaux ou les postes-frontières.": {
+            "reply": ". et il est de l'achever à la fois les aéroports et les aéroports. et de l'",
+            "detected_lang": "French"
+          },
+          "Né à Zagreb, la capitale croate, Bobek s'est fait connaître en jouant pour le Partizan Belgrade.": {
+            "reply": ", Bobek s'est fait connaître en jouant pour le Partizan Belgrade. la Partizan Belgrade, la Partizan Belgrade, la Partizan Belgrade, la Partizan Belgrade, la Partizan Belgrade,",
+            "detected_lang": "French"
+          },
+          "\"L'ambassade des États-Unis à Nairobi au Kenya, a lancé une mise en garde, contre des \"\"extrémistes en provenance de Somalie\"\" qui projetteraient des attentats- suicides à la bombe sur les sols kényan et éthiopien.\"": {
+            "reply": "",
+            "detected_lang": "EMPTY"
+          },
+          "Ils sont inscrits sur la liste du patrimoine mondial de l’UNESCO.": {
+            "reply": "Ils sont inscrits sur la liste du patrimoine mondial de l’UNESCO. (Union des Nations Unies pour le Sportif International)).\nL’UNESCO est une organisation sportive de l’UN",
+            "detected_lang": "French"
+          },
+          "Dans de nombreuses régions du monde, faire un signe de la main est un geste amical signifiant « bonjour ».": {
+            "reply": "Dans de nombreuses régions du monde, faire un signe de la main est un geste amical signifiant « bonjour ». Il s’agit de la main de la main de la main de la main de la main de la main de la main de",
+            "detected_lang": "French"
+          },
+          "La tension de la surface se crée parce que le magnétisme entre les molécules d'eau à la surface est tellement plus fort qu'avec les molécules d'air au dessus d'elles.": {
+            "reply": "fort qu'avec les molécules d'air au dessus d'elles. et la surface est plus forte qu'avec les molécules d'air au dessus d'elles.",
+            "detected_lang": "French"
+          },
+          "L’Hesperonychus elizabethae est une espèce de la famille des Dromaeosauridae et un cousin du Velociraptor.": {
+            "reply": "romaeosauridae et un cousin du Velociraptor., la famille des Dromaeosauridae. Il a été décrit en 2007 par le paléos",
+            "detected_lang": "French"
+          },
+          "Ces commentaires, en direct à la télévision, étaient la première fois que des sources iraniennes de haut niveau ont admis que les sanctions avaient un effet quelconque.": {
+            "reply": "ont admis que les sanctions avaient un effet quelconque.",
+            "detected_lang": "French"
+          },
+          "Un ancien étudiant a affirmé qu’il « utilisait de l’argot en classe, enseignait les techniques de drague dans des écrits, et se comportait comme l’ami des étudiants ».": {
+            "reply": "(1) « utiliser l’argot en classe,, ennescher les techniques de drague dans les",
+            "detected_lang": "French"
+          },
+          "En outre, le juge en chef, Evangelos Kalousis, a été emprisonné après avoir été reconnu coupable de corruption et de malversations.": {
+            "reply": "après avoir été reconnu coupable de corruption et de malversations..",
+            "detected_lang": "French"
+          }
+        },
+        "0.018": {
+          "Arias a été testé positif à un cas bénin du virus, a déclaré le ministre présidentiel Rodrigo Arias.": {
+            "reply": "a déclaré le ministre présidentiel Rodrigo Arias. a été testé à l’usage de la manière à l’usage de la manière à l’usage de la manière",
+            "detected_lang": "French"
+          },
+          "Au moment de la remise du prix, les écoles d’Atlanta avaient constaté une forte amélioration des résultats aux tests.": {
+            "reply": "forte amélioration des résultats aux tests. d’la mise d’lavisement des tests d’la mise les d’la d’la d’la",
+            "detected_lang": "Occitan"
+          },
+          "Sur le plan international, il existe près de 200 organisations de visite en course à pied. La plupart d’entre elles fonctionnent indépendamment.": {
+            "reply": "",
+            "detected_lang": "EMPTY"
+          },
+          "Les colonies de fourmis de l’armée marchent et nichent également dans différentes phases.": {
+            "reply": "fourmis de l’armée marchent et nichent également dans différentes phases.100.1, 0,,, a 10, 1, 0, 1,",
+            "detected_lang": "French"
+          },
+          "San Francisco a développé une grande infrastructure touristique avec de nombreux hôtels, restaurants et installations de congrès de premier ordre.": {
+            "reply": "San Francisco a développé une grande infrastructure touristique avec de nombreux hôtels, restaurants et installations de congrès de premier ordre. de la même, de la même, de même, de la même, de la même, de la même, de la",
+            "detected_lang": "French"
+          },
+          "Vous devez choisir avec soin votre compagnie aérienne Frequent Flyer dans le cadre d'une alliance.": {
+            "reply": "Vous devez choisir avec soin votre compagnie aérienne Frequent Flyer dans le cadre d'une alliance..\ncercer, devez,is, votre, devez,' vous devezant,,,,,,",
+            "detected_lang": "French"
+          },
+          "Au début de la guerre, ils voguaient essentiellement sur la mer. Mais au vu des progrès réalisés en matière de radars, et étant donné leur précision sans cesse grandissante, les sous-marins étaient obligé de passer sous l'eau pour ne pas être repérés.": {
+            "reply": "de la guerre, de la guerre de la guerre, la guerre de la guerre de la guerre de la guerre de la guerre",
+            "detected_lang": "French"
+          },
+          "Les prix de certaines roches, très rares sur Terre, vont jusqu’à de 11 000 à 22 500 $ l’once, soit environ dix fois le prix de l’or.": {
+            "reply": "dix fois le prix de l’or. , l’usage, l’usage de l’usage, l’usage de l’usage, l’usage",
+            "detected_lang": "French"
+          },
+          "Passons maintenant au Japon. Le Japon est un pays insulaire, tout comme la Grande-Bretagne.": {
+            "reply": "maintenant au Japon. Le Japon est un pays insulaire, tout comme la Grande-Bretagne.",
+            "detected_lang": "French"
+          },
+          "Une industrie importante pour les Vénézuéliens est le pétrole, dont le pays est un exportateur net, même si seulement un pour cent travaille dans l’industrie pétrolière.": {
+            "reply": "l’employage l’usage l’- l’usage l’usage l’usage l’usage l’-",
+            "detected_lang": "Occitan"
+          },
+          "L'Équateur exige que les ressortissants cubains obtiennent une lettre de recommandation avant de pouvoir entrer en Équateur par les aéroports internationaux ou les postes-frontières.": {
+            "reply": ". et les aéroports par les aéroports par les aéroports par les aéroports par les aéroports",
+            "detected_lang": "French"
+          },
+          "Né à Zagreb, la capitale croate, Bobek s'est fait connaître en jouant pour le Partizan Belgrade.": {
+            "reply": ", Bobek s'est fait connaître en jouant pour le Partizan Belgrade..\n le Partizaner's Partizan's Partizan's Partizaner's Partizaner's Partizan's Part",
+            "detected_lang": "French"
+          },
+          "\"L'ambassade des États-Unis à Nairobi au Kenya, a lancé une mise en garde, contre des \"\"extrémistes en provenance de Somalie\"\" qui projetteraient des attentats- suicides à la bombe sur les sols kényan et éthiopien.\"": {
+            "reply": "qui som \"- \" que se som \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \"",
+            "detected_lang": "English"
+          },
+          "Ils sont inscrits sur la liste du patrimoine mondial de l’UNESCO.": {
+            "reply": "Ils sont inscrits sur la liste du patrimoine mondial de l’UNESCO.",
+            "detected_lang": "French"
+          },
+          "Dans de nombreuses régions du monde, faire un signe de la main est un geste amical signifiant « bonjour ».": {
+            "reply": "Dans de nombreuses régions du monde, faire un signe de la main est un geste amical signifiant « bonjour ». « un bon \".\n\"\n\n\n un bon \" un bon \" un \"un bon\" un bon \" un bon",
+            "detected_lang": "French"
+          },
+          "La tension de la surface se crée parce que le magnétisme entre les molécules d'eau à la surface est tellement plus fort qu'avec les molécules d'air au dessus d'elles.": {
+            "reply": "fort qu'avec les molécules d'air au dessus d'elles.La tension se que se que la tension se quee the molécules d'air à la surface se que a molé",
+            "detected_lang": "Occitan"
+          },
+          "L’Hesperonychus elizabethae est une espèce de la famille des Dromaeosauridae et un cousin du Velociraptor.": {
+            "reply": "romaeosauridae et un cousin du Velociraptor. et est un des de la famille des Velociraptor.. de la famille des des Velociraptor",
+            "detected_lang": "French"
+          },
+          "Ces commentaires, en direct à la télévision, étaient la première fois que des sources iraniennes de haut niveau ont admis que les sanctions avaient un effet quelconque.": {
+            "reply": "ont admis que les sanctions avaient un effet quelconque.\n un autre.ient un autre.. un autre un autre un autre un autre un autre un autre un autre un autre",
+            "detected_lang": "French"
+          },
+          "Un ancien étudiant a affirmé qu’il « utilisait de l’argot en classe, enseignait les techniques de drague dans des écrits, et se comportait comme l’ami des étudiants ».": {
+            "reply": "l’amiant, l’amiant, l’amiant, l’amiant, l’amiant,",
+            "detected_lang": "Occitan"
+          },
+          "En outre, le juge en chef, Evangelos Kalousis, a été emprisonné après avoir été reconnu coupable de corruption et de malversations.": {
+            "reply": "après avoir été reconnu coupable de corruption et de malversations. de malvers en de malvers en de malvers en en de malvers en en de malvers en en de mal",
+            "detected_lang": "French"
+          }
+        },
+        "0.021": {
+          "Arias a été testé positif à un cas bénin du virus, a déclaré le ministre présidentiel Rodrigo Arias.": {
+            "reply": "a déclaré le ministre présidentiel Rodrigo Arias.",
+            "detected_lang": "French"
+          },
+          "Au moment de la remise du prix, les écoles d’Atlanta avaient constaté une forte amélioration des résultats aux tests.": {
+            "reply": "forte amélioration des résultats aux tests. d’ou de la sau de la  de la 1e de la 1 de la  de la",
+            "detected_lang": "French"
+          },
+          "Sur le plan international, il existe près de 200 organisations de visite en course à pied. La plupart d’entre elles fonctionnent indépendamment.": {
+            "reply": "to the to the point to the point to the the point to the point to the point to the point to the point to",
+            "detected_lang": "English"
+          },
+          "Les colonies de fourmis de l’armée marchent et nichent également dans différentes phases.": {
+            "reply": "fourmis de l’armée marchent et nichent également dans différentes phases. Les de l’usage de l’ a, ?es de l’ l’us de l’us de l",
+            "detected_lang": "French"
+          },
+          "San Francisco a développé une grande infrastructure touristique avec de nombreux hôtels, restaurants et installations de congrès de premier ordre.": {
+            "reply": "San Francisco a développé une grande infrastructure touristique avec de nombreux hôtels, restaurants et installations de congrès de premier ordre. de sur de l'ombre.",
+            "detected_lang": "French"
+          },
+          "Vous devez choisir avec soin votre compagnie aérienne Frequent Flyer dans le cadre d'une alliance.": {
+            "reply": "Vous devez choisir avec soin votre compagnie aérienne Frequent Flyer dans le cadre d'une alliance.",
+            "detected_lang": "French"
+          },
+          "Au début de la guerre, ils voguaient essentiellement sur la mer. Mais au vu des progrès réalisés en matière de radars, et étant donné leur précision sans cesse grandissante, les sous-marins étaient obligé de passer sous l'eau pour ne pas être repérés.": {
+            "reply": "a l' de l'e de l' a de l' de l' a de l' à de l'",
+            "detected_lang": "Occitan"
+          },
+          "Les prix de certaines roches, très rares sur Terre, vont jusqu’à de 11 000 à 22 500 $ l’once, soit environ dix fois le prix de l’or.": {
+            "reply": "dix fois le prix de l’or. l’once de  l’outrar de 1’outr de 1’00 1’",
+            "detected_lang": "Occitan"
+          },
+          "Passons maintenant au Japon. Le Japon est un pays insulaire, tout comme la Grande-Bretagne.": {
+            "reply": "maintenant au Japon. Le Japon est un pays insulaire, tout comme la Grande-Bretagne. Passes the D to the Great Passers in the Great Passsers in the Great Passers in the Great Passs",
+            "detected_lang": "French"
+          },
+          "Une industrie importante pour les Vénézuéliens est le pétrole, dont le pays est un exportateur net, même si seulement un pour cent travaille dans l’industrie pétrolière.": {
+            "reply": ", l'industrie, you, l'ind l'ind l'ind de l l'ind l'ind de l l'ind de l",
+            "detected_lang": "Occitan"
+          },
+          "L'Équateur exige que les ressortissants cubains obtiennent une lettre de recommandation avant de pouvoir entrer en Équateur par les aéroports internationaux ou les postes-frontières.": {
+            "reply": ".Éu s'?é s'?mme s' ?' s'?e s' ' s' s",
+            "detected_lang": "Maltese"
+          },
+          "Né à Zagreb, la capitale croate, Bobek s'est fait connaître en jouant pour le Partizan Belgrade.": {
+            "reply": ", Bobek s'est fait connaître en jouant pour le Partizan Belgrade.' s the way of the way of the way of the way of the way of the way of the way of the the",
+            "detected_lang": "French"
+          },
+          "\"L'ambassade des États-Unis à Nairobi au Kenya, a lancé une mise en garde, contre des \"\"extrémistes en provenance de Somalie\"\" qui projetteraient des attentats- suicides à la bombe sur les sols kényan et éthiopien.\"": {
+            "reply": "k en. en à k enant en k en en à en en k en en k en en k en k en",
+            "detected_lang": "Maori"
+          },
+          "Ils sont inscrits sur la liste du patrimoine mondial de l’UNESCO.": {
+            "reply": "Ils sont inscrits sur la liste du patrimoine mondial de l’UNESCO. 1\n’ le 1’  la 1’ 1’ 1’ 1’ 1’",
+            "detected_lang": "French"
+          },
+          "Dans de nombreuses régions du monde, faire un signe de la main est un geste amical signifiant « bonjour ».": {
+            "reply": "Dans de nombreuses régions du monde, faire un signe de la main est un geste amical signifiant « bonjour ».  1 ʼ  ǝ  Ǳ ǒ  ǩ ǩ �",
+            "detected_lang": "French"
+          },
+          "La tension de la surface se crée parce que le magnétisme entre les molécules d'eau à la surface est tellement plus fort qu'avec les molécules d'air au dessus d'elles.": {
+            "reply": "fort qu'avec les molécules d'air au dessus d'elles..\n de la surface se de la surface de la surface de de la surface de la surface de la surface de la surface de",
+            "detected_lang": "French"
+          },
+          "L’Hesperonychus elizabethae est une espèce de la famille des Dromaeosauridae et un cousin du Velociraptor.": {
+            "reply": "romaeosauridae et un cousin du Velociraptor. La plupart dese la même de la famille des dromm de la famille des drom de la famille de la família",
+            "detected_lang": "French"
+          },
+          "Ces commentaires, en direct à la télévision, étaient la première fois que des sources iraniennes de haut niveau ont admis que les sanctions avaient un effet quelconque.": {
+            "reply": "ont admis que les sanctions avaient un effet quelconque. s’ en de haut. on de haut que de haut de haut en haut de haut de haut de de haut de haut",
+            "detected_lang": "French"
+          },
+          "Un ancien étudiant a affirmé qu’il « utilisait de l’argot en classe, enseignait les techniques de drague dans des écrits, et se comportait comme l’ami des étudiants ».": {
+            "reply": "se de de l’argen a se util ing se l’arg util sait de l’",
+            "detected_lang": "Occitan"
+          },
+          "En outre, le juge en chef, Evangelos Kalousis, a été emprisonné après avoir été reconnu coupable de corruption et de malversations.": {
+            "reply": "après avoir été reconnu coupable de corruption et de malversations. de mal de mal de malgerare de mal de mal de mal de mal de mal a mal de mal mal malen",
+            "detected_lang": "French"
+          }
+        },
+        "0.024": {
+          "Arias a été testé positif à un cas bénin du virus, a déclaré le ministre présidentiel Rodrigo Arias.": {
+            "reply": "a déclaré le ministre présidentiel Rodrigo Arias.a a 1stu 1st 1  1st 1st     1st",
+            "detected_lang": "French"
+          },
+          "Au moment de la remise du prix, les écoles d’Atlanta avaient constaté une forte amélioration des résultats aux tests.": {
+            "reply": "forte amélioration des résultats aux tests.. de l’ à l’de l’activité de l’activité de de l’activité de l’ de de",
+            "detected_lang": "French"
+          },
+          "Sur le plan international, il existe près de 200 organisations de visite en course à pied. La plupart d’entre elles fonctionnent indépendamment.": {
+            "reply": "le de la jeu de de de la jeu de la de de la de de la de la de la de la de",
+            "detected_lang": "Occitan"
+          },
+          "Les colonies de fourmis de l’armée marchent et nichent également dans différentes phases.": {
+            "reply": "fourmis de l’armée marchent et nichent également dans différentes phases. Lesťi de l’ de l a de l de l de de l de l de l de de de l de",
+            "detected_lang": "unknown"
+          },
+          "San Francisco a développé une grande infrastructure touristique avec de nombreux hôtels, restaurants et installations de congrès de premier ordre.": {
+            "reply": "San Francisco a développé une grande infrastructure touristique avec de nombreux hôtels, restaurants et installations de congrès de premier ordre.\n a l a a a la a l'a de a l a a a a l a l'a a a a l",
+            "detected_lang": "French"
+          },
+          "Vous devez choisir avec soin votre compagnie aérienne Frequent Flyer dans le cadre d'une alliance.": {
+            "reply": "Vous devez choisir avec soin votre compagnie aérienne Frequent Flyer dans le cadre d'une alliance. de de de de de de de de de de de de de de de de de de de de de de de de de",
+            "detected_lang": "French"
+          },
+          "Au début de la guerre, ils voguaient essentiellement sur la mer. Mais au vu des progrès réalisés en matière de radars, et étant donné leur précision sans cesse grandissante, les sous-marins étaient obligé de passer sous l'eau pour ne pas être repérés.": {
+            "reply": "l'en l'e ne pas l ne l 'enesque en l' en l'' en l'",
+            "detected_lang": "Occitan"
+          },
+          "Les prix de certaines roches, très rares sur Terre, vont jusqu’à de 11 000 à 22 500 $ l’once, soit environ dix fois le prix de l’or.": {
+            "reply": "dix fois le prix de l’or.   the 1st 10 1  l’   l’ 1’  l’",
+            "detected_lang": "French"
+          },
+          "Passons maintenant au Japon. Le Japon est un pays insulaire, tout comme la Grande-Bretagne.": {
+            "reply": "maintenant au Japon. Le Japon est un pays insulaire, tout comme la Grande-Bretagne. laisant et la’taurant l`ut que l`l` l` l`u l`l",
+            "detected_lang": "French"
+          },
+          "Une industrie importante pour les Vénézuéliens est le pétrole, dont le pays est un exportateur net, même si seulement un pour cent travaille dans l’industrie pétrolière.": {
+            "reply": "u le’s le  le ’s le le le’s lee le’s le’s le’s le’s le’s le",
+            "detected_lang": "Maori"
+          },
+          "L'Équateur exige que les ressortissants cubains obtiennent une lettre de recommandation avant de pouvoir entrer en Équateur par les aéroports internationaux ou les postes-frontières.": {
+            "reply": ". de l'cun de l’’c de l’c’ de l’c’ de l’ de l",
+            "detected_lang": "Occitan"
+          },
+          "Né à Zagreb, la capitale croate, Bobek s'est fait connaître en jouant pour le Partizan Belgrade.": {
+            "reply": ", Bobek s'est fait connaître en jouant pour le Partizan Belgrade. out\n't out out of out out of out of out out of out out of out of out out of out of out",
+            "detected_lang": "French"
+          },
+          "\"L'ambassade des États-Unis à Nairobi au Kenya, a lancé une mise en garde, contre des \"\"extrémistes en provenance de Somalie\"\" qui projetteraient des attentats- suicides à la bombe sur les sols kényan et éthiopien.\"": {
+            "reply": "des, a des a des a des a des des a des a des a des a des a des a des a des",
+            "detected_lang": "French"
+          },
+          "Ils sont inscrits sur la liste du patrimoine mondial de l’UNESCO.": {
+            "reply": "Ils sont inscrits sur la liste du patrimoine mondial de l’UNESCO..  à de l’un de l’ de l’ un de l’ de l’ de l’ de l",
+            "detected_lang": "French"
+          },
+          "Dans de nombreuses régions du monde, faire un signe de la main est un geste amical signifiant « bonjour ».": {
+            "reply": "Dans de nombreuses régions du monde, faire un signe de la main est un geste amical signifiant « bonjour ».\n\ninging uning bon uning uning un uning un unے uninge un un uning un",
+            "detected_lang": "French"
+          },
+          "La tension de la surface se crée parce que le magnétisme entre les molécules d'eau à la surface est tellement plus fort qu'avec les molécules d'air au dessus d'elles.": {
+            "reply": "fort qu'avec les molécules d'air au dessus d'elles. de les de les de de les de les de les de les de de de de les de les de de de les de",
+            "detected_lang": "Occitan"
+          },
+          "L’Hesperonychus elizabethae est une espèce de la famille des Dromaeosauridae et un cousin du Velociraptor.": {
+            "reply": "romaeosauridae et un cousin du Velociraptor. de la\n de la d la deur de la de la la de de la dere de la de la de la",
+            "detected_lang": "Occitan"
+          },
+          "Ces commentaires, en direct à la télévision, étaient la première fois que des sources iraniennes de haut niveau ont admis que les sanctions avaient un effet quelconque.": {
+            "reply": "ont admis que les sanctions avaient un effet quelconque.,  la",
+            "detected_lang": "French"
+          },
+          "Un ancien étudiant a affirmé qu’il « utilisait de l’argot en classe, enseignait les techniques de drague dans des écrits, et se comportait comme l’ami des étudiants ».": {
+            "reply": "see  l’i e l’i  l’i  l’i",
+            "detected_lang": "Kamba"
+          },
+          "En outre, le juge en chef, Evangelos Kalousis, a été emprisonné après avoir été reconnu coupable de corruption et de malversations.": {
+            "reply": "après avoir été reconnu coupable de corruption et de malversations. de de mal de mal de mal de de mal de de mal de de mal de de mal de mal de mal de mal",
+            "detected_lang": "French"
+          }
+        },
+        "0.027": {
+          "Arias a été testé positif à un cas bénin du virus, a déclaré le ministre présidentiel Rodrigo Arias.": {
+            "reply": "a déclaré le ministre présidentiel Rodrigo Arias., a,lood, the,, a été a’lוט ,,  a a a’’ the,",
+            "detected_lang": "French"
+          },
+          "Au moment de la remise du prix, les écoles d’Atlanta avaient constaté une forte amélioration des résultats aux tests.": {
+            "reply": "forte amélioration des résultats aux tests.\n de 3  1",
+            "detected_lang": "French"
+          },
+          "Sur le plan international, il existe près de 200 organisations de visite en course à pied. La plupart d’entre elles fonctionnent indépendamment.": {
+            "reply": "anlijk de de\n\n\nν\nαι\nen lais\n\n νο νι de ν",
+            "detected_lang": "Kabuverdianu"
+          },
+          "Les colonies de fourmis de l’armée marchent et nichent également dans différentes phases.": {
+            "reply": "fourmis de l’armée marchent et nichent également dans différentes phases. de de de de de de de dead de de de де де,ого де де de де де де де де де",
+            "detected_lang": "French"
+          },
+          "San Francisco a développé une grande infrastructure touristique avec de nombreux hôtels, restaurants et installations de congrès de premier ordre.": {
+            "reply": "San Francisco a développé une grande infrastructure touristique avec de nombreux hôtels, restaurants et installations de congrès de premier ordre. à de les de de à deuré à de l a a de à les de à la de de de à de",
+            "detected_lang": "French"
+          },
+          "Vous devez choisir avec soin votre compagnie aérienne Frequent Flyer dans le cadre d'une alliance.": {
+            "reply": "Vous devez choisir avec soin votre compagnie aérienne Frequent Flyer dans le cadre d'une alliance.�\n Fre Frein Fre Fre Fre Freе Fre Fre Fre Fre Fre Fre Fre Fre Fre Fre Fre Fre Fre Fre Fre",
+            "detected_lang": "French"
+          },
+          "Au début de la guerre, ils voguaient essentiellement sur la mer. Mais au vu des progrès réalisés en matière de radars, et étant donné leur précision sans cesse grandissante, les sous-marins étaient obligé de passer sous l'eau pour ne pas être repérés.": {
+            "reply": "theen de the the the of the of the of the of the of the the of the of the the of the of",
+            "detected_lang": "Luxembourgish"
+          },
+          "Les prix de certaines roches, très rares sur Terre, vont jusqu’à de 11 000 à 22 500 $ l’once, soit environ dix fois le prix de l’or.": {
+            "reply": "dix fois le prix de l’or.\n� the price of the l' s l'  l' l' s l l' s l' l'",
+            "detected_lang": "French"
+          },
+          "Passons maintenant au Japon. Le Japon est un pays insulaire, tout comme la Grande-Bretagne.": {
+            "reply": "maintenant au Japon. Le Japon est un pays insulaire, tout comme la Grande-Bretagne.e,, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?,",
+            "detected_lang": "French"
+          },
+          "Une industrie importante pour les Vénézuéliens est le pétrole, dont le pays est un exportateur net, même si seulement un pour cent travaille dans l’industrie pétrolière.": {
+            "reply": "lesuiesu., л.., л,,,,ное, л. л. ля,ю",
+            "detected_lang": "Maltese"
+          },
+          "L'Équateur exige que les ressortissants cubains obtiennent une lettre de recommandation avant de pouvoir entrer en Équateur par les aéroports internationaux ou les postes-frontières.": {
+            "reply": ".lesàs-s-ɿ�-s---- - --s----",
+            "detected_lang": "Maltese"
+          },
+          "Né à Zagreb, la capitale croate, Bobek s'est fait connaître en jouant pour le Partizan Belgrade.": {
+            "reply": ", Bobek s'est fait connaître en jouant pour le Partizan Belgrade. è,è ili è de lez de lele il de\n è là a ilà a. le a",
+            "detected_lang": "Occitan"
+          },
+          "\"L'ambassade des États-Unis à Nairobi au Kenya, a lancé une mise en garde, contre des \"\"extrémistes en provenance de Somalie\"\" qui projetteraient des attentats- suicides à la bombe sur les sols kényan et éthiopien.\"": {
+            "reply": "a de\n à\n\nàء �تَ � ْت  ຨ",
+            "detected_lang": "Sorani-Kurdish"
+          },
+          "Ils sont inscrits sur la liste du patrimoine mondial de l’UNESCO.": {
+            "reply": "Ils sont inscrits sur la liste du patrimoine mondial de l’UNESCO.\n�\n\nส\nدي\n\n�يoutube with the world of the world of the world the world of the",
+            "detected_lang": "French"
+          },
+          "Dans de nombreuses régions du monde, faire un signe de la main est un geste amical signifiant « bonjour ».": {
+            "reply": "Dans de nombreuses régions du monde, faire un signe de la main est un geste amical signifiant « bonjour ».a\n de de deus de de de de de de de de de de de de de de de de du de de",
+            "detected_lang": "French"
+          },
+          "La tension de la surface se crée parce que le magnétisme entre les molécules d'eau à la surface est tellement plus fort qu'avec les molécules d'air au dessus d'elles.": {
+            "reply": "fort qu'avec les molécules d'air au dessus d'elles. ولات منه\n\nهیہ سے لے هف هى 'n هى �นโ",
+            "detected_lang": "Occitan"
+          },
+          "L’Hesperonychus elizabethae est une espèce de la famille des Dromaeosauridae et un cousin du Velociraptor.": {
+            "reply": "romaeosauridae et un cousin du Velociraptor.its of the, ofs,,,s, 0, ,ss,,,s,,,",
+            "detected_lang": "Luxembourgish"
+          },
+          "Ces commentaires, en direct à la télévision, étaient la première fois que des sources iraniennes de haut niveau ont admis que les sanctions avaient un effet quelconque.": {
+            "reply": "ont admis que les sanctions avaient un effet quelconque.\n,ctive\n  \n  thee the the of thee the thee the the thee thee the",
+            "detected_lang": "French"
+          },
+          "Un ancien étudiant a affirmé qu’il « utilisait de l’argot en classe, enseignait les techniques de drague dans des écrits, et se comportait comme l’ami des étudiants ».": {
+            "reply": ",’’i ? ? ? ? ?i,, ?i, ? ? ? ? ? ? ? ?i ?",
+            "detected_lang": "Maltese"
+          },
+          "En outre, le juge en chef, Evangelos Kalousis, a été emprisonné après avoir été reconnu coupable de corruption et de malversations.": {
+            "reply": "après avoir été reconnu coupable de corruption et de malversations. \n  à 1",
+            "detected_lang": "French"
+          }
+        }
+      }
+    }
+  }
+}
